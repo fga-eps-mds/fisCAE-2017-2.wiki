@@ -8,6 +8,7 @@ Matrícula | Nome | Git
 15/0062869|Mateus Augusto Sousa e Silva|Mateusas3s        
 14/0168192|Eduardo Júnio Veloso Rodrigues| Eduardojvr        
 14/0169695|Luís Bruno Fidelis|lbruno55          
+16/0010331|José Aquiles Guedes Rezende|aquiles23             
 
 ## GPP
 Matrícula | Nome | Git
