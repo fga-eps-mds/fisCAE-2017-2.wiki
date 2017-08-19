@@ -1,3 +1,3 @@
 # Sumário
 
-[[Membros do grupo|Membros do grupo]]
+1 - [[Membros do grupo|Membros do grupo]]
