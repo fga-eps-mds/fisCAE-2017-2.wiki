@@ -13,7 +13,7 @@ Matrícula | Nome | Git
 ## GPP
 Matrícula | Nome | Git
 ----------|-------|-------------       
-13/0143928|Marcelo Martins de Oliveira|oliveiraMarcelo
+13/0143928|Marcelo Martins de Oliveira|[oliveiraMarcelo
 140028455|Matheus Henrique Sousa Costa|matheusherique
 14/0021949|Henrique Lopes Dutra|henriquedutra
 14/0160205|Ramon Silva Sales|ramonsales
