@@ -24,7 +24,7 @@ Alguns dos acrônimos, definições e abreviações usados neste documento são:
 Cartilha 	Pnae 	http://portal.tcu.gov.br/main.jsp?lumPageId=8A8182A25B4A7A25015B5E1770516ECC&previewItemId=8A8182A25B4A7A25015B5E21D1AA2BB0&lumItemId=8A8182A25B4A7A25015B5E21D1CD2BB4 	 	
 ### 1.5 Visão geral
 Este documento tem por objetivo detalhar as características do projeto “ DE OLHO NA MERENDA” e do software a ser produzido a partir da análise da problemática a ser solucionada.
-Sendo assim a primeira parte do documento especifica problema a ser solucionado bem como as ferramentas necessários para
+Sendo assim a primeira parte do documento especifica problema a ser solucionado bem como as ferramentas necessárias para resolvê-lo.
 
 # 2.Posicionamento
 ### 2.1 Oportunidade de Negócios
