@@ -61,7 +61,7 @@ Clientes|Representantes do TCU|Prover as informações para o levantamento de re
 
 Nome | Descrição| Responsabilidades
 ----------|-------|-------------        
-CAE|Composto por representantes da sociedade civil, trabalhadores da educação e pais de alunos|Responsável pelo levantamento de dados relacionados a qualidade da merenda escolar e comunicação com o TCU.   
+CAE|Composto por representantes da sociedade civil, trabalhadores da educação e pais de alunos|Responsável pelo levantamento de dados relacionados a qualidade da merenda escolar e comunicação com o TCU e FNDE.   
 TCU|Composto de membros do TCU|Recebimento de dados e comunicação com CAE
 
 ### 3.4 Ambiente do Usuário
