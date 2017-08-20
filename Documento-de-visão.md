@@ -38,9 +38,9 @@ Uma boa solução seria|Uma ferramenta que auxilie nas atividade de fiscalizaç�
 Para|TCU.   
 Que|Deseja melhorar o processo de fiscalização da execução do PNAE.  
 O|De olho na merenda.   
-Que|proporciona(mudar isso aqui).    
+Que|Proporciona um canal de comunicação entre os CAEs e o TCU/FNDE.    
 Diferente da|Forma tradicional manual       
-Nosso produto|[indique a principal diferença].   
+Nosso produto|Diminui a burocracia na comunicação por ser um canal direto entre o TCU e o FNDE sem necessidade de um intermediário.   
 
 
 # 3.Descrições dos Envolvidos e dos Usuários
