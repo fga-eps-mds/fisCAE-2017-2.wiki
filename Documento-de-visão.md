@@ -146,8 +146,8 @@ CAE|Composto por representantes da sociedade civil, trabalhadores da educação 
 TCU|Composto de membros do TCU|Recebimento de dados e comunicação com CAE
 
 ### 3.4 Ambiente do Usuário
-<p align="justify">O ambiente será uma aplicação web na qual os usuários terão acesso através de seus navegadores web conectados a internet.
-Pode ser utilizado em todos os navegadores, independente do sistema operacional.</p>
+<p align="justify">A realidade dos conselheiros, hoje, é a seguinte, são milhares de grupos CAEs, cerca de 80 mil conselheiros em todo o Brasil e esse número vem crescendo com o tempo. Durante o ano os conselheiros fazem algumas visitas periódicas às escolas para acompanhar os processos que envolve a questão alimentar e relata isso ao FNDE. 
+	O projeto visa a criação de uma aplicação web capaz de auxiliar nesse processo, podendo ser acessada por dispositivos móveis, computadores desktop e notebooks, ou seja, uma forma mais otimizada quando comparada a maneira tradicional, são relatórios feitos a mão. Outra plataforma interessante, onde poderia ser inseriada essa mesma solução, mas que não é foco desse projeto, é a aplicação mobile, que auxiliaria mais ainda nas tarefas dos conselheiros. </p>
 
 ### 3.5 Perfis dos Envolvidos     
 ####   3.5.1 Equipe de Gestão de Projeto
