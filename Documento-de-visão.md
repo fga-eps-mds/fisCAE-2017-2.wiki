@@ -286,6 +286,6 @@ Os clientes têm autonomia para resolver seus problemas, o que reduz os custos d
 
 # A.6 Release-alvo
 
-# A.7            Atribuído a
+# A.7 Atribuído a
 
-# A.8            Razão
+# A.8 Razão
