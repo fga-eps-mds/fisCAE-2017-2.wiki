@@ -250,6 +250,7 @@ Os clientes têm autonomia para resolver seus problemas, o que reduz os custos d
 <p align="justify">O sistema deve ser utilizado de forma eficiente e estável em qualquer dispositivo com suporte o navegador Google Chrome versão 56.0.2924.87 e acesso à internet.</p>
 
 # 8. Precedência e Prioridade
+<p align="justify">A prioridade do projeto é implementar as funcionalidades de Checklist de verificação (relatório), agendamento de Visitas/Reuniões e a Possibilidade dos conselheiros se comunicarem com os órgãos responsáveis na aplicação web.</p>
 
 # 9. Outros Requisitos do Produto
 
