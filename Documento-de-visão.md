@@ -28,7 +28,7 @@ Sendo assim a primeira parte do documento especifica problema a ser solucionado 
 
 # 2.Posicionamento
 ### 2.1 Oportunidade de Negócios
-[Faça uma breve descrição da oportunidade de negócios atendida por este projeto.]
+
 ### 2.2 Descrição do Problema 
 ----------|-------------
 ----------|-------------        
