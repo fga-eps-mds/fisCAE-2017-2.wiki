@@ -40,27 +40,20 @@
   4.1. [Perspectiva do Produto](https://github.com/fga-gpp-mds/2017.2-Grupo12/wiki/Documento-de-visão#41--perspectiva-do-produto)   
   4.2. [Resumo dos Recursos](https://github.com/fga-gpp-mds/2017.2-Grupo12/wiki/Documento-de-visão#42-resumo-dos-recursos)       
 
-5. [Recursos do Produto](-)     
-  5.1. [Facilitar o processo de elaboração de pareceres dos Conselhos](-)  
-  5.2. [Organizar os dados recebidos](-)   
+5. [Recursos do Produto](https://github.com/fga-gpp-mds/2017.2-Grupo12/wiki/Documento-de-visão#5-recursos-do-produto)     
+  5.1. [Facilitar o processo de elaboração de pareceres dos Conselhos](https://github.com/fga-gpp-mds/2017.2-Grupo12/wiki/Documento-de-visão#51-facilitar-o-processo-de-elabora%C3%A7%C3%A3o-de-pareceres-dos-conelhos)  
+  5.2. [Organizar os dados recebidos](https://github.com/fga-gpp-mds/2017.2-Grupo12/wiki/Documento-de-visão#52-organizar-os-dados-recebidos)  
+  5.3. [Acesso à materiais de apoio](https://github.com/fga-gpp-mds/2017.2-Grupo12/wiki/Documento-de-visão#5-recursos-do-produto)  
+  5.4. [Agenda de visitas e reuniões](https://github.com/fga-gpp-mds/2017.2-Grupo12/wiki/Documento-de-visão#5-recursos-do-produto)  
+  5.5. [Canal de comunicação](https://github.com/fga-gpp-mds/2017.2-Grupo12/wiki/Documento-de-visão#5-recursos-do-produto)  
+  5.6. [Pesquisa de informações sobre escolas](https://github.com/fga-gpp-mds/2017.2-Grupo12/wiki/Documento-de-visão#5-recursos-do-produto)  
+  5.7. [Área de ajuda](https://github.com/fga-gpp-mds/2017.2-Grupo12/wiki/Documento-de-visão#5-recursos-do-produto)  
 
-6. [Restrições](-)         
+6. [Restrições](https://github.com/fga-gpp-mds/2017.2-Grupo12/wiki/Documento-de-visão#6-restri%C3%A7%C3%B5es)         
 
-7. [ Intervalos de Qualidade](-)
+7. [ Intervalos de Qualidade](https://github.com/fga-gpp-mds/2017.2-Grupo12/wiki/Documento-de-visão#7-intervalos-de-qualidade)
 
-8. [Precedência e Prioridade](-)   
-
-9. [Outros Requisitos do Produto](-)        
-  9.1. [Padrões Aplicáveis](-)          
-  9.2. [Requisitos do Sistema](-)       
-  9.3. [ Requisitos de Desempenho](-)       
-  9.4. [Requisitos Ambientais](-)       
-10. [Requisitos de Documentação](-)     
-  10.1. [Manual do Usuário](-)          
-  10.2. [Ajuda On-line](-)          
-  10.3. [Guias de Instalação e de Configuração, e Arquivo Leiame](-)    
-  10.4. [Rotulação e Embalagem](-)      
-
+8. [Precedência e Prioridade](https://github.com/fga-gpp-mds/2017.2-Grupo12/wiki/Documento-de-visão#8-preced%C3%AAncia-e-prioridade)
 
 # 1.Introdução
 ## 1.1 Propósito
@@ -229,63 +222,37 @@ Equipes de suporte distribuídas podem trabalhar em conjunto para solucionar pro
 Os clientes têm autonomia para resolver seus problemas, o que reduz os custos de suporte e melhora o tempo de resposta. | Uma base de dados pode ser disponibilizada na Internet. Ela contém recursos de pesquisa de hipertexto e um mecanismo de consulta gráfico.
 
 ## 4.3  Suposições e Dependências 
-<p align="justify">Com o decorrer do projeto e com sua evolução, o cliente poderá mudar de ideia sobre algum requisito, então pode ocorrer de ter que alterar, retirar ou adicionar algum requisito. Outro detalhe que pode mudar essa primeira visão do projeto é a possibilidade do software abranger outros tipos de usuários, podendo assim ampliar o foco, novos requisitos podem ser adicionados etc.</p>   
-
-## 4.4  Custos e Preços    
-
-## 4.5  Licenciamento e Instalação    
+<p align="justify">Com o decorrer do projeto e sua evolução, o cliente poderá mudar de ideia sobre alguns dos requisitos, então poderão ocorrer alterações, retirada ou adição de requisitos.
+Outro detalhe que pode mudar essa primeira visão do projeto é a possibilidade do software abranger outros tipos de usuários, podendo assim ampliar o foco e gerar novos requisitos.</p>  
 
 # 5. Recursos do Produto    
 
 ## 5.1 Facilitar o processo de elaboração de pareceres dos conelhos
-<p align="justify">A solução irá por meio de checklist e formulários otimizar o processo de criação dos relatórios dos pareceres dos CAEs.</p>
+<p align="justify">A solução irá por meio de checklists e formulários otimizar o processo de criação dos relatórios dos pareceres dos CAEs.</p>
 
 ## 5.2 Organizar os dados recebidos
 <p align="justify">Os dados recebidos a partir do preenchimento dos pareceres serão tratados a fim de serem organizados e utilizados pelos fiscais do TCU de maneira a facilitar a identificação das fraudes.</p>
 
+## 5.3 Acesso à materiais de apoio
+<p align="justify">Disponibilização de materiais de consulta que constituem fonte de conhecimento e apoio aos Conselheiros, como Normas, cartilhas e etc.</p>
+
+## 5.4 Agenda de visitas e reuniões
+<p align="justify">Funções que possibilitem agendamento, cancelamentos, consultas e alertas referentes à visitas e reuniões realizadas pelos conselheiros.</p>
+
+## 5.5 Canal de comunicação
+<p align="justify">Serviço de comunicação direta entre TCU e Conselheiros através de mensagens e disponibilização de informações de contato.</p>
+
+## 5.6 Pesquisa de informações sobre escolas
+<p align="justify">Acesso aos dados das escolas por meio de pesquisas.</p>
+
+## 5.7 Área de ajuda
+<p align="justify">Tutoriais e questões respondidas que auxiliem o usuário a navegar na plataforma e utilizar seus recursos.</p>
+
 # 6. Restrições
-<p align="justify">Devido ao prazo ser relativamente curto algumas funcionalidades como a parte de “Machine Learning” que poderia identificar padrões nos dados e reportar possíveis fraudes aos fiscais automaticamente ainda não serão implementadas.</p>
+<p align="justify">Devido ao prazo ser relativamente curto algumas funcionalidades como a parte de *Machine Learning* que poderia identificar padrões nos dados e reportar possíveis fraudes aos fiscais automaticamente ainda não serão implementadas.</p>
 
 # 7. Intervalos de Qualidade
-<p align="justify">O sistema deve ser utilizado de forma eficiente e estável em qualquer dispositivo com suporte o navegador Google Chrome versão 56.0.2924.87 e acesso à internet.</p>
+<p align="justify">O sistema deve ser utilizado de forma eficiente e estável em qualquer dispositivo com suporte a navegadores web e acesso à internet.</p>
 
 # 8. Precedência e Prioridade
-<p align="justify">A prioridade do projeto é implementar as funcionalidades de "checklist" de verificação (relatório), agendamento de visitas e reuniões e a possibilidade dos conselheiros se comunicarem com os órgãos responsáveis na aplicação web.</p>
-
-# 9. Outros Requisitos do Produto
-
-# 9.1 Padrões Aplicáveis
-
-# 9.2 Requisitos do Sistema
-
-# 9.3 Requisitos de Desempenho
-
-# 9.4 Requisitos Ambientais
-
-# 10. Requisitos de Documentação
-
-## 10.1 Manual do Usuário
-
-## 10.2 Ajuda On-line
-
-## 10.3 Guias de Instalação e de Configuração, e Arquivo Leiame
-
-## 10.4 Rotulação e Embalagem
-
-# A Atributos de Recursos
-
-## A.1 Status
-
-## A.2 Benefício
-
-## A.3 Esforço
-
-## A.4 Risco
-
-## A.5 Estabilidade
-
-# A.6 Release-alvo
-
-# A.7 Atribuído a
-
-# A.8 Razão
+<p align="justify">A prioridade do projeto é implementar as funcionalidades de checklist de verificação, geração de relatório, agendamento de visitas e reuniões e a possibilidade dos conselheiros se comunicarem com os órgãos responsáveis na aplicação web.</p>
