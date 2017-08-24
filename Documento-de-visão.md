@@ -112,7 +112,7 @@ Portanto, visa-se otimizar o processo a fim de identificar fraudes, garantir a q
 **Nosso produto** |Diminui a burocracia na comunicação por ser um canal direto entre os CAEs e o TCU/FNDE sem necessidade de um intermediário.   
 
 ## 2.3 Sentença de Posição do Produto
-----------|-------------
+---------|-------------
 ----------|-------------
 **Para** | o TCU
 **Que** | deseja melhorar o processo de fiscalização e a execução do PNAE
