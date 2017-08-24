@@ -6,6 +6,7 @@
 | 18/08/2017 | 0.2 | Criação da seção 1 | Mônica Galvão |
 | 19/08/2017 | 0.3 | Criação das seções 2 e 3 | Eduardo Júnio, Luís Bruno, Amanda Bezerra, Mateus Sousa |
 | 24/08/2017 | 0.5 | Estruturação do documento. | Amanda Bezerra, Luís Bruno, Eduardo Júnio |
+| 24/08/2017 | 0.5 | Alterações nas seções 4.3 e 5, 6, 7 e 8 | Amanda Bezerra |
 
 ## Sumário
 1. [Introdução](https://github.com/fga-gpp-mds/2017.2-Grupo12/wiki/Documento-de-visão#1introdu%C3%A7%C3%A3o)   
@@ -40,14 +41,14 @@
   4.1. [Perspectiva do Produto](https://github.com/fga-gpp-mds/2017.2-Grupo12/wiki/Documento-de-visão#41--perspectiva-do-produto)   
   4.2. [Resumo dos Recursos](https://github.com/fga-gpp-mds/2017.2-Grupo12/wiki/Documento-de-visão#42-resumo-dos-recursos)       
 
-5. [Recursos do Produto](https://github.com/fga-gpp-mds/2017.2-Grupo12/wiki/Documento-de-visão#5-recursos-do-produto)     
-  5.1. [Facilitar o processo de elaboração de pareceres dos Conselhos](https://github.com/fga-gpp-mds/2017.2-Grupo12/wiki/Documento-de-visão#51-facilitar-o-processo-de-elabora%C3%A7%C3%A3o-de-pareceres-dos-conelhos)  
-  5.2. [Organizar os dados recebidos](https://github.com/fga-gpp-mds/2017.2-Grupo12/wiki/Documento-de-visão#52-organizar-os-dados-recebidos)  
-  5.3. [Acesso à materiais de apoio](https://github.com/fga-gpp-mds/2017.2-Grupo12/wiki/Documento-de-visão#5-recursos-do-produto)  
-  5.4. [Agenda de visitas e reuniões](https://github.com/fga-gpp-mds/2017.2-Grupo12/wiki/Documento-de-visão#5-recursos-do-produto)  
-  5.5. [Canal de comunicação](https://github.com/fga-gpp-mds/2017.2-Grupo12/wiki/Documento-de-visão#5-recursos-do-produto)  
-  5.6. [Pesquisa de informações sobre escolas](https://github.com/fga-gpp-mds/2017.2-Grupo12/wiki/Documento-de-visão#5-recursos-do-produto)  
-  5.7. [Área de ajuda](https://github.com/fga-gpp-mds/2017.2-Grupo12/wiki/Documento-de-visão#5-recursos-do-produto)  
+5. [Recursos do Produto](https://github.com/fga-gpp-mds/2017.2-Grupo12/wiki/Documento-de-visão#5-recursos-do-produto)         
+  5.1. [Facilitar o processo de elaboração de pareceres dos Conselhos](https://github.com/fga-gpp-mds/2017.2-Grupo12/wiki/Documento-de-visão#51-facilitar-o-processo-de-elabora%C3%A7%C3%A3o-de-pareceres-dos-conelhos)                         
+  5.2. [Organizar os dados recebidos](https://github.com/fga-gpp-mds/2017.2-Grupo12/wiki/Documento-de-visão#52-organizar-os-dados-recebidos)                    
+  5.3. [Acesso à materiais de apoio](https://github.com/fga-gpp-mds/2017.2-Grupo12/wiki/Documento-de-visão#53-acesso-%C3%A0-materiais-de-apoio)                                         
+  5.4. [Agenda de visitas e reuniões](https://github.com/fga-gpp-mds/2017.2-Grupo12/wiki/Documento-de-visão#54-agenda-de-visitas-e-reuni%C3%B5es)           
+  5.5. [Canal de comunicação](https://github.com/fga-gpp-mds/2017.2-Grupo12/wiki/Documento-de-visão#55-canal-de-comunica%C3%A7%C3%A3o)              
+  5.6. [Pesquisa de informações sobre escolas](https://github.com/fga-gpp-mds/2017.2-Grupo12/wiki/Documento-de-visão#56-pesquisa-de-informa%C3%A7%C3%B5es-sobre-escolas)            
+  5.7. [Área de ajuda](https://github.com/fga-gpp-mds/2017.2-Grupo12/wiki/Documento-de-visão#57-%C3%81rea-de-ajuda)       
 
 6. [Restrições](https://github.com/fga-gpp-mds/2017.2-Grupo12/wiki/Documento-de-visão#6-restri%C3%A7%C3%B5es)         
 
@@ -249,7 +250,7 @@ Outro detalhe que pode mudar essa primeira visão do projeto é a possibilidade 
 <p align="justify">Tutoriais e questões respondidas que auxiliem o usuário a navegar na plataforma e utilizar seus recursos.</p>
 
 # 6. Restrições
-<p align="justify">Devido ao prazo ser relativamente curto algumas funcionalidades como a parte de *Machine Learning* que poderia identificar padrões nos dados e reportar possíveis fraudes aos fiscais automaticamente ainda não serão implementadas.</p>
+<p align="justify">Devido ao prazo ser relativamente curto algumas funcionalidades como a parte de _Machine Learning_ que poderia identificar padrões nos dados e reportar possíveis fraudes aos fiscais automaticamente ainda não serão implementadas.</p>
 
 # 7. Intervalos de Qualidade
 <p align="justify">O sistema deve ser utilizado de forma eficiente e estável em qualquer dispositivo com suporte a navegadores web e acesso à internet.</p>
