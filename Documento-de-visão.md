@@ -5,7 +5,6 @@
 | 18/08/2017 | 0.1 | Criação do documento. | Mônica Galvão |
 | 18/08/2017 | 0.2 | Criação da seção 1 | Mônica Galvão |
 | 19/08/2017 | 0.3 | Criação das seções 2 e 3 | Eduardo Júnio, Luís Bruno, Amanda Bezerra, Mateus Sousa |
-|
 | 24/08/2017 | 0.5 | Estruturação do documento. | Amanda Bezerra |
 
 ## Sumário
