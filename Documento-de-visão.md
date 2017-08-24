@@ -229,7 +229,8 @@ O gerenciamento pode identificar áreas de problemas e estimar a carga de trabal
 Equipes de suporte distribuídas podem trabalhar em conjunto para solucionar problemas. | Um servidor de duplicação permite que as informações atuais do banco de dados sejam compartilhadas pela empresa.
 Os clientes têm autonomia para resolver seus problemas, o que reduz os custos de suporte e melhora o tempo de resposta. | Uma base de dados pode ser disponibilizada na Internet. Ela contém recursos de pesquisa de hipertexto e um mecanismo de consulta gráfico.
 
-## 4.3  Suposições e Dependências    
+## 4.3  Suposições e Dependências 
+<p align="justify">Com o decorrer do projeto e com sua evolução, o cliente poderá mudar de ideia sobre algum requisito, então pode ocorrer de ter que alterar, retirar ou adicionar algum requisito. Outro detalhe que pode mudar essa primeira visão do projeto é a possibilidade do software abranger outros tipos de usuários, podendo assim ampliar o foco, novos requisitos podem ser adicionados etc.</p>   
 
 ## 4.4  Custos e Preços    
 
