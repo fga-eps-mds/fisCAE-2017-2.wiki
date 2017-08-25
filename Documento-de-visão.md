@@ -58,7 +58,7 @@
 
 # 1.Introdução
 ## 1.1 Propósito
-<p align="justify">Esse documento tem por objetivo discorrer e expor e direcionar as nuances do desenvolvimento do projeto “De olho na merenda”.</p>
+<p align="justify">Esse documento tem por objetivo discorrer , expor e direcionar as nuances do desenvolvimento do projeto “De olho na merenda”.</p>
 
 ## 1.2 Escopo
 <p align="justify">Esse projeto tem por objetivo criar um canal de comunicação eficiente entre os conselheiros alimentares escolares (CAEs) e os fiscais do Tribunal de Contas da União (TCU) a fim de otimizar o processo de fiscalização do uso de verbas destinadas à merenda escolar evitando fraudes e a má qualidade do serviço prestado.
