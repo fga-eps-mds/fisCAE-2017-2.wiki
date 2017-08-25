@@ -235,7 +235,7 @@ Outro detalhe que pode mudar essa primeira visão do projeto é a possibilidade 
 <p align="justify">Os dados recebidos a partir do preenchimento dos pareceres serão tratados a fim de serem organizados e utilizados pelos fiscais do TCU de maneira a facilitar a identificação das fraudes.</p>
 
 ## 5.3 Acesso à materiais de apoio
-<p align="justify">Disponibilização de materiais de consulta que constituem fonte de conhecimento e apoio aos Conselheiros, como Normas, cartilhas e etc.</p>
+<p align="justify">Disponibilização de materiais de consulta que constituem fonte de conhecimento e apoio aos Conselheiros, como : Normas, cartilhas e etc.</p>
 
 ## 5.4 Agenda de visitas e reuniões
 <p align="justify">Funções que possibilitem agendamento, cancelamentos, consultas e alertas referentes à visitas e reuniões realizadas pelos conselheiros.</p>
