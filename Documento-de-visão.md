@@ -209,7 +209,7 @@ Os conselheiros no exercício de suas funções utilizam apenas folhas de papel 
 
 # 4 Visão Geral do Produto     
 ## 4.1  Perspectiva do Produto     
-<p align="justify">O sistema irá fornecer um meio de automatizar o processo 	de geração de relatórios,  checagens de conformidade (checklist) e  facilitará a comunicação  entre o Conselho de Alimentação Escolar e o Tribunal de Contas da União.</p>
+<p align="justify">O sistema irá fornecer um meio de automatizar o processo 	de geração de relatórios,  checagens de conformidade (<i>checklist</i>) e  facilitará a comunicação  entre o Conselho de Alimentação Escolar e o Tribunal de Contas da União.</p>
 
 ## 4.2 Resumo dos Recursos     
 ### 4.2.1 Sistema de suporte ao cliente    
@@ -229,7 +229,7 @@ Outro detalhe que pode mudar essa primeira visão do projeto é a possibilidade 
 # 5. Recursos do Produto    
 
 ## 5.1 Facilitar o processo de elaboração de pareceres dos conelhos
-<p align="justify">A solução irá por meio de checklists e formulários otimizar o processo de criação dos relatórios dos pareceres dos CAEs.</p>
+<p align="justify">A solução irá por meio de <i>checklists</i> e formulários otimizar o processo de criação dos relatórios dos pareceres dos CAEs.</p>
 
 ## 5.2 Organizar os dados recebidos
 <p align="justify">Os dados recebidos a partir do preenchimento dos pareceres serão tratados a fim de serem organizados e utilizados pelos fiscais do TCU de maneira a facilitar a identificação das fraudes.</p>
@@ -238,7 +238,7 @@ Outro detalhe que pode mudar essa primeira visão do projeto é a possibilidade 
 <p align="justify">Disponibilização de materiais de consulta que constituem fonte de conhecimento e apoio aos Conselheiros, como : Normas, cartilhas e etc.</p>
 
 ## 5.4 Agenda de visitas e reuniões
-<p align="justify">Funções que possibilitem agendamento, cancelamentos, consultas e alertas referentes à visitas e reuniões realizadas pelos conselheiros.</p>
+<p align="justify">Funções que possibilitem agendamento, cancelamentos, consultas e alertas referentes às visitas e reuniões realizadas pelos conselheiros.</p>
 
 ## 5.5 Canal de comunicação
 <p align="justify">Serviço de comunicação direta entre TCU e Conselheiros através de mensagens e disponibilização de informações de contato.</p>
@@ -250,10 +250,10 @@ Outro detalhe que pode mudar essa primeira visão do projeto é a possibilidade 
 <p align="justify">Tutoriais e questões respondidas que auxiliem o usuário a navegar na plataforma e utilizar seus recursos.</p>
 
 # 6. Restrições
-<p align="justify">Devido ao prazo ser relativamente curto algumas funcionalidades como a parte de _Machine Learning_ que poderia identificar padrões nos dados e reportar possíveis fraudes aos fiscais automaticamente ainda não serão implementadas.</p>
+<p align="justify">Devido ao prazo ser relativamente curto algumas funcionalidades como a parte de <i>Machine Learning</i> que poderia identificar padrões nos dados e reportar possíveis fraudes aos fiscais automaticamente ainda não serão implementadas.</p>
 
 # 7. Intervalos de Qualidade
 <p align="justify">O sistema deve ser utilizado de forma eficiente e estável em qualquer dispositivo com suporte a navegadores web e acesso à internet.</p>
 
 # 8. Precedência e Prioridade
-<p align="justify">A prioridade do projeto é implementar as funcionalidades de checklist de verificação, geração de relatório, agendamento de visitas e reuniões e a possibilidade dos conselheiros se comunicarem com os órgãos responsáveis na aplicação web.</p>
+<p align="justify">A prioridade do projeto é implementar as funcionalidades de <i>checklist</i> de verificação, geração de relatório, agendamento de visitas e reuniões, acesso às normas do programa e à cartilha e a possibilidade dos conselheiros se comunicarem com os órgãos responsáveis na aplicação web.</p>
