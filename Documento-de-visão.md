@@ -68,14 +68,14 @@ A solução requisitada e proposta no nosso software a ser implementado, deve fa
 ## 1.3 Definições, acrônimos e abreviações
 <p align="justify">Alguns dos acrônimos, definições e abreviações usados neste documento são:</p>
 
-+ FNDE 	– Fundo nacional de desenvolvimento da educação.
-+ PNAE 	-Programa nacional de alimentação escolar.
++ FNDE - Fundo nacional de desenvolvimento da educação.
++ PNAE - Programa nacional de alimentação escolar.
 + SIGECON - Sistema de gestão de conselhos.
-+ SIGPC -  Sistema de Gestão de Prestação de Contas
-+ CAEs 	– Conselhos alimentares escolares.
-+ TCU 	– Tribunal de contas da união.
-+ MDS 	- disciplina Métodos de Desenvolvimento de Software.
-+ GPP 	- disciplina Gestão de Portfólios e Projetos de Software.
++ SIGPC - Sistema de Gestão de Prestação de Contas
++ CAEs - Conselhos alimentares escolares.
++ TCU - Tribunal de contas da união.
++ MDS - disciplina Métodos de Desenvolvimento de Software.
++ GPP - disciplina Gestão de Portfólios e Projetos de Software.
 
 ## 1.4 Referências
 
@@ -84,26 +84,26 @@ http://portal.tcu.gov.br/main.jsp?lumPageId=8A8182A25B4A7A25015B5E1770516ECC&pre
 
 ## 1.5 Visão geral
 <p align="justify">Este documento tem por objetivo detalhar as características do projeto “De olho na merenda” e do software a ser produzido a partir da análise da problemática a ser solucionada.
-Sendo assim a primeira parte do documento especifica problema a ser solucionado bem como as ferramentas necessários para resolvê-lo.</p>
+Sendo assim, a primeira parte do documento especifica o problema a ser solucionado, bem como as ferramentas necessárias para resolvê-lo.</p>
 
 # 2.Posicionamento
 ## 2.1 Oportunidade de Negócios
-<p align="justify">A atual maneira como é feito o processo de fiscalização do uso indevido das verbas destinadas à merenda escolar é prejudicada pela dificuldade de gerir as informações. Administrar esses dados da maneira como é feito hoje, tendo em vista um país continental onda há segundo o IBGE cerca de  38 milhões de pessoas matriculadas na rede pública entre crianças e adultos é um processo trabalhoso que demanda muito do TCU.
-Tendo em vista essa problemática nosso projeto tem por objetivo facilitar a aquisição desses dados por meio de um canal seguro onde os CAEs alimentarão o banco de  dados com as informações requeridas e essas serão repassadas ja organizadas e identificando possíveis fraudes para os fiscais do TCU.
+<p align="justify">A atual maneira como é feito o processo de fiscalização do uso indevido das verbas destinadas à merenda escolar é prejudicada pela dificuldade de gerir as informações. Administrar esses dados da maneira como é feito hoje, tendo em vista um país de dimensões continentais onde há, segundo o IBGE, cerca de  38 milhões de pessoas matriculadas na rede pública entre crianças e adultos, é um processo trabalhoso que demanda muito do TCU.</p>
+<p align="justify">Tendo em vista essa problemática, nosso projeto tem por objetivo facilitar a aquisição desses dados por meio de um canal seguro onde os CAEs alimentarão o banco de  dados com as informações requeridas e essas serão repassadas já organizadas e identificando possíveis fraudes para os fiscais do TCU.
 Portanto, visa-se otimizar o processo a fim de identificar fraudes, garantir a qualidade e o cumprimento das regras de execução do PNAE.</p>
 
 ## 2.2 Descrição do Problema
 ----------|-------------
 ----------|-------------        
 **O problema é** | dificuldade na fiscalização da execução do PNAE.    
-**Cujo impacto é** |evasão escolar, queda no desempenho escolar.      
-**Uma boa solução seria** |Uma ferramenta que auxilie nas atividade de fiscalização e facilite a comunicação entre as entidades envolvidas.  
-**Para** |TCU.   
+**Cujo impacto é** | evasão escolar, queda no desempenho escolar.      
+**Uma boa solução seria** | Uma ferramenta que auxilie nas atividade de fiscalização e facilite a comunicação entre as entidades envolvidas.  
+**Para** | TCU.   
 **Que** | Deseja melhorar o processo de fiscalização da execução do PNAE.  
-**O** |De olho na merenda.   
-**Que** |Proporciona um canal de comunicação entre os CAEs e o TCU/FNDE.    
+**O** | De olho na merenda.   
+**Que** | Proporciona um canal de comunicação entre os CAEs e o TCU/FNDE.    
 **Diferente da** | Forma tradicional manual       
-**Nosso produto** |Diminui a burocracia na comunicação por ser um canal direto entre os CAEs e o TCU/FNDE sem necessidade de um intermediário.   
+**Nosso produto** | Diminui a burocracia na comunicação por ser um canal direto entre os CAEs e o TCU/FNDE sem necessidade de um intermediário.   
 
 ## 2.3 Sentença de Posição do Produto
 ---------|-------------
@@ -111,9 +111,9 @@ Portanto, visa-se otimizar o processo a fim de identificar fraudes, garantir a q
 **Para** | o TCU
 **Que** | deseja melhorar o processo de fiscalização e a execução do PNAE
 **O**  | De olho na merenda
-**Que** | Cria um canal para onde o CAEs fornece os dados de maneira pŕatica, segura e ágil e repassa  esses dados já organizados para os fiscais do TCU.
+**Que** | Cria um canal para onde o CAEs fornece os dados de maneira prática, segura e ágil e repassa  esses dados já organizados para os fiscais do TCU.
 **Diferente** | forma tradicional manual
-**Nosso produto** | é uma aplicação otimizada do processo atual  que economiza tempo e ajuda na identificação das fraudes e no uso correto das verbas destinadas a esse fim.
+**Nosso produto** | é uma aplicação otimizada do processo atual que economiza tempo e ajuda na identificação das fraudes e no uso correto das verbas destinadas a esse fim.
 
 # 3.Descrições dos Envolvidos e dos Usuários
 ## 3.1 Demografia dos Mercados
