@@ -204,7 +204,7 @@ Análise e compreensão  dos dados para identificação de fraudes. | Alta. | Co
 
 ## 3.8 Alternativas e Concorrência     
 ### 3.8.1 Método tradicional de envio de pareceres dos CAEs ao TCU
-<p align="justify">Atualmente, o conselho alimentar de cada escola se baseia pela cartilha disponibilizada pelo FNDE para realizar o processo de elaboração do parecer que será enviado ao TCU. Em tese, ele por meio do SIGECON tem que fazer a análise dos dados do PNAE da sua escola que lá estão disponíveis pelo SIGPC (sistema de prestação de conta dos gestores) para assim cruzar esses dados com os dados recolhidos em visitas e reuniões às escolas e responder aos questionamentos propostos na cartilha para que caso encontre alguma irregularidade ou indício de fraude reportar ao FNDE por meio de um parecer gerado no próprio SIGECON.
+<p align="justify">Atualmente, os conselhos alimentares se baseiam pela cartilha disponibilizada pelo FNDE para realizar o processo de elaboração do parecer que será enviado ao TCU. Em tese, ele por meio do SIGECON tem que fazer a análise dos dados do PNAE da sua escola que lá estão disponíveis pelo SIGPC (sistema de prestação de conta dos gestores) para assim cruzar esses dados com os dados recolhidos em visitas e reuniões às escolas e responder aos questionamentos propostos na cartilha para que caso encontre alguma irregularidade ou indício de fraude reportar ao FNDE por meio de um parecer gerado no próprio SIGECON.
 Os conselheiros no exercício de suas funções utilizam apenas folhas de papel para documentar as auditorias realizadas.</p>
 
 # 4 Visão Geral do Produto     
