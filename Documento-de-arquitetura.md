@@ -23,10 +23,18 @@ Alguns dos acrônimos, definições e abreviações usados neste documento são:
 
 # 3. Metas e Restrições da Arquitetura
 
-
 ## 3.1 Ambiente e Ferramentas de Desenvolvimento
+O sistema será desenvolvido para funcionar em todos os navegadores web e terá comportamento responsivo, portanto adaptando-se adequadamente a navegadores desktop e mobile.
+Todos os recursos do sistema deverão estar disponível em Português(Brasil).
+As ferramentas de desenvolvimento serão:
+    + Linguagem Python em sua última versão oficial 3.6.2;
+    + Framework Django em sua última versão oficial 1.11.4.
 
 ## 3.2 Segurança
+O sistema lidará com informações sensíveis que devem ter acesso restrito à Conselheiros e Fiscais do TCU, portanto, será utilizado sistema de autenticação com gerenciamento de níveis de acesso distintos para Conselheiros e Fiscais do TCU.
+O sistema lidará com informações sensíveis que devem ter acesso restrito à Conselheiros e Fiscais do TCU, assim, os seguintes aspectos da segurança deverão ser cobertos:
+    + Autenticação: para ter acesso aos recursos do sistema o usuário deverá logar-se utilizando senha e um identificador como e-mail ou nome de usuário cadastrado e devidamente aprovado;
+    + Autorização: os níveis de acesso aos recursos irão variar de acordo com o perfil do usuário (Conselheiro ou Fiscal).
 
 
 # 4. Visão de Casos de Uso 
