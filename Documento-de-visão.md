@@ -8,6 +8,7 @@
 | 24/08/2017 | 0.4 | Estruturação do documento. | Amanda Bezerra, Luis Bruno, Eduardo Júnio |
 | 24/08/2017 | 0.5 | Alterações nas seções 4.3 e 5, 6, 7 e 8 | Amanda Bezerra, Mateus Sousa |
 | 30/08/2017 | 0.6 | Atualizações de revisão | Eduardo Júnio, Luis Bruno |
+| 31/08/2017 | 1.0 | Liberação baseline | Amanda Bezerra, Luis Bruno, Eduardo Júnio, Mônica Galvão, Mateus Sousa, Miguel, José Aquiles |
 ## Sumário
 1. [Introdução](https://github.com/fga-gpp-mds/2017.2-Grupo12/wiki/Documento-de-visão#1introdu%C3%A7%C3%A3o)   
   1.1.
@@ -96,7 +97,7 @@ Portanto, visa-se otimizar o processo a fim de identificar fraudes, garantir a q
 ----------|-------------
 ----------|-------------        
 **O problema é** | dificuldade na fiscalização da execução do PNAE.    
-**Cujo impacto é** | evasão escolar, queda no desempenho escolar.      
+**Cujo impacto é** | má prestação do serviço que visa garantir a alimentação escolar.
 **Uma boa solução seria** | Uma ferramenta que auxilie nas atividade de fiscalização e facilite a comunicação entre as entidades envolvidas.  
 **Para** | TCU.   
 **Que** | Deseja melhorar o processo de fiscalização da execução do PNAE.  
@@ -256,4 +257,4 @@ Outro detalhe que pode mudar essa primeira visão do projeto é a possibilidade 
 <p align="justify">O sistema deve ser utilizado de forma eficiente e estável em qualquer dispositivo com suporte a navegadores web e acesso à internet.</p>
 
 # 8. Precedência e Prioridade
-<p align="justify">A prioridade do projeto é implementar as funcionalidades de <i>checklist</i> de verificação, geração de relatório, agendamento de visitas e reuniões, acesso às normas do programa e à cartilha e a possibilidade dos conselheiros se comunicarem com os órgãos responsáveis na aplicação web.</p>
+<p align="justify">A prioridade do projeto é implementar as funcionalidades de <i>checklist</i> de verificação, geração de relatório, agendamento de visitas e reuniões, acesso às normas do programa e à cartilha e a possibilidade dos conselheiros se comunicarem com os órgãos responsáveis através de e-mail ou disponibilização de informações de contato na aplicação web.</p>
