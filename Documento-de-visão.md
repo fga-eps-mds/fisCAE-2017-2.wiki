@@ -126,8 +126,8 @@ O objetivo do projeto “DE OLHO NA MERENDA” é otimizar o processo de fiscali
 
 Nome | Descrição| Responsabilidades
 ----------|-------|-------------        
-Equipe de Desenvolvimento|Estudantes da disciplina de Métodos de Desenvolvimento de Software da Universidade de Brasília |Documentar e desenvolver o software de fiscalização de merendas escolares      
-Equipe de gestão de projeto|Estudantes da disciplina de gestão de portfólios e projetos de software|Documentar e gerir a equipe de desenvolvimento     
+Equipe de Desenvolvimento|Estudantes da disciplina de Métodos de Desenvolvimento de Software da Universidade de Brasília |Participar ativamente no processo de desenvolvimento do software estabelecido como proposta de solução.        
+Equipe de gestão de projeto|Estudantes da disciplina de gestão de portfólios e projetos de software|Gerenciar a equipe de desenvolvimento e participar do processo de desenvolvimento.   
 Equipe de avaliação e suporte|Professor e Coaches das disciplinas MDS e GPP|Avaliar e auxiliar as equipes de   gestão e desenvolvimento    
 Clientes|Representantes do TCU|Prover as informações para o levantamento de requisitos.
 
