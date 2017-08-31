@@ -7,7 +7,7 @@
 | 19/08/2017 | 0.3 | Criação das seções 2 e 3 | Eduardo Júnio, Luís Bruno, Amanda Bezerra, Mateus Sousa |
 | 24/08/2017 | 0.4 | Estruturação do documento. | Amanda Bezerra, Luís Bruno, Eduardo Júnio |
 | 24/08/2017 | 0.5 | Alterações nas seções 4.3 e 5, 6, 7 e 8 | Amanda Bezerra, Mateus Sousa |
-
+| 30/08/2017 | 0.6 | Atualização da seção 3.2 | Eduardo Júnio |
 ## Sumário
 1. [Introdução](https://github.com/fga-gpp-mds/2017.2-Grupo12/wiki/Documento-de-visão#1introdu%C3%A7%C3%A3o)   
   1.1.
