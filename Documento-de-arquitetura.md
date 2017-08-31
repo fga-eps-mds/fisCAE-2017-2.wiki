@@ -4,7 +4,8 @@
 
 ## 1.2 Escopo     
 <p align="justify">Este artefato documenta a arquitetura a ser implementada no software e abrange assuntos relacionados à metas e restrições arquiteturais, visões de casos de uso, processos, implementação, dados e lógica além de questões de desempenho, tamanho e qualidade relacionados ao projeto fisCAE.</p>
-## 1.3 Definições, Acrônimos e Abreviações.     
+
+# 1.3 Definições, Acrônimos e Abreviações.     
 <p align="justify">Alguns dos acrônimos, definições e abreviações usados neste documento são:</p>	  
 <li>FNDE – Fundo nacional de desenvolvimento da educação.</li>   	
 <li>Pnae - Programa nacional de alimentação escolar.</li>	    
@@ -63,7 +64,8 @@ O sistema lidará com informações sensíveis que devem ter acesso restrito à 
 # 6. Visão de Processos
 
 # 7. Visão de Implantação
-<p align="justify">O software será implementado de forma que seja possível utilizá-lo em qualquer browser (navegador). Será hospedado em um servidor que será escolhido e configurado de acordo com as necessidades do projeto.</p>
+<p align="justify">O software será implementado de forma que seja possível utilizá-lo em qualquer browser (navegador). Será hospedado em um servidor que será escolhido e configurado de acordo com as necessidades do projeto.</p>.  
+
 # 8. Visão da Implementação.         
 
 ## 8.1 Visão Geral.       
@@ -71,15 +73,15 @@ O sistema lidará com informações sensíveis que devem ter acesso restrito à 
 
 ## 8.2 Camadas
 
-## 8.2.1 Model
+### 8.2.1 Model
 
 <p align="justify">É nessa camada que se implementa as classes que serão responsáveis por definir as informações que estarão presentes na tabela de dados (banco de dados) e como esses dados serão acessados , validados , relacionados e etc. Isto é, a model é responsável por conter todas as informações referentes à manipulação de dados.</p>
  
-## 8.2.2 View
+### 8.2.2 View
 
 <p align="justify">A responsabilidade da camada de view é encapsular a lógica responsável para processar o pedido do usuário e retornar uma resposta. Esta resposta pode ser uma página web, uma imagem, uma página de erro, o que o desenvolvedor da view especificar.</p>
 
-## 8.2.3 Template
+### 8.2.3 Template
 	
 <p align="justify">Template é a camada mais externa e visual do software, é basicamente a interface aparente ao usuário, é nessa camada que se define como os dados das camadas inferiores serão apresentados.</p>
 
