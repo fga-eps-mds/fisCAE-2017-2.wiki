@@ -4,15 +4,27 @@
 * [Canvas](#)
 * [Folha de Estilo](#)
 
-## MDS
+## Métodos de Desenvolvimento de Software
+
 * [Documento de Visão](https://github.com/fga-gpp-mds/2017.2-Grupo12/wiki/Documento-de-vis%C3%A3o)
 * [Documento de Arquitetura](https://github.com/fga-gpp-mds/2017.2-Grupo12/wiki/Documento-de-arquitetura)
 * [Especificação Suplementar](#)
 * [Especificação dos Casos de Uso](#)
 
-## GPP
-* [Termo de Abertura](#)
-* [Estrutura Analítica do Projeto](#)
+## Gestão de Portfólios e Projetos
+* [Termo de Abertura do Projeto](#)
+* [Plano de Gerenciamento do Projeto](#)
+  - [Estrutura Analítica do Projeto](#)
+* [Plano de Gerenciamento de Escopo](#)
+* [Plano de Gerenciamento de Tempo](#)
+* [Plano de Gerenciamento de Riscos](#)
+  - [Relatório de Acompanhamento de Riscos](#)
+* [Plano de Gerenciamento de Custos](#)
+* [Plano de Gerenciamento de Qualidade](#)
+* [Plano de Gerenciamento dos Recursos Humanos](#)
+* [Plano de Gerenciamento de Configuração](#)
+* [Plano de Gerenciamento de Comunicação](#)
+* [Plano de Gerenciamento das Partes Interessadas](#)
 
 ***
 #### [Membros da Equipe](https://github.com/fga-gpp-mds/2017.2-Grupo12/wiki/Membros-do-grupo)
