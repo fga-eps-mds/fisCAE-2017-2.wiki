@@ -1,5 +1,27 @@
-# Sumário
+<b><p align="center"> 
+<img src="http://henriquedutra.com.br/wp-content/uploads/2017/08/fisCAElogo.png">
+</p></br>
 
-1 - [[Membros do grupo|Membros do grupo]]      
-2 - [Documento de visão](https://github.com/fga-gpp-mds/2017.2-Grupo12/wiki/Documento-de-visão)      
-3 -  [Documento de arquitetura](https://github.com/fga-gpp-mds/2017.2-Grupo12/wiki/Documento-de-arquitetura)
+# Projeto fisCAE
+Bem vindo ao projeto fisCAE, plataforma criada pelos membros do Grupo 12 das matérias de Métodos de Desenvolvimento de Software (MDS) e Gestão de Portfólios e Projetos de Software (GPP) da Universidade de Brasília, Campus Gama (FGA)
+
+## Equipe de Desenvolvimento
+Nome | Email | Git
+----------|-------|-------------  
+|Amanda Bezerra da Silva|emaildaamandasilva@gmail.com |[amandabezerra](https://github.com/amandabezerra)
+|Eduardo Júnio Veloso Rodrigues|eduardojvr10@gmail.com |[Eduardojvr](https://github.com/Eduardojvr) 
+|José Aquiles Guedes Rezende|mksgalvao@gmail.com |[aquiles23](https://github.com/aquiles23)           
+|Luís Bruno Fidelis |l_brunofidelis@yahoo.com.br |[lbruno55](https://github.com/lbruno55)          
+|Mateus Augusto Sousa e Silva|eduardojvr10@gmail.com |[Mateusas3s](https://github.com/Mateusas3s)        
+|Miguel Siqueira Santos|miguelisdemir@gmail.com |[miguelisdemir](https://github.com/miguelisdemir)      
+|Mônica Karoline Silva Galvão|mksgalvao@gmail.com |[mksgalvao](https://github.com/mksgalvao)      
+
+## Equipe de Gerência
+Nome | Email | Git
+----------|-------|-------------       
+|Henrique Lopes Dutra| hlopes1331@gmail.com |[henriquedutra](https://github.com/henriquedutra)
+|Hugo da Silva de Freitas Catarino|hugocatarino1@gmail.com |[hugocatarino](https://github.com/hugocatarino)     
+|Marcelo Martins de Oliveira|martins.oliveira.mo@gmail.com |[oliveiraMarcelo](https://github.com/oliveiraMarcelo)
+|Matheus Henrique Sousa Costa|matheus.bionicle@gmail.com |[matheusherique](https://github.com/matheusherique)     
+|Ramon Silva Sales|ramon.silvasales@gmail.com |[ramonsales](https://github.com/ramonsales)     
+   
