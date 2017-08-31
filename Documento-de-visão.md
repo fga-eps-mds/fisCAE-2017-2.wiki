@@ -4,10 +4,10 @@
 | --- | --- | --- | --- |
 | 18/08/2017 | 0.1 | Criação do documento. | Mônica Galvão |
 | 18/08/2017 | 0.2 | Criação da seção 1 | Mônica Galvão |
-| 19/08/2017 | 0.3 | Criação das seções 2 e 3 | Eduardo Júnio, Luís Bruno, Amanda Bezerra, Mateus Sousa |
-| 24/08/2017 | 0.4 | Estruturação do documento. | Amanda Bezerra, Luís Bruno, Eduardo Júnio |
+| 19/08/2017 | 0.3 | Criação das seções 2 e 3 | Eduardo Júnio, Luis Bruno, Amanda Bezerra, Mateus Sousa |
+| 24/08/2017 | 0.4 | Estruturação do documento. | Amanda Bezerra, Luis Bruno, Eduardo Júnio |
 | 24/08/2017 | 0.5 | Alterações nas seções 4.3 e 5, 6, 7 e 8 | Amanda Bezerra, Mateus Sousa |
-| 30/08/2017 | 0.6 | Atualização da seção 3.2 | Eduardo Júnio |
+| 30/08/2017 | 0.6 | Atualizações de revisão | Eduardo Júnio, Luis Bruno |
 ## Sumário
 1. [Introdução](https://github.com/fga-gpp-mds/2017.2-Grupo12/wiki/Documento-de-visão#1introdu%C3%A7%C3%A3o)   
   1.1.
@@ -58,12 +58,12 @@
 
 # 1.Introdução
 ## 1.1 Propósito
-<p align="justify">Esse documento tem por objetivo discorrer , expor e direcionar as nuances do desenvolvimento do projeto “De olho na merenda”.</p>
+<p align="justify">Esse documento tem por objetivo discorrer , expor e direcionar as nuances do desenvolvimento do projeto FisCAE.</p>
 
 ## 1.2 Escopo
 <p align="justify">Esse projeto tem por objetivo criar um canal de comunicação eficiente entre os conselheiros alimentares escolares (CAEs) e os fiscais do Tribunal de Contas da União (TCU) a fim de otimizar o processo de fiscalização do uso de verbas destinadas à merenda escolar evitando fraudes e a má qualidade do serviço prestado.
-O Programa Nacional de alimentação Escolar (PNAE) responsável por repassar as verbas destinadas a merenda das escolas públicas brasileiras e regulamentar esse processo, enfrenta problemas tais como a logística de fiscalizar o uso correto do valor repassado tendo em vista que moramos em um país de dimensões continentais. Para tanto, fora criado um grupo de conselheiros em cada escola (CAEs) a fim de tentar amenizar esses problemas. Atualmente é feito por meio de uso de cartilhas e denúncias regulares, por telefone e etc.
-A solução requisitada e proposta no nosso software a ser implementado, deve facilitar a comunicação e as possíveis denúncias de irregularidades no que diz respeito ao uso da verba destinada à merenda escolar no Brasil. O canal de comunicação deve ser confiável e vai interligar os conselhos alimentares escolares aos fiscais responsáveis pelas auditorias do TCU, sendo aberto também a sociedade civil.</p>
+O Programa Nacional de alimentação Escolar (PNAE) responsável por repassar as verbas destinadas a merenda das escolas públicas brasileiras e regulamentar esse processo, enfrenta problemas tais como a logística de fiscalizar o uso correto do valor repassado tendo em vista que moramos em um país de dimensões continentais. Para tanto, fora criado um grupo de conselheiros em cada município (CAEs) a fim de tentar amenizar esses problemas. Atualmente a fiscalização é realizada através de ações que estão contidas nas cartilhas e denúncias regulares, por telefone e etc. A solução requisitada e proposta no nosso software a ser implementado é coletar os dados provenientes das ações realizadas pelos conselhos e disponibilizá-los na nuvem cívica.
+</p>
 
 ## 1.3 Definições, acrônimos e abreviações
 <p align="justify">Alguns dos acrônimos, definições e abreviações usados neste documento são:</p>
@@ -72,7 +72,7 @@ A solução requisitada e proposta no nosso software a ser implementado, deve fa
 + PNAE - Programa nacional de alimentação escolar.
 + SIGECON - Sistema de gestão de conselhos.
 + SIGPC - Sistema de Gestão de Prestação de Contas
-+ CAEs - Conselhos alimentares escolares.
++ CAEs - Conselhos de alimentação escolar.
 + TCU - Tribunal de contas da união.
 + MDS - disciplina Métodos de Desenvolvimento de Software.
 + GPP - disciplina Gestão de Portfólios e Projetos de Software.
@@ -83,13 +83,13 @@ A solução requisitada e proposta no nosso software a ser implementado, deve fa
 http://portal.tcu.gov.br/main.jsp?lumPageId=8A8182A25B4A7A25015B5E1770516ECC&previewItemId=8A8182A25B4A7A25015B5E21D1AA2BB0&lumItemId=8A8182A25B4A7A25015B5E21D1CD2BB4 	 	
 
 ## 1.5 Visão geral
-<p align="justify">Este documento tem por objetivo detalhar as características do projeto “De olho na merenda” e do software a ser produzido a partir da análise da problemática a ser solucionada.
+<p align="justify">Este documento tem por objetivo detalhar as características do projeto FisCAE e do software a ser produzido a partir da análise da problemática a ser solucionada.
 Sendo assim, a primeira parte do documento especifica o problema a ser solucionado, bem como as ferramentas necessárias para resolvê-lo.</p>
 
 # 2.Posicionamento
 ## 2.1 Oportunidade de Negócios
 <p align="justify">A atual maneira como é feito o processo de fiscalização do uso indevido das verbas destinadas à merenda escolar é prejudicada pela dificuldade de gerir as informações. Administrar esses dados da maneira como é feito hoje, tendo em vista um país de dimensões continentais onde há, segundo o IBGE, cerca de  38 milhões de pessoas matriculadas na rede pública entre crianças e adultos, é um processo trabalhoso que demanda muito do TCU.</p>
-<p align="justify">Tendo em vista essa problemática, nosso projeto tem por objetivo facilitar a aquisição desses dados por meio de um canal seguro onde os CAEs alimentarão o banco de  dados com as informações requeridas e essas serão repassadas já organizadas e identificando possíveis fraudes para os fiscais do TCU.
+<p align="justify">Tendo em vista essa problemática, nosso projeto tem por objetivo facilitar a aquisição desses dados por meio de um canal seguro onde os CAEs alimentarão a base de dados da nuvem cívica com as informações requeridas e essas serão repassadas já organizadas e identificando possíveis fraudes para os fiscais do TCU.
 Portanto, visa-se otimizar o processo a fim de identificar fraudes, garantir a qualidade e o cumprimento das regras de execução do PNAE.</p>
 
 ## 2.2 Descrição do Problema
@@ -100,7 +100,7 @@ Portanto, visa-se otimizar o processo a fim de identificar fraudes, garantir a q
 **Uma boa solução seria** | Uma ferramenta que auxilie nas atividade de fiscalização e facilite a comunicação entre as entidades envolvidas.  
 **Para** | TCU.   
 **Que** | Deseja melhorar o processo de fiscalização da execução do PNAE.  
-**O** | De olho na merenda.   
+**O** | FisCAE.   
 **Que** | Proporciona um canal de comunicação entre os CAEs e o TCU/FNDE.    
 **Diferente da** | Forma tradicional manual       
 **Nosso produto** | Diminui a burocracia na comunicação por ser um canal direto entre os CAEs e o TCU/FNDE sem necessidade de um intermediário.   
@@ -110,7 +110,7 @@ Portanto, visa-se otimizar o processo a fim de identificar fraudes, garantir a q
 ----------|-------------
 **Para** | o TCU
 **Que** | deseja melhorar o processo de fiscalização e a execução do PNAE
-**O**  | De olho na merenda
+**O**  | FisCAE.
 **Que** | Cria um canal para onde o CAEs fornece os dados de maneira prática, segura e ágil e repassa  esses dados já organizados para os fiscais do TCU.
 **Diferente** | forma tradicional manual
 **Nosso produto** | é uma aplicação otimizada do processo atual que economiza tempo e ajuda na identificação das fraudes e no uso correto das verbas destinadas a esse fim.
@@ -120,7 +120,7 @@ Portanto, visa-se otimizar o processo a fim de identificar fraudes, garantir a q
 <p align="justify">O programa nacional de alimentação estudantil (PNAE) atende os alunos de toda a educação básica (educação infantil, ensino fundamental, ensino médio e educação de jovens e adultos) matriculados em escolas públicas, filantrópicas e em entidades comunitárias (conveniadas com o poder público). No último censo, 38 milhões de pessoas estavam matriculadas na rede pública de ensino sendo beneficiárias desse programa.
 Existem mais de 80 mil conselheiros da alimentação escolar espalhados pelo Brasil que acompanham a execução do PNAE para garantir que os recursos financeiros dedicados à merenda escolar sejam devidamente aproveitados.
 Atualmente os conselheiros utilizam métodos manuais pouco eficientes frente à grande necessidade do TCU de controlar os recursos públicos  para realizar suas funções.
-O objetivo do projeto “DE OLHO NA MERENDA” é otimizar o processo de fiscalização facilitando a comunicação do conselho com os fiscais e tornando os dados mais acessíveis e inteligíveis ajudando na identificação de fraudes e a consequente punição da mesma, tornando o PNAE e o uso das verbas públicas destinadas a esse fim mais eficientes.</p>
+O objetivo do projeto FisCAE é otimizar o processo de fiscalização facilitando a comunicação do conselho com os fiscais e tornando os dados mais acessíveis e inteligíveis ajudando na identificação de fraudes e a consequente punição da mesma, tornando o PNAE e o uso das verbas públicas destinadas a esse fim mais eficientes.</p>
 
 ### 3.2 Resumo dos envolvidos      
 
@@ -180,7 +180,7 @@ O projeto visa a criação de uma aplicação web capaz de auxiliar nesse proces
 **Descrição** | O CAE é um órgão colegiado de caráter fiscalizador, permanente, deliberativo e de assessoramento.     
 **Tipo** | Conselho responsável por repassar os relatórios com as informações a respeito da merenda escolar de cada escola.     
 **Responsabilidades** | Fiscalizar o uso da verba repassada pelo PNAE para as escolas por meio de pareceres conclusivos e relatórios baseados na cartilha do CAE que são repassados ao TCU.     
-**Critérios de sucesso** | Cumprimento das resoluções da cartilha, envio dos pareceres aos fiscais a fim de manter a qualidade da merenda escolar na sua escola.      
+**Critérios de sucesso** | Cumprimento das resoluções da cartilha, envio dos pareceres aos fiscais a fim de manter a qualidade da merenda escolar nas escolas.      
 **Envolvimento** | Alto.     
 **Comentários / Problemas** |  Atualmente os pareceres são submetidos de maneira manual, a ideia é criar um portal que seja de fácil acesso o preenchimento para engajar os conselhos a manter as informações sempre atualizadas contudo espera-se que eles tenham o mínimo de instrução para fazer uso da tecnologia.     
 
