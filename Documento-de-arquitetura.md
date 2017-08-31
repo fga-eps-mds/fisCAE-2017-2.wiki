@@ -1,1 +1,54 @@
-1.Documento
+# 1. Introdução
+## 1.1 Finalidade
+
+## 1.2 Escopo
+## 1.3 Definições, Acrônimos e Abreviações
+
+
+## 1.4 Referências
+
+## 1.5 Visão Geral 
+
+# 2. Representação da Arquitetura
+
+# 3. Metas e Restrições da Arquitetura
+
+
+## 3.1 Ambiente e Ferramentas de Desenvolvimento
+
+## 3.2 Segurança
+
+
+# 4. Visão de Casos de Uso 
+
+## 4.1 Realizações de Casos de Uso
+
+# 5. Visão Lógica 
+
+## 5.1 Visão Geral
+## 5.2 Pacotes de Design Significativos do Ponto de Vista da Arquitetura
+
+# 6. Visão de Processos
+
+# 7. Visão de Implantação
+
+# 8. Visão da Implementação
+
+## 8.1 Visão Geral
+
+## 8.2 Camadas
+
+#### 8.2.1 Model
+
+ 
+### 8.2.2 View
+
+
+### 8.2.3 Template
+	
+
+# 9. Visão de Dados (opcional)
+
+# 10. Tamanho e Desempenho 
+
+# 11. Qualidade 
