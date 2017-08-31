@@ -36,17 +36,17 @@ E o por fim, a view que é  responsável por receber todas as requisições do u
 ## 3.1 Ambiente e Ferramentas de Desenvolvimento
 <p align="justify">O sistema será desenvolvido para funcionar em todos os navegadores web e terá comportamento responsivo, portanto adaptando-se adequadamente a navegadores desktop e mobile.
 Todos os recursos do sistema deverão estar disponível em Português(Brasil).
-As ferramentas de desenvolvimento serão:
-    + Linguagem Python em sua última versão oficial 3.6.2;
-    + Framework Django em sua última versão oficial 1.11.4.</p>
+As ferramentas de desenvolvimento serão:</p>
+
++ Linguagem Python em sua última versão oficial 3.6.2;
++ Framework Django em sua última versão oficial 1.11.4.
 
 ## 3.2 Segurança
 <p align="justify">O sistema lidará com informações sensíveis que devem ter acesso restrito à Conselheiros e Fiscais do TCU, portanto, será utilizado sistema de autenticação com gerenciamento de níveis de acesso distintos para Conselheiros e Fiscais do TCU.
-O sistema lidará com informações sensíveis que devem ter acesso restrito à Conselheiros e Fiscais do TCU, assim, os seguintes aspectos da segurança deverão ser cobertos:
-    + Autenticação: para ter acesso aos recursos do sistema o usuário deverá logar-se utilizando senha e um identificador como e-mail ou nome de usuário cadastrado e devidamente aprovado;
-    + Autorização: os níveis de acesso aos recursos irão variar de acordo com o perfil do usuário (Conselheiro ou Fiscal).</p>
+O sistema lidará com informações sensíveis que devem ter acesso restrito à Conselheiros e Fiscais do TCU, assim, os seguintes aspectos da segurança deverão ser cobertos:</p>
 
-
++ Autenticação: para ter acesso aos recursos do sistema o usuário deverá logar-se utilizando senha e um identificador como e-mail ou nome de usuário cadastrado e devidamente aprovado;
++ Autorização: os níveis de acesso aos recursos irão variar de acordo com o perfil do usuário (Conselheiro ou Fiscal).
 ## 3.1 Ambiente e Ferramentas de Desenvolvimento
 
 ## 3.2 Segurança
@@ -89,8 +89,8 @@ O sistema lidará com informações sensíveis que devem ter acesso restrito à 
 # 9. Visão de Dados (opcional)
 
 # 10. Tamanho e Desempenho 
-<p align="justify">O sistema será desenvolvido para suportar cerca de 80 mil usuários ativos, que corresponde à quantidade de Conselheiros da Alimentação Escolar que existem atualmente no Brasil que tem 8516000 km² de área.  Somente será possível ser acessado com internet.</p>
-
+<p align="justify">O sistema será desenvolvido para suportar cerca de 80 mil usuários ativos, que corresponde à quantidade de Conselheiros da Alimentação Escolar que existem atualmente no Brasil.</p>
+<p align="justify">O tempo de resposta do sistema pode ser afetado pela qualidade da internet do usuário, mas como visa atender uma grande quantidade de usuários ativos e tratar um grande volume de dados, o sistema será desenvolvido de modo a identificar e elimar gargalos de desempenho.</p>
 # 11. Qualidade 
 
 <p align="justify">O Django e sua arquitetura MTV propõe um desenvolvimento rápido, elegante e com menos uso de códigos, o que é uma grande vantagem em nosso projeto. Sua premissa, don’t repeat yourself (não se repita), possui um reaproveitamento de código onde suas classes e funções podem ser reutilizadas dentro de seu escopo. Outra grande qualidade do django é sua parte administrativa (Admin), em que fornece uma interface completa automaticamente, a partir dos models no banco de dados, que controlam e gerenciam o conteúdo.</p>
