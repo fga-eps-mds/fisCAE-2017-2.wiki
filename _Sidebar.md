@@ -12,7 +12,7 @@
 * [Especificação dos Casos de Uso](#)
 
 ## Gestão de Portfólios e Projetos
-* [Termo de Abertura do Projeto](#)
+* [Termo de Abertura do Projeto](https://github.com/fga-gpp-mds/2017.2-Grupo12/wiki/Termo-de-Abertura)
 * [Plano de Gerenciamento do Projeto](#)
   - [Estrutura Analítica do Projeto](#)
 * [Plano de Gerenciamento de Escopo](#)
