@@ -58,7 +58,7 @@
 
 # 1.Introdução
 ## 1.1 Propósito
-<p align="justify">Esse documento tem por objetivo discorrer , expor e direcionar as nuances do desenvolvimento do projeto FisCAE.</p>
+<p align="justify">Esse documento tem por objetivo discorrer , expor e direcionar as nuances do desenvolvimento do projeto fisCAE.</p>
 
 ## 1.2 Escopo
 <p align="justify">Esse projeto tem por objetivo criar um canal de comunicação eficiente entre os conselheiros alimentares escolares (CAEs) e os fiscais do Tribunal de Contas da União (TCU) a fim de otimizar o processo de fiscalização do uso de verbas destinadas à merenda escolar evitando fraudes e a má qualidade do serviço prestado.
@@ -83,7 +83,7 @@ O Programa Nacional de alimentação Escolar (PNAE) responsável por repassar as
 http://portal.tcu.gov.br/main.jsp?lumPageId=8A8182A25B4A7A25015B5E1770516ECC&previewItemId=8A8182A25B4A7A25015B5E21D1AA2BB0&lumItemId=8A8182A25B4A7A25015B5E21D1CD2BB4 	 	
 
 ## 1.5 Visão geral
-<p align="justify">Este documento tem por objetivo detalhar as características do projeto FisCAE e do software a ser produzido a partir da análise da problemática a ser solucionada.
+<p align="justify">Este documento tem por objetivo detalhar as características do projeto fisCAE e do software a ser produzido a partir da análise da problemática a ser solucionada.
 Sendo assim, a primeira parte do documento especifica o problema a ser solucionado, bem como as ferramentas necessárias para resolvê-lo.</p>
 
 # 2.Posicionamento
@@ -100,7 +100,7 @@ Portanto, visa-se otimizar o processo a fim de identificar fraudes, garantir a q
 **Uma boa solução seria** | Uma ferramenta que auxilie nas atividade de fiscalização e facilite a comunicação entre as entidades envolvidas.  
 **Para** | TCU.   
 **Que** | Deseja melhorar o processo de fiscalização da execução do PNAE.  
-**O** | FisCAE.   
+**O** | fisCAE.   
 **Que** | Proporciona um canal de comunicação entre os CAEs e o TCU/FNDE.    
 **Diferente da** | Forma tradicional manual       
 **Nosso produto** | Diminui a burocracia na comunicação por ser um canal direto entre os CAEs e o TCU/FNDE sem necessidade de um intermediário.   
@@ -110,7 +110,7 @@ Portanto, visa-se otimizar o processo a fim de identificar fraudes, garantir a q
 ----------|-------------
 **Para** | o TCU
 **Que** | deseja melhorar o processo de fiscalização e a execução do PNAE
-**O**  | FisCAE.
+**O**  | fisCAE.
 **Que** | Cria um canal para onde o CAEs fornece os dados de maneira prática, segura e ágil e repassa  esses dados já organizados para os fiscais do TCU.
 **Diferente** | forma tradicional manual
 **Nosso produto** | é uma aplicação otimizada do processo atual que economiza tempo e ajuda na identificação das fraudes e no uso correto das verbas destinadas a esse fim.
@@ -120,7 +120,7 @@ Portanto, visa-se otimizar o processo a fim de identificar fraudes, garantir a q
 <p align="justify">O programa nacional de alimentação estudantil (PNAE) atende os alunos de toda a educação básica (educação infantil, ensino fundamental, ensino médio e educação de jovens e adultos) matriculados em escolas públicas, filantrópicas e em entidades comunitárias (conveniadas com o poder público). No último censo, 38 milhões de pessoas estavam matriculadas na rede pública de ensino sendo beneficiárias desse programa.
 Existem mais de 80 mil conselheiros da alimentação escolar espalhados pelo Brasil que acompanham a execução do PNAE para garantir que os recursos financeiros dedicados à merenda escolar sejam devidamente aproveitados.
 Atualmente os conselheiros utilizam métodos manuais pouco eficientes frente à grande necessidade do TCU de controlar os recursos públicos  para realizar suas funções.
-O objetivo do projeto FisCAE é otimizar o processo de fiscalização facilitando a comunicação do conselho com os fiscais e tornando os dados mais acessíveis e inteligíveis ajudando na identificação de fraudes e a consequente punição da mesma, tornando o PNAE e o uso das verbas públicas destinadas a esse fim mais eficientes.</p>
+O objetivo do projeto fisCAE é otimizar o processo de fiscalização facilitando a comunicação do conselho com os fiscais e tornando os dados mais acessíveis e inteligíveis ajudando na identificação de fraudes e a consequente punição da mesma, tornando o PNAE e o uso das verbas públicas destinadas a esse fim mais eficientes.</p>
 
 ### 3.2 Resumo dos envolvidos      
 
