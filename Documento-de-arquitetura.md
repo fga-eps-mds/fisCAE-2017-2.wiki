@@ -1,5 +1,6 @@
 # 1. Introdução
-## 1.1 Finalidade
+## 1.1 Finalidade.  
+<p align ="justify">Este documento tem por objetivo selecionar e demonstrar as decisões arquiteturais significativas que foram tomadas em relação ao implementação do projeto “fisCAE”, desenvolvido pelos alunos da  disciplina de Métodos de Desenvolvimento de Software, gerido pelos alunos da disciplina Gestão de Portfólios e Projetos de Software, e que possui como cliente representando o Tribunal de contas da União a senhora Marcela de Oliveira Timoteo.</p> 
 
 ## 1.2 Escopo
 ## 1.3 Definições, Acrônimos e Abreviações
@@ -54,4 +55,3 @@
 # 11. Qualidade 
 
 <p align="justify">O Django e sua arquitetura MTV propõe um desenvolvimento rápido, elegante e com menos uso de códigos, o que é uma grande vantagem em nosso projeto. Sua premissa, don’t repeat yourself (não se repita), possui um reaproveitamento de código onde suas classes e funções podem ser reutilizadas dentro de seu escopo. Outra grande qualidade do django é sua parte administrativa (Admin), em que fornece uma interface completa automaticamente, a partir dos models no banco de dados, que controlam e gerenciam o conteúdo.</p>
-
