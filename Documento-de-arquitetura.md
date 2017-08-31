@@ -3,8 +3,17 @@
 <p align ="justify">Este documento tem por objetivo selecionar e demonstrar as decisões arquiteturais significativas que foram tomadas em relação ao implementação do projeto “fisCAE”, desenvolvido pelos alunos da  disciplina de Métodos de Desenvolvimento de Software, gerido pelos alunos da disciplina Gestão de Portfólios e Projetos de Software, e que possui como cliente representando o Tribunal de contas da União a senhora Marcela de Oliveira Timoteo.</p> 
 
 ## 1.2 Escopo
+<p align="justify">Este artefato documenta a arquitetura a ser implementada no software e abrange assuntos relacionados à metas e restrições arquiteturais, visões de casos de uso, processos, implementação, dados e lógica além de questões de desempenho, tamanho e qualidade relacionados ao projeto fisCAE.</p>
 ## 1.3 Definições, Acrônimos e Abreviações
-
+Alguns dos acrônimos, definições e abreviações usados neste documento são:	
+<li>FNDE – Fundo nacional de desenvolvimento da educação.</li>   	
+<li>Pnae - Programa nacional de alimentação escolar.</li>	    
+<li>CAEs – Conselhos de alimentação escolar.</li>   
+<li>SIGECON - Sistema de gestão de conselhos.</li>   
+<li>SIGPC - Sistema de Gestão de Prestação de Contas.</li>    
+<li>TCU – Tribunal de contas da união.</li>	
+<li>MDS - Disciplina Métodos de Desenvolvimento de Software.</li>   	
+<li>GPP - Disciplina Gestão de Portfólios e Projetos de Software.</li>
 
 ## 1.4 Referências
 
