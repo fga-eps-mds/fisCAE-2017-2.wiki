@@ -2,10 +2,10 @@
 ## 1.1 Finalidade.  
 <p align ="justify">Este documento tem por objetivo selecionar e demonstrar as decisões arquiteturais significativas que foram tomadas em relação ao implementação do projeto “fisCAE”, desenvolvido pelos alunos da  disciplina de Métodos de Desenvolvimento de Software, gerido pelos alunos da disciplina Gestão de Portfólios e Projetos de Software, e que possui como cliente representando o Tribunal de contas da União a senhora Marcela de Oliveira Timoteo.</p> 
 
-## 1.2 Escopo
+## 1.2 Escopo     
 <p align="justify">Este artefato documenta a arquitetura a ser implementada no software e abrange assuntos relacionados à metas e restrições arquiteturais, visões de casos de uso, processos, implementação, dados e lógica além de questões de desempenho, tamanho e qualidade relacionados ao projeto fisCAE.</p>
-## 1.3 Definições, Acrônimos e Abreviações
-Alguns dos acrônimos, definições e abreviações usados neste documento são:	
+## 1.3 Definições, Acrônimos e Abreviações.     
+<p align="justify">Alguns dos acrônimos, definições e abreviações usados neste documento são:</p>	  
 <li>FNDE – Fundo nacional de desenvolvimento da educação.</li>   	
 <li>Pnae - Programa nacional de alimentação escolar.</li>	    
 <li>CAEs – Conselhos de alimentação escolar.</li>   
@@ -14,27 +14,41 @@ Alguns dos acrônimos, definições e abreviações usados neste documento são:
 <li>TCU – Tribunal de contas da união.</li>	
 <li>MDS - Disciplina Métodos de Desenvolvimento de Software.</li>   	
 <li>GPP - Disciplina Gestão de Portfólios e Projetos de Software.</li>
+<li>MVC - Arquitetura padrão Model View Controller.</li>
+<li>MTC - Arquitetura padrão do Django, Model, template, view.</li>
+<li>HTML - HyperText Markup Language, linguagem padrão para construção de páginas web.</li>
+<li>XML - Extensible Markup Language, linguagem de marcação usada para diversas finalidades de estruturação de ambientes visuais ou interfaces.</li>
+
 
 ## 1.4 Referências
 
 ## 1.5 Visão Geral 
+<p align="justify">Este documento faz a descrição e o detalhamento das características arquiteturais identificando possíveis problema relacionados a arquitetura do software “fisCAE” a ser desenvolvido. Inicialmente apresentamos a arquitetura da solução proposta por nós, em seguida sao descritas as metas e restrições desta arquitetura. Ao longo do documento será especificado os diagramas de casos de uso, os pacotes e classes, além da representação da modelagem de dados. Serão apresentadas também os recursos que definem tamanho, desempenho e qualidade do software, além das nuances da arquitetura do software propriamente dito.</p> 
 
 # 2. Representação da Arquitetura
+<p align="justify">Nosso projeto utilizará a arquitetura MTV (model, template, view), que trata-se de um padrão de arquitetura de software baseada na MVC mas adaptada pela framework Django. Ela separa a aplicação em 3 camadas tal como a tradicional MVC. Na MVC existe a  camada de interação do usuário(view), a camada de manipulação dos dados(model) e a camada de controle(controller). Já no modelo que optamos, existe a model que manipula dos dados, a camada template que funciona como se fosse a view, onde há a interação com o usuário e a camada view, que agora é como se fosse a controller, onde ficam as ações e trata as requisições do usuário.	
+Sendo assim, a  camada de modelo é onde se manipula os dados. Nessa camada os dados serão lidos, escritos e validados. Tudo que diz respeito aos dados serão tratados aqui. Por exemplo a validação dos dados de login do usuário será feita na camada model. 
+A camada template, é a camada responsável por “comunicar-se com o usuário”. É onde as funcionalidades são mostradas na tela, usualmente é feita em XML ou HTML. 
+E o por fim, a view que é  responsável por receber todas as requisições do usuário. Seus métodos chamados actions são responsáveis por uma página, controlando qual model usar e qual template será mostrado ao usuário.</p>
 
 # 3. Metas e Restrições da Arquitetura
-
 ## 3.1 Ambiente e Ferramentas de Desenvolvimento
-O sistema será desenvolvido para funcionar em todos os navegadores web e terá comportamento responsivo, portanto adaptando-se adequadamente a navegadores desktop e mobile.
+<p align="justify">O sistema será desenvolvido para funcionar em todos os navegadores web e terá comportamento responsivo, portanto adaptando-se adequadamente a navegadores desktop e mobile.
 Todos os recursos do sistema deverão estar disponível em Português(Brasil).
 As ferramentas de desenvolvimento serão:
     + Linguagem Python em sua última versão oficial 3.6.2;
-    + Framework Django em sua última versão oficial 1.11.4.
+    + Framework Django em sua última versão oficial 1.11.4.</p>
 
 ## 3.2 Segurança
-O sistema lidará com informações sensíveis que devem ter acesso restrito à Conselheiros e Fiscais do TCU, portanto, será utilizado sistema de autenticação com gerenciamento de níveis de acesso distintos para Conselheiros e Fiscais do TCU.
+<p align="justify">O sistema lidará com informações sensíveis que devem ter acesso restrito à Conselheiros e Fiscais do TCU, portanto, será utilizado sistema de autenticação com gerenciamento de níveis de acesso distintos para Conselheiros e Fiscais do TCU.
 O sistema lidará com informações sensíveis que devem ter acesso restrito à Conselheiros e Fiscais do TCU, assim, os seguintes aspectos da segurança deverão ser cobertos:
     + Autenticação: para ter acesso aos recursos do sistema o usuário deverá logar-se utilizando senha e um identificador como e-mail ou nome de usuário cadastrado e devidamente aprovado;
-    + Autorização: os níveis de acesso aos recursos irão variar de acordo com o perfil do usuário (Conselheiro ou Fiscal).
+    + Autorização: os níveis de acesso aos recursos irão variar de acordo com o perfil do usuário (Conselheiro ou Fiscal).</p>
+
+
+## 3.1 Ambiente e Ferramentas de Desenvolvimento
+
+## 3.2 Segurança
 
 
 # 4. Visão de Casos de Uso 
@@ -49,25 +63,31 @@ O sistema lidará com informações sensíveis que devem ter acesso restrito à 
 # 6. Visão de Processos
 
 # 7. Visão de Implantação
+<p align="justify">O software será implementado de forma que seja possível utilizá-lo em qualquer browser (navegador). Será hospedado em um servidor que será escolhido e configurado de acordo com as necessidades do projeto.</p>
+# 8. Visão da Implementação.         
 
-# 8. Visão da Implementação
-
-## 8.1 Visão Geral
+## 8.1 Visão Geral.       
+<p align="justify">Será desenvolvido um sistema baseado em camadas MTV (model, template e view), modelo esse utilizado pelo framework Django. A separação em camadas permite tornar independente, uma das outras,  a lógica utilizada em cada camada, permitindo assim a modificação dessas camadas sem alterar o funcionamento das outras. Além disso,como pode se observar na imagem abaixo (figura 2), o sistema baseado em camadas permite uma melhor visualização da forma como as informações são tratadas no sistema, sendo cada camada responsável por uma determinada tarefa dentro do software.</p>
 
 ## 8.2 Camadas
 
-#### 8.2.1 Model
+## 8.2.1 Model
 
+<p align="justify">É nessa camada que se implementa as classes que serão responsáveis por definir as informações que estarão presentes na tabela de dados (banco de dados) e como esses dados serão acessados , validados , relacionados e etc. Isto é, a model é responsável por conter todas as informações referentes à manipulação de dados.</p>
  
-### 8.2.2 View
+## 8.2.2 View
 
+<p align="justify">A responsabilidade da camada de view é encapsular a lógica responsável para processar o pedido do usuário e retornar uma resposta. Esta resposta pode ser uma página web, uma imagem, uma página de erro, o que o desenvolvedor da view especificar.</p>
 
-### 8.2.3 Template
+## 8.2.3 Template
 	
+<p align="justify">Template é a camada mais externa e visual do software, é basicamente a interface aparente ao usuário, é nessa camada que se define como os dados das camadas inferiores serão apresentados.</p>
+
 
 # 9. Visão de Dados (opcional)
 
 # 10. Tamanho e Desempenho 
+<p align="justify">O sistema será desenvolvido para suportar cerca de 80 mil usuários ativos, que corresponde à quantidade de Conselheiros da Alimentação Escolar que existem atualmente no Brasil que tem 8516000 km² de área.  Somente será possível ser acessado com internet.</p>
 
 # 11. Qualidade 
 
