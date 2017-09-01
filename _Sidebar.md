@@ -14,7 +14,7 @@
 ## Gestão de Portfólios e Projetos
 * [Termo de Abertura do Projeto](https://github.com/fga-gpp-mds/2017.2-Grupo12/wiki/Termo-de-Abertura)
 * [Plano de Gerenciamento do Projeto](#)
-  - [Estrutura Analítica do Projeto](#)
+  - [Estrutura Analítica do Projeto](https://github.com/fga-gpp-mds/2017.2-Grupo12/wiki/Estrutura-Anal%C3%ADtica-do-Projeto---EAP)
 * [Plano de Gerenciamento de Escopo](#)
 * [Plano de Gerenciamento de Tempo](#)
 * [Plano de Gerenciamento de Riscos](#)
