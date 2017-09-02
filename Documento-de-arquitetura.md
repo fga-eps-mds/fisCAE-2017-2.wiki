@@ -1,4 +1,4 @@
-# 1. Introdução
+``# 1. Introdução
 ## 1.1 Finalidade.  
 <p align ="justify">Este documento tem por objetivo selecionar e demonstrar as decisões arquiteturais significativas que foram tomadas em relação ao implementação do projeto “fisCAE”, desenvolvido pelos alunos da  disciplina de Métodos de Desenvolvimento de Software, gerido pelos alunos da disciplina Gestão de Portfólios e Projetos de Software, e que possui como cliente representando o Tribunal de contas da União a senhora Marcela de Oliveira Timoteo.</p> 
 
@@ -57,7 +57,7 @@ O sistema lidará com informações sensíveis que devem ter acesso restrito à 
 ## 4.1 Realizações de Casos de Uso
 
 # 5. Visão Lógica 
-
+![diagrama de classes](https://i.imgur.com/tOyvllE.png)
 ## 5.1 Visão Geral
 ## 5.2 Pacotes de Design Significativos do Ponto de Vista da Arquitetura
 
