@@ -6,10 +6,10 @@
 | 03/09/2017 | 0.4 | Revisão dos tópicos 3, 7 e 10 | Amanda Bezerra |
 | 04/09/2017 | 0.5 | Estruturação do documento | Amanda Bezerra, Eduardo Júnio |
 | 04/09/2017 | 0.6 | Adição de imagens do drive e conteúdo nos tópicos 8.1.2 e 5.2 | José Aquiles |
-| 04/09/2017 | 0.7 | Visão geral dos casos de uso, tópico 4.0 e sub-tópicos | Mateus Augusto |
-
-
-
+| 04/09/2017 | 0.7 | Visão geral dos casos de uso, tópico 4.0 e sub-tópicos | Mateus Augusto |  
+| 04/09/2017 | 0.8 | Adição de conteúdo ao tópico 6 | Eduardo Júnio |
+  
+    
 ## Sumário
 
 1. [Introdução](https://github.com/fga-gpp-mds/fisCAE-2017-2/wiki/Documento-de-arquitetura#1-introdu%C3%A7%C3%A3o)       
@@ -142,6 +142,9 @@ O sistema lidará com informações sensíveis que devem ter acesso restrito à 
 ![diagrama de classes](https://i.imgur.com/tOyvllE.png)
 
 # 6. Visão de Processos
+<p align="justify">O software será implementado de forma que o mesmo possa ser utilizado simultaneamente, utilizando para isso o paralelismo (threads), em que a cada nova solicitação de conexão à base de dados, um novo processo (“processo filho”) é criado, fazendo com que o tempo de cpu do hardware sobre o qual roda o software seja compartilhado com todos os novos processos. 
+Ao fim de cada processo “filho”, o mesmo é finalizado, devolvendo à cpu a porção de tempo (tempo de cpu) utilizada, que fica disponível para ser utilizado por um novo processo.
+</p>
 
 # 7. Visão de Implantação
 <p align="justify">O software será implementado de forma que seja possível utilizá-lo em qualquer navegador web. Será hospedado em um servidor que será escolhido e configurado de acordo com as necessidades do projeto, atentando-se à necessidade de integração com a base de dados do TCU, Nuvem Cívica.</p>
