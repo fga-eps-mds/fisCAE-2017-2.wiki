@@ -6,7 +6,7 @@
 | 03/09/2017 | 0.4 | Revisão dos tópicos 3, 7 e 10 | Amanda Bezerra |
 | 04/09/2017 | 0.5 | Estruturação do documento | Amanda Bezerra |
 | 04/09/2017 | 0.6 | Adição de imagens do drive e conteúdo nos tópicos 8.1.2 e 5.2 | José Aquiles |
-| 04/09/2017 | 0.7 | Visão geral dos casos de uso, tópico 4.0 e subtópicos | José Aquiles |
+| 04/09/2017 | 0.7 | Visão geral dos casos de uso, tópico 4.0 e sub-tópicos | Mateus Augusto |
 
 
 
