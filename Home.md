@@ -12,7 +12,7 @@ Nome | Email | Git
 |Eduardo Júnio Veloso Rodrigues|eduardojvr10@gmail.com |[Eduardojvr](https://github.com/Eduardojvr) 
 |José Aquiles Guedes Rezende|jjoseaquiless@gmail.com |[aquiles23](https://github.com/aquiles23)           
 |Luís Bruno Fidelis |l_brunofidelis@yahoo.com.br |[lbruno55](https://github.com/lbruno55)          
-|Mateus Augusto Sousa e Silva|eduardojvr10@gmail.com |[Mateusas3s](https://github.com/Mateusas3s)        
+|Mateus Augusto Sousa e Silva|mateusaugusto-2009@hotmail.com |[Mateusas3s](https://github.com/Mateusas3s)        
 |Miguel Siqueira Santos|miguelisdemir@gmail.com |[miguelisdemir](https://github.com/miguelisdemir)      
 |Mônica Karoline Silva Galvão|mksgalvao@gmail.com |[mksgalvao](https://github.com/mksgalvao)      
 
