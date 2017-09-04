@@ -1,3 +1,52 @@
+| **Data** | **Versão** | **Descrição** | **Autor(es)** |
+| --- | --- | --- | --- |
+| 30/08/2017 | 0.1 | Criação do documento, template do documento de arquitetura, itens 1 e 2.  | Mônica Galvão e Amanda Bezerra|
+| 30/08/2017 | 0.3 | Adição de conteúdo aos tópicos 3 e 10 | Amanda Bezerra |
+| 03/09/2017 | 0.3 | Revisão dos tópicos 3, 7 e 10 | Amanda Bezerra |
+
+## Sumário
+
+1. [Introdução](https://github.com/fga-gpp-mds/fisCAE-2017-2/wiki/Documento-de-arquitetura#1-introdu%C3%A7%C3%A3o)       
+  1.1 [Finalidade](https://github.com/fga-gpp-mds/fisCAE-2017-2/wiki/Documento-de-arquitetura#11-finalidade)            
+  1.2 [Escopo](https://github.com/fga-gpp-mds/fisCAE-2017-2/wiki/Documento-de-arquitetura#12-escopo)    
+  1.3 [Definições, Acrônimos e Abreviações](https://github.com/fga-gpp-mds/fisCAE-2017-2/wiki/Documento-de-arquitetura#13-defini%C3%A7%C3%B5es-acr%C3%B4nimos-e-abrevia%C3%A7%C3%B5es)                  
+  1.4 [Referências](https://github.com/fga-gpp-mds/fisCAE-2017-2/wiki/Documento-de-arquitetura#14-refer%C3%AAncias)             
+  1.5 [Visão Geral](https://github.com/fga-gpp-mds/fisCAE-2017-2/wiki/Documento-de-arquitetura#15-vis%C3%A3o-geral)
+
+2. [Representação da Arquitetura](https://github.com/fga-gpp-mds/fisCAE-2017-2/wiki/Documento-de-arquitetura#2-representa%C3%A7%C3%A3o-da-arquitetura)
+
+3. [Metas e Restrições de Arquitetura](https://github.com/fga-gpp-mds/fisCAE-2017-2/wiki/Documento-de-arquitetura#3-metas-e-restri%C3%A7%C3%B5es-da-arquitetura)        
+  3.1 [Ambiente e Ferramentas de Desenvolvimento](https://github.com/fga-gpp-mds/fisCAE-2017-2/wiki/Documento-de-arquitetura#31-ambiente-e-ferramentas-de-desenvolvimento)         
+  3.2 [Segurança](https://github.com/fga-gpp-mds/fisCAE-2017-2/wiki/Documento-de-arquitetura#32-seguran%C3%A7a)         
+  3.3 [Integração de Software Pronto](https://github.com/fga-gpp-mds/fisCAE-2017-2/wiki/Documento-de-arquitetura#3-metas-e-restri%C3%A7%C3%B5es-da-arquitetura)
+
+4. [Visão de Casos de Uso](https://github.com/fga-gpp-mds/fisCAE-2017-2/wiki/Documento-de-arquitetura#4-vis%C3%A3o-de-casos-de-uso)          
+  4.1 [Atores](https://github.com/fga-gpp-mds/fisCAE-2017-2/wiki/Documento-de-arquitetura#41-atores)                
+  4.2 [Diagrama de Caso de Uso](https://github.com/fga-gpp-mds/fisCAE-2017-2/wiki/Documento-de-arquitetura#42-diagrama-de-caso-de-uso)              
+  4.3 [Descrição de Caso de Uso](https://github.com/fga-gpp-mds/fisCAE-2017-2/wiki/Documento-de-arquitetura#43-descri%C3%A7%C3%A3o-de-caso-de-uso)
+
+5. [Visão Lógica](https://github.com/fga-gpp-mds/fisCAE-2017-2/wiki/Documento-de-arquitetura#5-vis%C3%A3o-l%C3%B3gica)              
+  5.1 [Visão Geral](https://github.com/fga-gpp-mds/fisCAE-2017-2/wiki/Documento-de-arquitetura#51-vis%C3%A3o-geral)                 
+  5.2 [Pacotes de Design Significativos do Ponto de Vista da Arquitetura](https://github.com/fga-gpp-mds/fisCAE-2017-2/wiki/Documento-de-arquitetura#52-pacotes-de-design-significativos-do-ponto-de-vista-da-arquitetura)
+
+6. [Visão de Processos](https://github.com/fga-gpp-mds/fisCAE-2017-2/wiki/Documento-de-arquitetura#6-vis%C3%A3o-de-processos)
+
+7. [Visão de Implantação](https://github.com/fga-gpp-mds/fisCAE-2017-2/wiki/Documento-de-arquitetura#7-vis%C3%A3o-de-implanta%C3%A7%C3%A3o)
+
+8. [Visão de Implementação](https://github.com/fga-gpp-mds/fisCAE-2017-2/wiki/Documento-de-arquitetura#8-vis%C3%A3o-da-implementa%C3%A7%C3%A3o)         
+  8.1 [Visão Geral](https://github.com/fga-gpp-mds/fisCAE-2017-2/wiki/Documento-de-arquitetura#81-vis%C3%A3o-geral)           
+  8.2 [Camadas](https://github.com/fga-gpp-mds/fisCAE-2017-2/wiki/Documento-de-arquitetura#82-camadas)              
+  &nbsp;&nbsp;&nbsp;&nbsp;8.2.1 [Model](https://github.com/fga-gpp-mds/fisCAE-2017-2/wiki/Documento-de-arquitetura#821-model)           
+  &nbsp;&nbsp;&nbsp;&nbsp;8.2.2 [View](https://github.com/fga-gpp-mds/fisCAE-2017-2/wiki/Documento-de-arquitetura#822-view)             
+  &nbsp;&nbsp;&nbsp;&nbsp;8.2.3 [Template](https://github.com/fga-gpp-mds/fisCAE-2017-2/wiki/Documento-de-arquitetura#823-template)
+
+9. [Visão de Dados](https://github.com/fga-gpp-mds/fisCAE-2017-2/wiki/Documento-de-arquitetura#9-vis%C3%A3o-de-dados-opcional)
+
+10. [Tamanho e Desempenho](https://github.com/fga-gpp-mds/fisCAE-2017-2/wiki/Documento-de-arquitetura#10-tamanho-e-desempenho)              
+
+11. [Qualidade](-)
+
+
 # 1. Introdução
 ## 1.1 Finalidade.  
 <p align ="justify">Este documento tem por objetivo selecionar e demonstrar as decisões arquiteturais significativas que foram tomadas em relação ao implementação do projeto “fisCAE”, desenvolvido pelos alunos da  disciplina de Métodos de Desenvolvimento de Software, gerido pelos alunos da disciplina Gestão de Portfólios e Projetos de Software, e que possui como cliente representando o Tribunal de contas da União a senhora Marcela de Oliveira Timoteo.</p> 
@@ -47,10 +96,10 @@ O sistema lidará com informações sensíveis que devem ter acesso restrito à 
 
 + Autenticação: para ter acesso aos recursos do sistema o usuário deverá logar-se utilizando senha e um identificador como e-mail ou nome de usuário cadastrado e devidamente aprovado;
 + Autorização: os níveis de acesso aos recursos irão variar de acordo com o perfil do usuário (Conselheiro ou Fiscal).
-## 3.1 Ambiente e Ferramentas de Desenvolvimento
 
-## 3.2 Segurança
-
+## 3.3 Integração de Software Pronto
+<p align="justify"> Os dados e informações coletados pelos Conselheiros e inseridos no sistema alimentarão a base de dados da Nuvem Cívica do TCU, também chamada de AppCivico. O sistema também utilizará a Nuvem Cívica para acessar dados importantes para o desenvolvimento das atividades dos Conselheiros, como por exemplo, informações georreferênciadas sobre escolas públicas.</p>
+<p align="justify">A Nuvem Cívica é uma plataforma que fornece acesso à dados abertos do governo afim de auxiliar o desenvolvimento de aplicações voltadas para o TCU.</p>
 
 # 4. Visão de Casos de Uso 
 ## 4.1 Atores
@@ -85,7 +134,7 @@ O sistema lidará com informações sensíveis que devem ter acesso restrito à 
 # 6. Visão de Processos
 
 # 7. Visão de Implantação
-<p align="justify">O software será implementado de forma que seja possível utilizá-lo em qualquer browser (navegador). Será hospedado em um servidor que será escolhido e configurado de acordo com as necessidades do projeto.</p>.  
+<p align="justify">O software será implementado de forma que seja possível utilizá-lo em qualquer navegador web. Será hospedado em um servidor que será escolhido e configurado de acordo com as necessidades do projeto, atentando-se à necessidade de integração com a base de dados do TCU, Nuvem Cívica</p>.  
 
 # 8. Visão da Implementação.         
 
@@ -112,6 +161,7 @@ O sistema lidará com informações sensíveis que devem ter acesso restrito à 
 # 10. Tamanho e Desempenho 
 <p align="justify">O sistema será desenvolvido para suportar cerca de 80 mil usuários ativos, que corresponde à quantidade de Conselheiros da Alimentação Escolar que existem atualmente no Brasil.</p>
 <p align="justify">O tempo de resposta do sistema pode ser afetado pela qualidade da internet do usuário, mas como visa atender uma grande quantidade de usuários ativos e tratar um grande volume de dados, o sistema será desenvolvido de modo a identificar e elimar gargalos de desempenho.</p>
+
 # 11. Qualidade 
 
 <p align="justify">O Django e sua arquitetura MTV propõe um desenvolvimento rápido, elegante e com menos uso de códigos, o que é uma grande vantagem em nosso projeto. Sua premissa, don’t repeat yourself (não se repita), possui um reaproveitamento de código onde suas classes e funções podem ser reutilizadas dentro de seu escopo. Outra grande qualidade do django é sua parte administrativa (Admin), em que fornece uma interface completa automaticamente, a partir dos models no banco de dados, que controlam e gerenciam o conteúdo.</p>
