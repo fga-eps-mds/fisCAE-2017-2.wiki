@@ -1,4 +1,4 @@
-``# 1. Introdução
+# 1. Introdução
 ## 1.1 Finalidade.  
 <p align ="justify">Este documento tem por objetivo selecionar e demonstrar as decisões arquiteturais significativas que foram tomadas em relação ao implementação do projeto “fisCAE”, desenvolvido pelos alunos da  disciplina de Métodos de Desenvolvimento de Software, gerido pelos alunos da disciplina Gestão de Portfólios e Projetos de Software, e que possui como cliente representando o Tribunal de contas da União a senhora Marcela de Oliveira Timoteo.</p> 
 
