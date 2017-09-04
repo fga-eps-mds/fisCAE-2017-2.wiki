@@ -56,12 +56,26 @@ O sistema lidará com informações sensíveis que devem ter acesso restrito à 
 ## 4.1 Atores
 | **Atores** | **Descrição** | 
 | --- | --- |
-| Membros do Conselho| São importantes agentes no controle do PNAE, sendo muitas vezes a principal fonte de informação em relação à ineficiência e/ou irregularidades na utilização dos recursos destinados à alimentação escolar. | 
+| Membros do Conselho | São importantes agentes no controle do PNAE, sendo muitas vezes a principal fonte de informação em relação à ineficiência e/ou irregularidades na utilização dos recursos destinados à alimentação escolar. | 
 | Membro TCU | É um órgão auxiliar do Congresso Nacional que tem a responsabilidade de exercer a fiscalização da aplicação de recursos públicos federais garantindo a sua correta utilização. |
 
 ## 4.2 Diagrama de Caso de Uso
 ![Diagrama de Caso de Uso](https://github.com/fga-gpp-mds/fisCAE-2017-2/blob/Mateusas3s-patch-1/UserCaseV1.jpg)
 
+## 4.3 Descrição de Caso de Uso
+| **Caso de Uso** | **Descrição** | 
+| --- | --- |
+| Manter Plano de Ação | Os Membros do Conselho podem criar, remover ou alterar alguma atividade dentro do plano de ação. | 
+| Planejar Atividades | Os Membros do Conselho podem planejar atividades anuais, tais como, visitas, reuniões, levantamento de custos, análise e acompanhamento etc. | 
+| Manter Checklist | Os Membros do Conselho podem criar, remover ou alterar algum ponto a ser avaliado no checklist. |
+| Manter Relatório | Os Membros do Conselho podem criar, remover ou alterar algum ponto a ser relatado no relatório. |
+| Gerar Parecer Conclusivo | Os Membros do Conselho podem elaborar um relatório final, contendo os dados mais relevantes dentre os relatórios gerados. |
+| Realizar Denúncia | Os Membros do Conselho podem relatar ao TCU ou à outra autoridade competente sobre alguma irregularidade. | 
+| Definir Regime Interno | Os Membros do Conselho podem estabelecer normas e regras a fim de que haja uma melhor organização entre eles. |
+| Receber Denúncia | O TCU pode receber as denúncias relatadas pelos Membros do Conselho. | 
+| Receber Relatórios | O TCU pode receber os relatórios feitos pelos Membros do Conselho. |
+| Solicitar Relatórios | O TCU pode solicitar relatórios e/ou o parecer conclusivo aos Membros do Conselho. | 
+| Login | Tanto os Membros do Conselho quanto os Membros do TCU podem realizar seu login no sistema. |
 
 # 5. Visão Lógica 
 ![diagrama de classes](https://i.imgur.com/tOyvllE.png)
