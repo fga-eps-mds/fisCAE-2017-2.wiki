@@ -56,13 +56,8 @@ O sistema lidará com informações sensíveis que devem ter acesso restrito à 
 ## 4.1 Atores
 | **Atores** | **Descrição** | 
 | --- | --- |
-| Membros do Conselho| São importantes agentes no controle do PNAE,           
- sendo muitas vezes a principal fonte de informação em relação à              
- ineficiência e/ou irregularidades na utilização dos recursos                 
- destinados à alimentação escolar. | 
-| Membro TCU | É um órgão auxiliar do Congresso Nacional que tem              
- a responsabilidade de exercer a fiscalização da aplicação de                  
- recursos públicos federais garantindo a sua correta utilização. |
+| Membros do Conselho| São importantes agentes no controle do PNAE, sendo muitas vezes a principal fonte de informação em relação à ineficiência e/ou irregularidades na utilização dos recursos destinados à alimentação escolar. | 
+| Membro TCU | É um órgão auxiliar do Congresso Nacional que tem a responsabilidade de exercer a fiscalização da aplicação de recursos públicos federais garantindo a sua correta utilização. |
 
 ## 4.2 Diagrama de Caso de Uso
 ![Diagrama de Caso de Uso](https://github.com/fga-gpp-mds/fisCAE-2017-2/blob/Mateusas3s-patch-1/UserCaseV1.jpg)
