@@ -4,6 +4,8 @@
 | 30/08/2017 | 0.3 | Adição de conteúdo aos tópicos 3 e 10 | Amanda Bezerra |
 | 03/09/2017 | 0.4 | Revisão dos tópicos 3, 7 e 10 | Amanda Bezerra |
 | 04/09/2017 | 0.5 | Estruturação do documento | Amanda Bezerra |
+| 04/09/2017 | 0.6 | Adição de imagens do drive e conteudo nos tópicos 8.1.2 e 5.2 | José Aquiles |
+
 
 ## Sumário
 
@@ -80,7 +82,11 @@
 <p align="justify">Nosso projeto utilizará a arquitetura MTV (model, template, view), que trata-se de um padrão de arquitetura de software baseada na MVC mas adaptada pela framework Django. Ela separa a aplicação em 3 camadas tal como a tradicional MVC. Na MVC existe a  camada de interação do usuário(view), a camada de manipulação dos dados(model) e a camada de controle(controller). Já no modelo que optamos, existe a model que manipula dos dados, a camada template que funciona como se fosse a view, onde há a interação com o usuário e a camada view, que agora é como se fosse a controller, onde ficam as ações e trata as requisições do usuário.	
 Sendo assim, a  camada de modelo é onde se manipula os dados. Nessa camada os dados serão lidos, escritos e validados. Tudo que diz respeito aos dados serão tratados aqui. Por exemplo a validação dos dados de login do usuário será feita na camada model. 
 A camada template, é a camada responsável por “comunicar-se com o usuário”. É onde as funcionalidades são mostradas na tela, usualmente é feita em XML ou HTML. 
-E o por fim, a view que é  responsável por receber todas as requisições do usuário. Seus métodos chamados actions são responsáveis por uma página, controlando qual model usar e qual template será mostrado ao usuário.</p>
+E o por fim, a view que é  responsável por receber todas as requisições do usuário. Seus métodos chamados actions são responsáveis por uma página, controlando qual model usar e qual template será mostrado ao usuário.
+</p>
+<img src="http://i.imgur.com/m4J6jXh.jpg" alt="Django framework">
+<p>Figura 1 </p>
+<p>Fonte: https://pt.slideshare.net/AnushaChickermane/saasy-maps </p>
 
 # 3. Metas e Restrições da Arquitetura
 ## 3.1 Ambiente e Ferramentas de Desenvolvimento
@@ -128,9 +134,9 @@ O sistema lidará com informações sensíveis que devem ter acesso restrito à 
 | Login | Tanto os Membros do Conselho quanto os Membros do TCU podem realizar seu login no sistema. |
 
 # 5. Visão Lógica 
-![diagrama de classes](https://i.imgur.com/tOyvllE.png)
 ## 5.1 Visão Geral
 ## 5.2 Pacotes de Design Significativos do Ponto de Vista da Arquitetura
+![diagrama de classes](https://i.imgur.com/tOyvllE.png)
 
 # 6. Visão de Processos
 
@@ -141,6 +147,9 @@ O sistema lidará com informações sensíveis que devem ter acesso restrito à 
 
 ## 8.1 Visão Geral.       
 <p align="justify">Será desenvolvido um sistema baseado em camadas MTV (model, template e view), modelo esse utilizado pelo framework Django. A separação em camadas permite tornar independente, uma das outras,  a lógica utilizada em cada camada, permitindo assim a modificação dessas camadas sem alterar o funcionamento das outras. Além disso,como pode se observar na imagem abaixo (figura 2), o sistema baseado em camadas permite uma melhor visualização da forma como as informações são tratadas no sistema, sendo cada camada responsável por uma determinada tarefa dentro do software.</p>
+<img src="https://image.slidesharecdn.com/fundamentosdj-150316184655-conversion-gate01/95/fundamentos-de-django-mini-curso-gratuito-6-638.jpg?cb=1426533050" alt="MTV">
+<p>Figura 2</p>
+<p>Fonte: https://pt.slideshare.net/CursosDevcode/fundamentos-dj-45913014</p>
 
 ## 8.2 Camadas
 
