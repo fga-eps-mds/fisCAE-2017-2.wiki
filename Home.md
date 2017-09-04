@@ -2,8 +2,8 @@
 <img src="https://github.com/fga-gpp-mds/fisCAE-2017-2/blob/Mateusas3s-patch-1/photo5001714833711802342.jpg">
 </p></br>
 
-# Projeto fisCAE
-Bem vindo ao projeto fisCAE, plataforma criada pelos membros do Grupo 12 das matérias de Métodos de Desenvolvimento de Software (MDS) e Gestão de Portfólios e Projetos de Software (GPP) da Universidade de Brasília, Campus Gama (FGA)
+# Projeto FisCAE
+Bem vindo ao projeto FisCAE, plataforma criada pelos membros do Grupo 12 das matérias de Métodos de Desenvolvimento de Software (MDS) e Gestão de Portfólios e Projetos de Software (GPP) da Universidade de Brasília, Campus Gama (FGA)
 
 ## Equipe de Desenvolvimento
 Nome | Email | Git
