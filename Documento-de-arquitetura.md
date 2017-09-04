@@ -2,7 +2,8 @@
 | --- | --- | --- | --- |
 | 30/08/2017 | 0.1 | Criação do documento, template do documento de arquitetura, itens 1 e 2.  | Mônica Galvão e Amanda Bezerra|
 | 30/08/2017 | 0.3 | Adição de conteúdo aos tópicos 3 e 10 | Amanda Bezerra |
-| 03/09/2017 | 0.3 | Revisão dos tópicos 3, 7 e 10 | Amanda Bezerra |
+| 03/09/2017 | 0.4 | Revisão dos tópicos 3, 7 e 10 | Amanda Bezerra |
+| 04/09/2017 | 0.5 | Estruturação do documento | Amanda Bezerra |
 
 ## Sumário
 
@@ -44,7 +45,7 @@
 
 10. [Tamanho e Desempenho](https://github.com/fga-gpp-mds/fisCAE-2017-2/wiki/Documento-de-arquitetura#10-tamanho-e-desempenho)              
 
-11. [Qualidade](-)
+11. [Qualidade](https://github.com/fga-gpp-mds/fisCAE-2017-2/wiki/Documento-de-arquitetura#11-qualidade)
 
 
 # 1. Introdução
@@ -134,7 +135,7 @@ O sistema lidará com informações sensíveis que devem ter acesso restrito à 
 # 6. Visão de Processos
 
 # 7. Visão de Implantação
-<p align="justify">O software será implementado de forma que seja possível utilizá-lo em qualquer navegador web. Será hospedado em um servidor que será escolhido e configurado de acordo com as necessidades do projeto, atentando-se à necessidade de integração com a base de dados do TCU, Nuvem Cívica</p>.  
+<p align="justify">O software será implementado de forma que seja possível utilizá-lo em qualquer navegador web. Será hospedado em um servidor que será escolhido e configurado de acordo com as necessidades do projeto, atentando-se à necessidade de integração com a base de dados do TCU, Nuvem Cívica.</p>
 
 # 8. Visão da Implementação.         
 
