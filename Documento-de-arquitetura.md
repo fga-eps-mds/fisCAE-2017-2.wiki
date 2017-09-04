@@ -2,7 +2,7 @@
 | --- | --- | --- | --- |
 | 30/08/2017 | 0.1 | Criação do documento, template do documento de arquitetura, itens 1 e 2.  | Mônica Galvão e Amanda Bezerra|
 | 30/08/2017 | 0.2 | Adição de conteúdo aos tópicos 3 e 10 | Amanda Bezerra |
-| 30/08/2017 | 0.3 | Elaboração do Diagrama de Caso de Uso | Amanda Bezerra, José Aquiles, Mateus Augusto, Eduardo Júnio, Luís Bruno e Marcelo Oliveira |
+| 01/09/2017 | 0.3 | Elaboração do Diagrama de Caso de Uso | Amanda Bezerra, José Aquiles, Mateus Augusto, Eduardo Júnio, Luís Bruno e Marcelo Oliveira |
 | 03/09/2017 | 0.4 | Revisão dos tópicos 3, 7 e 10 | Amanda Bezerra |
 | 04/09/2017 | 0.5 | Estruturação do documento | Amanda Bezerra |
 | 04/09/2017 | 0.6 | Adição de imagens do drive e conteúdo nos tópicos 8.1.2 e 5.2 | José Aquiles |
