@@ -53,7 +53,7 @@ O sistema lidará com informações sensíveis que devem ter acesso restrito à 
 
 
 # 4. Visão de Casos de Uso 
-
+![diagrama de caso de uso](https://drive.google.com/file/d/0B2LHcG0TaIyMUzNsUmlmbXBKZ2c/view?usp=sharing)
 ## 4.1 Realizações de Casos de Uso
 
 # 5. Visão Lógica 
