@@ -17,14 +17,14 @@
   1.1 [Finalidade](https://github.com/fga-gpp-mds/fisCAE-2017-2/wiki/Documento-de-arquitetura#11-finalidade)            
   1.2 [Escopo](https://github.com/fga-gpp-mds/fisCAE-2017-2/wiki/Documento-de-arquitetura#12-escopo)    
   1.3 [Definições, Acrônimos e Abreviações](https://github.com/fga-gpp-mds/fisCAE-2017-2/wiki/Documento-de-arquitetura#13-defini%C3%A7%C3%B5es-acr%C3%B4nimos-e-abrevia%C3%A7%C3%B5es)                              
-  1.4 [Visão Geral](https://github.com/fga-gpp-mds/fisCAE-2017-2/wiki/Documento-de-arquitetura#15-vis%C3%A3o-geral)
+  1.4 [Visão Geral](https://github.com/fga-gpp-mds/fisCAE-2017-2/wiki/Documento-de-arquitetura#14-vis%C3%A3o-geral)
 
 2. [Representação da Arquitetura](https://github.com/fga-gpp-mds/fisCAE-2017-2/wiki/Documento-de-arquitetura#2-representa%C3%A7%C3%A3o-da-arquitetura)
 
 3. [Metas e Restrições de Arquitetura](https://github.com/fga-gpp-mds/fisCAE-2017-2/wiki/Documento-de-arquitetura#3-metas-e-restri%C3%A7%C3%B5es-da-arquitetura)        
   3.1 [Ambiente e Ferramentas de Desenvolvimento](https://github.com/fga-gpp-mds/fisCAE-2017-2/wiki/Documento-de-arquitetura#31-ambiente-e-ferramentas-de-desenvolvimento)         
   3.2 [Segurança](https://github.com/fga-gpp-mds/fisCAE-2017-2/wiki/Documento-de-arquitetura#32-seguran%C3%A7a)         
-  3.3 [Integração de Software Pronto](https://github.com/fga-gpp-mds/fisCAE-2017-2/wiki/Documento-de-arquitetura#3-metas-e-restri%C3%A7%C3%B5es-da-arquitetura)
+  3.3 [Integração de Software Pronto](https://github.com/fga-gpp-mds/fisCAE-2017-2/wiki/Documento-de-arquitetura#33-integra%C3%A7%C3%A3o-de-software-pronto)
 
 4. [Visão de Casos de Uso](https://github.com/fga-gpp-mds/fisCAE-2017-2/wiki/Documento-de-arquitetura#4-vis%C3%A3o-de-casos-de-uso)          
   4.1 [Atores](https://github.com/fga-gpp-mds/fisCAE-2017-2/wiki/Documento-de-arquitetura#41-atores)                
@@ -57,14 +57,14 @@
 
 # 1. Introdução
 ## 1.1 Finalidade.  
-<p align ="justify">Este documento tem por objetivo selecionar e demonstrar as decisões arquiteturais significativas que foram tomadas em relação ao implementação do projeto “fisCAE”, desenvolvido pelos alunos da  disciplina de Métodos de Desenvolvimento de Software, gerido pelos alunos da disciplina Gestão de Portfólios e Projetos de Software, e que possui como cliente representando o Tribunal de contas da União a senhora Marcela de Oliveira Timoteo.</p> 
+<p align ="justify">Este documento tem por objetivo selecionar e demonstrar as decisões arquiteturais significativas que foram tomadas em relação ao implementação do projeto “FisCAE”, desenvolvido pelos alunos da  disciplina de Métodos de Desenvolvimento de Software, gerido pelos alunos da disciplina Gestão de Portfólios e Projetos de Software, e que possui como cliente representando o Tribunal de Contas da União a senhora Marcela de Oliveira Timoteo.</p> 
 
 ## 1.2 Escopo     
-<p align="justify">Este artefato documenta a arquitetura a ser implementada no software e abrange assuntos relacionados à metas e restrições arquiteturais, visões de casos de uso, processos, implementação, dados e lógica além de questões de desempenho, tamanho e qualidade relacionados ao projeto fisCAE.</p>
+<p align="justify">Este artefato documenta a arquitetura a ser implementada no software e abrange assuntos relacionados à metas e restrições arquiteturais, visões de casos de uso, processos, implementação, dados e lógica além de questões de desempenho, tamanho e qualidade relacionados ao projeto FisCAE.</p>
 
 # 1.3 Definições, Acrônimos e Abreviações.     
 <p align="justify">Alguns dos acrônimos, definições e abreviações usados neste documento são:</p>	  	
-<li>Pnae - Programa nacional de alimentação escolar.</li>	    
+<li>PNAE - Programa nacional de alimentação escolar.</li>	    
 <li>CAEs – Conselhos de alimentação escolar.</li>      
 <li>TCU – Tribunal de contas da união.</li>	
 <li>MDS - Disciplina Métodos de Desenvolvimento de Software.</li>   	
@@ -76,7 +76,7 @@
 
 
 ## 1.4 Visão Geral 
-<p align="justify">Este documento faz a descrição e o detalhamento das características arquiteturais identificando possíveis problema relacionados a arquitetura do software “fisCAE” a ser desenvolvido. Inicialmente apresentamos a arquitetura da solução proposta por nós, em seguida sao descritas as metas e restrições desta arquitetura. Ao longo do documento será especificado os diagramas de casos de uso, os pacotes e classes, além da representação da modelagem de dados. Serão apresentadas também os recursos que definem tamanho, desempenho e qualidade do software, além das nuances da arquitetura do software propriamente dito.</p> 
+<p align="justify">Este documento faz a descrição e o detalhamento das características arquiteturais identificando possíveis problema relacionados à arquitetura do software “FisCAE” a ser desenvolvido. Inicialmente apresentamos a arquitetura da solução proposta por nós, em seguida são descritas as metas e restrições desta arquitetura. Ao longo do documento será especificado os diagramas de casos de uso, os pacotes e classes, além da representação da modelagem de dados. Serão apresentadas também os recursos que definem tamanho, desempenho e qualidade do software, além das nuances da arquitetura do software propriamente dito.</p> 
 
 # 2. Representação da Arquitetura
 <p align="justify">Nosso projeto utilizará a arquitetura MTV (model, template, view), que trata-se de um padrão de arquitetura de software baseada na MVC mas adaptada pela framework Django. Ela separa a aplicação em 3 camadas tal como a tradicional MVC. Na MVC existe a  camada de interação do usuário(view), a camada de manipulação dos dados(model) e a camada de controle(controller). Já no modelo que optamos, existe a model que manipula dos dados, a camada template que funciona como se fosse a view, onde há a interação com o usuário e a camada view, que agora é como se fosse a controller, onde ficam as ações e trata as requisições do usuário.	
