@@ -96,8 +96,7 @@ As ferramentas de desenvolvimento serão:</p>
 + Framework Django em sua última versão oficial 1.11.4.
 
 ## 3.2 Segurança
-<p align="justify">O sistema lidará com informações sensíveis que devem ter acesso restrito à Conselheiros e Fiscais do TCU, portanto, será utilizado sistema de autenticação com gerenciamento de níveis de acesso distintos para Conselheiros e Fiscais do TCU.
-O sistema lidará com informações sensíveis que devem ter acesso restrito à Conselheiros e Fiscais do TCU, assim, os seguintes aspectos da segurança deverão ser cobertos:</p>
+<p align="justify">O sistema lidará com informações sensíveis que devem ter acesso restrito à Conselheiros e Fiscais do TCU, assim, os seguintes aspectos da segurança deverão ser cobertos:</p>
 
 + Autenticação: para ter acesso aos recursos do sistema o usuário deverá logar-se utilizando senha e um identificador como e-mail ou nome de usuário cadastrado e devidamente aprovado;
 + Autorização: os níveis de acesso aos recursos irão variar de acordo com o perfil do usuário (Conselheiro ou Fiscal).
