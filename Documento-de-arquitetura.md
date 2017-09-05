@@ -52,7 +52,7 @@
 
 11. [Qualidade](https://github.com/fga-gpp-mds/fisCAE-2017-2/wiki/Documento-de-arquitetura#11-qualidade)
 
-12. [Referências](https://github.com/fga-gpp-mds/fisCAE-2017-2/wiki/Documento-de-arquitetura/_edit#12-refer%C3%AAncias)
+12. [Referências]https://github.com/fga-gpp-mds/fisCAE-2017-2/wiki/Documento-de-arquitetura#12-refer%C3%AAncias)
 
 
 # 1. Introdução
