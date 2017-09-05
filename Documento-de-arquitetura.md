@@ -1,16 +1,16 @@
 | **Data** | **Versão** | **Descrição** | **Autor(es)** |
 | --- | --- | --- | --- |
 | 30/08/2017 | 0.1 | Criação do documento, template do documento de arquitetura, itens 1 e 2.  | Mônica Galvão e Amanda Bezerra|
-| 30/08/2017 | 0.2 | Adição de conteúdo aos tópicos 3 e 10 | Amanda Bezerra |
+| 30/08/2017 | 0.2 | Adição de conteúdo aos tópicos 3 e 9 | Amanda Bezerra |
 | 31/08/2017 | 0.3 | Adição inicial de conteúdo e estruturação do documento | Eduardo Júnio |
 | 01/09/2017 | 0.4 | Elaboração do Diagrama de Caso de Uso | Amanda Bezerra, José Aquiles, Mateus Augusto, Eduardo Júnio, Luís Bruno e Marcelo Oliveira |
-| 03/09/2017 | 0.5 | Revisão dos tópicos 3, 7 e 10 | Amanda Bezerra |
-| 04/09/2017 | 0.6 | Estruturação do documento | Amanda Bezerra |
-| 04/09/2017 | 0.7 | Adição de imagens do drive e conteúdo nos tópicos 8.1.2 e 5.2 | José Aquiles |
-| 04/09/2017 | 0.8 | Visão geral dos casos de uso, tópico 4.0 e sub-tópicos | Mateus Augusto |  
-| 04/09/2017 | 0.9 | Adição de conteúdo ao tópico 6 | Eduardo Júnio |
-| 05/09/2017 | 0.10| Revisão dos itens 1 e 2,  adição do item 12. | Mônica | 
-    
+| 03/09/2017 | 0.5 | Revisão dos tópicos 3, 7 e 9 e estruturação do documento| Amanda Bezerra |
+| 04/09/2017 | 0.6 | Adição de imagens do drive e conteúdo nos tópicos 8.1.2 e 5.2 | José Aquiles |
+| 04/09/2017 | 0.7 | Visão geral dos casos de uso, tópico 4.0 e sub-tópicos | Mateus Augusto |  
+| 04/09/2017 | 0.8 | Adição de conteúdo ao tópico 6 | Eduardo Júnio |
+| 05/09/2017 | 0.9| Revisão dos itens 1 e 2,  adição do item 11. | Mônica |
+| 05/09/2017 | 1.0 | Liberação baseline | Amanda Bezerra, Luis Bruno, Eduardo Júnio, Mônica Galvão, Mateus Sousa, Miguel Siqueira, José Aquiles
+
 ## Sumário
 
 1. [Introdução](https://github.com/fga-gpp-mds/fisCAE-2017-2/wiki/Documento-de-arquitetura#1-introdu%C3%A7%C3%A3o)       
@@ -44,20 +44,18 @@
   8.2 [Camadas](https://github.com/fga-gpp-mds/fisCAE-2017-2/wiki/Documento-de-arquitetura#82-camadas)              
   &nbsp;&nbsp;&nbsp;&nbsp;8.2.1 [Model](https://github.com/fga-gpp-mds/fisCAE-2017-2/wiki/Documento-de-arquitetura#821-model)           
   &nbsp;&nbsp;&nbsp;&nbsp;8.2.2 [View](https://github.com/fga-gpp-mds/fisCAE-2017-2/wiki/Documento-de-arquitetura#822-view)             
-  &nbsp;&nbsp;&nbsp;&nbsp;8.2.3 [Template](https://github.com/fga-gpp-mds/fisCAE-2017-2/wiki/Documento-de-arquitetura#823-template)
+  &nbsp;&nbsp;&nbsp;&nbsp;8.2.3 [Template](https://github.com/fga-gpp-mds/fisCAE-2017-2/wiki/Documento-de-arquitetura#823-template)             
 
-9. [Visão de Dados](https://github.com/fga-gpp-mds/fisCAE-2017-2/wiki/Documento-de-arquitetura#9-vis%C3%A3o-de-dados-opcional)
+9. [Tamanho e Desempenho](https://github.com/fga-gpp-mds/fisCAE-2017-2/wiki/Documento-de-arquitetura#10-tamanho-e-desempenho)                            
 
-10. [Tamanho e Desempenho](https://github.com/fga-gpp-mds/fisCAE-2017-2/wiki/Documento-de-arquitetura#10-tamanho-e-desempenho)              
+10. [Qualidade](https://github.com/fga-gpp-mds/fisCAE-2017-2/wiki/Documento-de-arquitetura#11-qualidade)                    
 
-11. [Qualidade](https://github.com/fga-gpp-mds/fisCAE-2017-2/wiki/Documento-de-arquitetura#11-qualidade)
-
-12. [Referências](https://github.com/fga-gpp-mds/fisCAE-2017-2/wiki/Documento-de-arquitetura#12-refer%C3%AAncias)
+11. [Referências](https://github.com/fga-gpp-mds/fisCAE-2017-2/wiki/Documento-de-arquitetura#12-refer%C3%AAncias)                   
 
 
 # 1. Introdução
 ## 1.1 Finalidade.  
-<p align ="justify">Este documento tem por objetivo selecionar e demonstrar as decisões arquiteturais significativas que foram tomadas em relação ao implementação do projeto “FisCAE”, desenvolvido pelos alunos da  disciplina de Métodos de Desenvolvimento de Software, gerido pelos alunos da disciplina Gestão de Portfólios e Projetos de Software, e que possui como cliente representando o Tribunal de Contas da União a senhora Marcela de Oliveira Timoteo.</p> 
+<p align ="justify">Este documento tem por objetivo selecionar e demonstrar as decisões arquiteturais significativas que foram tomadas em relação ao implementação do projeto “FisCAE”, desenvolvido pelos alunos da  disciplina de Métodos de Desenvolvimento de Software, gerido pelos alunos da disciplina Gestão de Portfólios e Projetos de Software, e que possui como cliente representando o Tribunal de Contas da União a senhora Marcela de Oliveira Timoteo.</p>
 
 ## 1.2 Escopo     
 <p align="justify">Este artefato documenta a arquitetura a ser implementada no software e abrange assuntos relacionados à metas e restrições arquiteturais, visões de casos de uso, processos, implementação, dados e lógica além de questões de desempenho, tamanho e qualidade relacionados ao projeto FisCAE.</p>
@@ -66,7 +64,7 @@
 <p align="justify">Alguns dos acrônimos, definições e abreviações usados neste documento são:</p>	  	
 <li>PNAE - Programa nacional de alimentação escolar.</li>	    
 <li>CAEs – Conselhos de alimentação escolar.</li>      
-<li>TCU – Tribunal de contas da união.</li>	
+<li>TCU – Tribunal de contas da união.</li>
 <li>MDS - Disciplina Métodos de Desenvolvimento de Software.</li>   	
 <li>GPP - Disciplina Gestão de Portfólios e Projetos de Software.</li>
 <li>MVC - Arquitetura padrão Model View Controller.</li>
@@ -75,13 +73,13 @@
 <li>XML - Extensible Markup Language, linguagem de marcação usada para diversas finalidades de estruturação de ambientes visuais ou interfaces.</li>
 
 
-## 1.4 Visão Geral 
-<p align="justify">Este documento faz a descrição e o detalhamento das características arquiteturais identificando possíveis problema relacionados à arquitetura do software “FisCAE” a ser desenvolvido. Inicialmente apresentamos a arquitetura da solução proposta por nós, em seguida são descritas as metas e restrições desta arquitetura. Ao longo do documento será especificado os diagramas de casos de uso, os pacotes e classes, além da representação da modelagem de dados. Serão apresentadas também os recursos que definem tamanho, desempenho e qualidade do software, além das nuances da arquitetura do software propriamente dito.</p> 
+## 1.4 Visão Geral
+<p align="justify">Este documento faz a descrição e o detalhamento das características arquiteturais identificando possíveis problema relacionados à arquitetura do software “FisCAE” a ser desenvolvido. Inicialmente apresentamos a arquitetura da solução proposta por nós, em seguida são descritas as metas e restrições desta arquitetura. Ao longo do documento será especificado os diagramas de casos de uso, os pacotes e classes, além da representação da modelagem de dados. Serão apresentadas também os recursos que definem tamanho, desempenho e qualidade do software, além das nuances da arquitetura do software propriamente dito.</p>
 
 # 2. Representação da Arquitetura
-<p align="justify">Nosso projeto utilizará a arquitetura MTV (model, template, view), que trata-se de um padrão de arquitetura de software baseada na MVC mas adaptada pela framework Django. Ela separa a aplicação em 3 camadas tal como a tradicional MVC. Na MVC existe a  camada de interação do usuário(view), a camada de manipulação dos dados(model) e a camada de controle(controller). Já no modelo que optamos, existe a model que manipula dos dados, a camada template que funciona como se fosse a view, onde há a interação com o usuário e a camada view, que agora é como se fosse a controller, onde ficam as ações e trata as requisições do usuário.	
-Sendo assim, a  camada de modelo é onde se manipula os dados. Nessa camada os dados serão lidos, escritos e validados. Tudo que diz respeito aos dados serão tratados aqui. Por exemplo a validação dos dados de login do usuário será feita na camada model. 
-A camada template, é a camada responsável por “comunicar-se com o usuário”. É onde as funcionalidades são mostradas na tela, usualmente é feita em XML ou HTML. 
+<p align="justify">Nosso projeto utilizará a arquitetura MTV (model, template, view), que trata-se de um padrão de arquitetura de software baseada na MVC mas adaptada pela framework Django. Ela separa a aplicação em 3 camadas tal como a tradicional MVC. Na MVC existe a  camada de interação do usuário(view), a camada de manipulação dos dados(model) e a camada de controle(controller). Já no modelo que optamos, existe a model que manipula dos dados, a camada template que funciona como se fosse a view, onde há a interação com o usuário e a camada view, que agora é como se fosse a controller, onde ficam as ações e trata as requisições do usuário.
+Sendo assim, a  camada de modelo é onde se manipula os dados. Nessa camada os dados serão lidos, escritos e validados. Tudo que diz respeito aos dados serão tratados aqui. Por exemplo a validação dos dados de login do usuário será feita na camada model.
+A camada template, é a camada responsável por “comunicar-se com o usuário”. É onde as funcionalidades são mostradas na tela, usualmente é feita em XML ou HTML.
 E o por fim, a view que é  responsável por receber todas as requisições do usuário. Seus métodos chamados actions são responsáveis por uma página, controlando qual model usar e qual template será mostrado ao usuário.
 </p>
 <img src="http://i.imgur.com/m4J6jXh.jpg" alt="Django framework">
@@ -108,38 +106,38 @@ O sistema lidará com informações sensíveis que devem ter acesso restrito à 
 <p align="justify"> Os dados e informações coletados pelos Conselheiros e inseridos no sistema alimentarão a base de dados da Nuvem Cívica do TCU, também chamada de AppCivico. O sistema também utilizará a Nuvem Cívica para acessar dados importantes para o desenvolvimento das atividades dos Conselheiros, como por exemplo, informações georreferênciadas sobre escolas públicas.</p>
 <p align="justify">A Nuvem Cívica é uma plataforma que fornece acesso à dados abertos do governo afim de auxiliar o desenvolvimento de aplicações voltadas para o TCU.</p>
 
-# 4. Visão de Casos de Uso 
+# 4. Visão de Casos de Uso
 ## 4.1 Atores
-| **Atores** | **Descrição** | 
+| **Atores** | **Descrição** |
 | --- | --- |
-| Membros do Conselho | São importantes agentes no controle do PNAE, sendo muitas vezes a principal fonte de informação em relação à ineficiência e/ou irregularidades na utilização dos recursos destinados à alimentação escolar. | 
+| Membros do Conselho | São importantes agentes no controle do PNAE, sendo muitas vezes a principal fonte de informação em relação à ineficiência e/ou irregularidades na utilização dos recursos destinados à alimentação escolar. |
 | Membro TCU | É um órgão auxiliar do Congresso Nacional que tem a responsabilidade de exercer a fiscalização da aplicação de recursos públicos federais garantindo a sua correta utilização. |
 
 ## 4.2 Diagrama de Caso de Uso
 ![Diagrama de Caso de Uso](https://github.com/fga-gpp-mds/fisCAE-2017-2/blob/Mateusas3s-patch-1/UserCaseV1.jpg)
 
 ## 4.3 Descrição de Caso de Uso
-| **Caso de Uso** | **Descrição** | 
+| **Caso de Uso** | **Descrição** |
 | --- | --- |
-| Manter Plano de Ação | Os Membros do Conselho podem criar, remover ou alterar alguma atividade dentro do plano de ação. | 
-| Planejar Atividades | Os Membros do Conselho podem planejar atividades anuais, tais como, visitas, reuniões, levantamento de custos, análise e acompanhamento etc. | 
+| Manter Plano de Ação | Os Membros do Conselho podem criar, remover ou alterar alguma atividade dentro do plano de ação. |
+| Planejar Atividades | Os Membros do Conselho podem planejar atividades anuais, tais como, visitas, reuniões, levantamento de custos, análise e acompanhamento etc. |
 | Manter Checklist | Os Membros do Conselho podem criar, remover ou alterar algum ponto a ser avaliado no checklist. |
 | Manter Relatório | Os Membros do Conselho podem criar, remover ou alterar algum ponto a ser relatado no relatório. |
 | Gerar Parecer Conclusivo | Os Membros do Conselho podem elaborar um relatório final, contendo os dados mais relevantes dentre os relatórios gerados. |
-| Realizar Denúncia | Os Membros do Conselho podem relatar ao TCU ou à outra autoridade competente sobre alguma irregularidade. | 
+| Realizar Denúncia | Os Membros do Conselho podem relatar ao TCU ou à outra autoridade competente sobre alguma irregularidade. |
 | Definir Regime Interno | Os Membros do Conselho podem estabelecer normas e regras a fim de que haja uma melhor organização entre eles. |
-| Receber Denúncia | O TCU pode receber as denúncias relatadas pelos Membros do Conselho. | 
+| Receber Denúncia | O TCU pode receber as denúncias relatadas pelos Membros do Conselho. |
 | Receber Relatórios | O TCU pode receber os relatórios feitos pelos Membros do Conselho. |
-| Solicitar Relatórios | O TCU pode solicitar relatórios e/ou o parecer conclusivo aos Membros do Conselho. | 
+| Solicitar Relatórios | O TCU pode solicitar relatórios e/ou o parecer conclusivo aos Membros do Conselho. |
 | Login | Tanto os Membros do Conselho quanto os Membros do TCU podem realizar seu login no sistema. |
 
-# 5. Visão Lógica 
+# 5. Visão Lógica
 ## 5.1 Visão Geral
 ## 5.2 Pacotes de Design Significativos do Ponto de Vista da Arquitetura
 ![diagrama de classes](https://i.imgur.com/tOyvllE.png)
 
 # 6. Visão de Processos
-<p align="justify">O software será implementado de forma que o mesmo possa ser utilizado simultaneamente, utilizando para isso o paralelismo (threads), em que a cada nova solicitação de conexão à base de dados, um novo processo (“processo filho”) é criado, fazendo com que o tempo de cpu do hardware sobre o qual roda o software seja compartilhado com todos os novos processos. 
+<p align="justify">O software será implementado de forma que o mesmo possa ser utilizado simultaneamente, utilizando para isso o paralelismo (threads), em que a cada nova solicitação de conexão à base de dados, um novo processo (“processo filho”) é criado, fazendo com que o tempo de cpu do hardware sobre o qual roda o software seja compartilhado com todos os novos processos.
 Ao fim de cada processo “filho”, o mesmo é finalizado, devolvendo à cpu a porção de tempo (tempo de cpu) utilizada, que fica disponível para ser utilizado por um novo processo.
 </p>
 
@@ -159,34 +157,29 @@ Ao fim de cada processo “filho”, o mesmo é finalizado, devolvendo à cpu a 
 ### 8.2.1 Model
 
 <p align="justify">É nessa camada que se implementa as classes que serão responsáveis por definir as informações que estarão presentes na tabela de dados (banco de dados) e como esses dados serão acessados , validados , relacionados e etc. Isto é, a model é responsável por conter todas as informações referentes à manipulação de dados.</p>
- 
+
 ### 8.2.2 View
 
 <p align="justify">A responsabilidade da camada de view é encapsular a lógica responsável para processar o pedido do usuário e retornar uma resposta. Esta resposta pode ser uma página web, uma imagem, uma página de erro, o que o desenvolvedor da view especificar.</p>
 
 ### 8.2.3 Template
-	
+
 <p align="justify">Template é a camada mais externa e visual do software, é basicamente a interface aparente ao usuário, é nessa camada que se define como os dados das camadas inferiores serão apresentados.</p>
 
-
-# 9. Visão de Dados (opcional)
-
-# 10. Tamanho e Desempenho 
+# 9. Tamanho e Desempenho
 <p align="justify">O sistema será desenvolvido para suportar cerca de 80 mil usuários ativos, que corresponde à quantidade de Conselheiros da Alimentação Escolar que existem atualmente no Brasil.</p>
 <p align="justify">O tempo de resposta do sistema pode ser afetado pela qualidade da internet do usuário, mas como visa atender uma grande quantidade de usuários ativos e tratar um grande volume de dados, o sistema será desenvolvido de modo a identificar e elimar gargalos de desempenho.</p>
 
-# 11. Qualidade 
+# 10. Qualidade
 
 <p align="justify">O Django e sua arquitetura MTV propõe um desenvolvimento rápido, elegante e com menos uso de códigos, o que é uma grande vantagem em nosso projeto. Sua premissa, don’t repeat yourself (não se repita), possui um reaproveitamento de código onde suas classes e funções podem ser reutilizadas dentro de seu escopo. Outra grande qualidade do django é sua parte administrativa (Admin), em que fornece uma interface completa automaticamente, a partir dos models no banco de dados, que controlam e gerenciam o conteúdo.</p>
 
-# 12. Referências
+# 11. Referências
 
 + FUNPAR.UFPR.com. Artefato: Documento de Arquitetura de Software. Disponível em: http://www.funpar.ufpr.br:8080/rup/process/artifact/ar_sadoc.htm. Acesso em 5 de setembro de 2017 às 09:37.
 
 + GITHUB.com. Padrões Arquiteturais MVC x Arquitetura do Django. Disponível em:https://github.com/fga-gpp-mds/00-Disciplina/wiki/Padrões-Arquiteturais---MVC-X-Arquitetura-do-Django. Acesso em 5 de setembro de 2017 às 09:10.
 + DOCS.DJANGOPROJECT.com. FAQ: General. Disponível em: https://docs.djangoproject.com/en/1.10/faq/general/#django-appears-to-be-a-mvc-framework-but-you-call-the-controller-the-view-and-the-view-the-template-how-come-you-don-t-use-the-standard-names. Acesso em 5 de setembro de 2017 às 09:45.
 + DEPLOYMENT DIAGRAMS. Disponível em: https://www.ibm.com/support/knowledgecenter/SS5JSH_9.5.0/com.ibm.xtools.modeler.doc/topics/cdepd.html .Acesso em 5 de setembro de 2017 às 09:34.
- 
+
 + TUTORIALSPOINT.com. Django Overview. Disponível em: https://www.tutorialspoint.com/django/django_overview.htm. Acesso em 5 de setembro de 2017 às 08:33.
-
-
