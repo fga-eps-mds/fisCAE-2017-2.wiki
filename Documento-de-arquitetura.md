@@ -9,16 +9,15 @@
 | 04/09/2017 | 0.7 | Adição de imagens do drive e conteúdo nos tópicos 8.1.2 e 5.2 | José Aquiles |
 | 04/09/2017 | 0.8 | Visão geral dos casos de uso, tópico 4.0 e sub-tópicos | Mateus Augusto |  
 | 04/09/2017 | 0.9 | Adição de conteúdo ao tópico 6 | Eduardo Júnio |
-  
+| 05/09/2017 | 0.10| Revisão dos itens 1 e 2,  adição do item 12. | Mônica | 
     
 ## Sumário
 
 1. [Introdução](https://github.com/fga-gpp-mds/fisCAE-2017-2/wiki/Documento-de-arquitetura#1-introdu%C3%A7%C3%A3o)       
   1.1 [Finalidade](https://github.com/fga-gpp-mds/fisCAE-2017-2/wiki/Documento-de-arquitetura#11-finalidade)            
   1.2 [Escopo](https://github.com/fga-gpp-mds/fisCAE-2017-2/wiki/Documento-de-arquitetura#12-escopo)    
-  1.3 [Definições, Acrônimos e Abreviações](https://github.com/fga-gpp-mds/fisCAE-2017-2/wiki/Documento-de-arquitetura#13-defini%C3%A7%C3%B5es-acr%C3%B4nimos-e-abrevia%C3%A7%C3%B5es)                  
-  1.4 [Referências](https://github.com/fga-gpp-mds/fisCAE-2017-2/wiki/Documento-de-arquitetura#14-refer%C3%AAncias)             
-  1.5 [Visão Geral](https://github.com/fga-gpp-mds/fisCAE-2017-2/wiki/Documento-de-arquitetura#15-vis%C3%A3o-geral)
+  1.3 [Definições, Acrônimos e Abreviações](https://github.com/fga-gpp-mds/fisCAE-2017-2/wiki/Documento-de-arquitetura#13-defini%C3%A7%C3%B5es-acr%C3%B4nimos-e-abrevia%C3%A7%C3%B5es)                              
+  1.4 [Visão Geral](https://github.com/fga-gpp-mds/fisCAE-2017-2/wiki/Documento-de-arquitetura#15-vis%C3%A3o-geral)
 
 2. [Representação da Arquitetura](https://github.com/fga-gpp-mds/fisCAE-2017-2/wiki/Documento-de-arquitetura#2-representa%C3%A7%C3%A3o-da-arquitetura)
 
@@ -53,6 +52,8 @@
 
 11. [Qualidade](https://github.com/fga-gpp-mds/fisCAE-2017-2/wiki/Documento-de-arquitetura#11-qualidade)
 
+12. [Referências](https://github.com/fga-gpp-mds/fisCAE-2017-2/wiki/Documento-de-arquitetura/_edit#12-refer%C3%AAncias)
+
 
 # 1. Introdução
 ## 1.1 Finalidade.  
@@ -62,12 +63,9 @@
 <p align="justify">Este artefato documenta a arquitetura a ser implementada no software e abrange assuntos relacionados à metas e restrições arquiteturais, visões de casos de uso, processos, implementação, dados e lógica além de questões de desempenho, tamanho e qualidade relacionados ao projeto fisCAE.</p>
 
 # 1.3 Definições, Acrônimos e Abreviações.     
-<p align="justify">Alguns dos acrônimos, definições e abreviações usados neste documento são:</p>	  
-<li>FNDE – Fundo nacional de desenvolvimento da educação.</li>   	
+<p align="justify">Alguns dos acrônimos, definições e abreviações usados neste documento são:</p>	  	
 <li>Pnae - Programa nacional de alimentação escolar.</li>	    
-<li>CAEs – Conselhos de alimentação escolar.</li>   
-<li>SIGECON - Sistema de gestão de conselhos.</li>   
-<li>SIGPC - Sistema de Gestão de Prestação de Contas.</li>    
+<li>CAEs – Conselhos de alimentação escolar.</li>      
 <li>TCU – Tribunal de contas da união.</li>	
 <li>MDS - Disciplina Métodos de Desenvolvimento de Software.</li>   	
 <li>GPP - Disciplina Gestão de Portfólios e Projetos de Software.</li>
@@ -77,9 +75,7 @@
 <li>XML - Extensible Markup Language, linguagem de marcação usada para diversas finalidades de estruturação de ambientes visuais ou interfaces.</li>
 
 
-## 1.4 Referências
-
-## 1.5 Visão Geral 
+## 1.4 Visão Geral 
 <p align="justify">Este documento faz a descrição e o detalhamento das características arquiteturais identificando possíveis problema relacionados a arquitetura do software “fisCAE” a ser desenvolvido. Inicialmente apresentamos a arquitetura da solução proposta por nós, em seguida sao descritas as metas e restrições desta arquitetura. Ao longo do documento será especificado os diagramas de casos de uso, os pacotes e classes, além da representação da modelagem de dados. Serão apresentadas também os recursos que definem tamanho, desempenho e qualidade do software, além das nuances da arquitetura do software propriamente dito.</p> 
 
 # 2. Representação da Arquitetura
@@ -182,3 +178,15 @@ Ao fim de cada processo “filho”, o mesmo é finalizado, devolvendo à cpu a 
 # 11. Qualidade 
 
 <p align="justify">O Django e sua arquitetura MTV propõe um desenvolvimento rápido, elegante e com menos uso de códigos, o que é uma grande vantagem em nosso projeto. Sua premissa, don’t repeat yourself (não se repita), possui um reaproveitamento de código onde suas classes e funções podem ser reutilizadas dentro de seu escopo. Outra grande qualidade do django é sua parte administrativa (Admin), em que fornece uma interface completa automaticamente, a partir dos models no banco de dados, que controlam e gerenciam o conteúdo.</p>
+
+# 12. Referências
+
++ FUNPAR.UFPR.com. Artefato: Documento de Arquitetura de Software. Disponível em: http://www.funpar.ufpr.br:8080/rup/process/artifact/ar_sadoc.htm. Acesso em 5 de setembro de 2017 às 09:37.
+
++ GITHUB.com. Padrões Arquiteturais MVC x Arquitetura do Django. Disponível em:https://github.com/fga-gpp-mds/00-Disciplina/wiki/Padrões-Arquiteturais---MVC-X-Arquitetura-do-Django. Acesso em 5 de setembro de 2017 às 09:10.
++ DOCS.DJANGOPROJECT.com. FAQ: General. Disponível em: https://docs.djangoproject.com/en/1.10/faq/general/#django-appears-to-be-a-mvc-framework-but-you-call-the-controller-the-view-and-the-view-the-template-how-come-you-don-t-use-the-standard-names. Acesso em 5 de setembro de 2017 às 09:45.
++ DEPLOYMENT DIAGRAMS. Disponível em: https://www.ibm.com/support/knowledgecenter/SS5JSH_9.5.0/com.ibm.xtools.modeler.doc/topics/cdepd.html .Acesso em 5 de setembro de 2017 às 09:34.
+ 
++ TUTORIALSPOINT.com. Django Overview. Disponível em: https://www.tutorialspoint.com/django/django_overview.htm. Acesso em 5 de setembro de 2017 às 08:33.
+
+
