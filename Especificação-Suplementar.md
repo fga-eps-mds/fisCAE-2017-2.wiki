@@ -65,7 +65,7 @@ UX - User Experience, refere-se à experiência do usuário ao usar a aplicaçã
 # 8. Requisitos de Sistema de Ajuda e de Documentação de Usuário On-line
 
 # 9. Componentes Comprados 
-<p align="justify">Será utilizado um servidor para a hospedagem do software que será definido de forma que  melhor atenda as necessidades do sistema.</p>
+<p align="justify">Será utilizado um servidor para a hospedagem do software que será definido de forma que  melhor atenda as necessidades do sistema com menor custo.</p>
 
 # 10. Interfaces
 
