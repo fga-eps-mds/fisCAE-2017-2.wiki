@@ -62,11 +62,11 @@ UX - User Experience, refere-se à experiência do usuário ao usar a aplicaçã
 
 <p align="justify">A aplicação deve ser leve e econômica em  processamento visto que será utilizada para fazer o check-list durante a visita escolar e dependerá de  recursos de internet diversos e por vezes,instáveis. </p>
 
-# 8. Requisitos de Sistema de Ajuda e de Documentação de Usuário On-line Miguel
+# 8. Requisitos de Sistema de Ajuda e de Documentação de Usuário On-line
 
-# 9. Componentes Comprados  Eduardo
+# 9. Componentes Comprados 
 
-# 10. Interfaces Mateus
+# 10. Interfaces
 
 ## 10.1 Interfaces de Usuário
 
