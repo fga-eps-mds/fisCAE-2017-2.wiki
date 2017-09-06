@@ -66,6 +66,7 @@ UX - User Experience, refere-se à experiência do usuário ao usar a aplicaçã
 
 # 9. Componentes Comprados 
 <p align="justify">Será utilizado um servidor para a hospedagem do software que será definido de forma que  melhor atenda as necessidades do sistema.</p>
+
 # 10. Interfaces
 
 ## 10.1 Interfaces de Usuário
