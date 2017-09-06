@@ -39,7 +39,7 @@ UX - User Experience, refere-se à experiência do usuário ao usar a aplicaçã
 # 5. Desempenho    
 
 <li>O software deverá suportar no mínimo 150 conexões simultâneas;</li>
-<li>Os dados deverão ser carregados em no máximo 5 segundos;</li>
+<li>Os dados deverão ser carregados em no máximo 4 segundos após a requisição;</li>
 <li>A página deverá ser carregada em sua totalidade em no máximo 5 segundos;</li>
 
 ## 5.1 Requisito de Desempenho   
@@ -65,7 +65,7 @@ UX - User Experience, refere-se à experiência do usuário ao usar a aplicaçã
 # 8. Requisitos de Sistema de Ajuda e de Documentação de Usuário On-line
 
 # 9. Componentes Comprados 
-
+<p align="justify">Será utilizado um servidor para a hospedagem do software que será definido de forma que  melhor atenda as necessidades do sistema.</p>
 # 10. Interfaces
 
 ## 10.1 Interfaces de Usuário
