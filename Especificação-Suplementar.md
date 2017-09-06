@@ -1,3 +1,9 @@
+| **Data** | **Versão** | **Descrição** | **Autor(es)** |
+| --- | --- | --- | --- |
+| 05/09/2017 | 0.1 | Criação do documento e template | Amanda Bezerra |
+| 06/09/2017 | 0.2 | Adição de conteúdo aos tópicos 4 e 13 | Amanda Bezerra |
+| 06/09/2017 | 0.3 | Adição dos conteúdos dos tópicos 1 e 7 | Mônica Galvão |
+
 
 # 1.Introdução
 ## 1.1 Finalidade. 
@@ -43,7 +49,31 @@ Alguns dos acrônimos, definições e abreviações usados neste documento são:
 
 # 4. Confiabilidade.    
   
-## 4.1 Requisito de Confiabilidade.  
+## 4.1 Disponibilidade
+<p align="justify">
+O sistema deve funcionar 24 horas por dia e todos os dias da semana. Sua única restrição de disponibilidade é o acesso à internet, portanto, desde que o dispositivo possua uma conexão com a internet, todos os recursos e dados devem estar disponíveis.
+</p>
+
+## 4.2 Armazenamento de Dados
+<p align="justify">
+Os dados inseridos pelos os usuários devem ser armazenados em banco de dados de forma consistente garantindo que não haja necessidade de recadastrar os mesmos dados.
+</p>
+
+## 4.2 Exatidão
+<p align="justify">
+Todos os dados apresentados aos usuários devem estar corretos.
+</p>
+
+## 4.3 Segurança e Privacidade
+<p align="justify">
+O sistema deve assegurar a privacidade dos possíveis dados pessoais do usuário inseridos no sistema, como por exemplo, sua senha.
+execução de um Programa nacional de grande porte, o sistema deve garantir que qualquer denúncia encaminhada e/ou elaborada através do sistema não possa ser acessada por terceiros, tendo seu acesso restrito ao autor e órgão ou fiscal competente que receberá a denúncia.
+</p>
+
+## 4.3 Falhas
+<p align="justify">
+A ocorrência de falhas deve ser mínima e caso ocorram o tempo médio de reparo não deve ultrapassar 12h, tanto para falhas leves quanto críticas
+</p>
 
 # 5. Desempenho    
 
@@ -91,3 +121,7 @@ Alguns dos acrônimos, definições e abreviações usados neste documento são:
 # 12. Observações Legais, de Direitos Autorais 
 
 # 13. Padrões Aplicáveis 
+## 13.1 Documentação
+<p align="justify">
+Toda documentação externa do sistema deve estar em conformidade com os padrões do RUP.
+</p>
