@@ -8,7 +8,7 @@
 | 04/09/2017 | 0.6 | Adição de imagens do drive e conteúdo nos tópicos 8.1.2 e 5.2 | José Aquiles |
 | 04/09/2017 | 0.7 | Visão geral dos casos de uso, tópico 4.0 e sub-tópicos | Mateus Augusto |  
 | 04/09/2017 | 0.8 | Adição de conteúdo ao tópico 6 | Eduardo Júnio |
-| 05/09/2017 | 0.9| Revisão dos itens 1 e 2,  adição do item 11. | Mônica |
+| 05/09/2017 | 0.9| Revisão dos itens 1 e 2,  adição do item 10 e 11. | Mônica, Miguel, Luis |
 | 05/09/2017 | 1.0 | Liberação baseline | Amanda Bezerra, Luis Bruno, Eduardo Júnio, Mônica Galvão, Mateus Sousa, Miguel Siqueira, José Aquiles
 
 ## Sumário
