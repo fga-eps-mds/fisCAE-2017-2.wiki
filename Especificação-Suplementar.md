@@ -1,23 +1,32 @@
 
 # 1.Introdução
-## 1.1 Finalidade.   
+## 1.1 Finalidade. 
+<p align="justify">Este artefato tem por objetivo documentar as especificações suplementares e requisitos não funcionais relacionados à aplicação FisCAE, que será desenvolvido nas disciplinas de Métodos de Desenvolvimento de Software e Gestão de Portfólios e Projetos de Software do segundo semestre de 2017 e tem como cliente o Tribunal de contas da união.</p> 
 
-## 1.2 Escopo.  
+## 1.2 Escopo. 
+<p align="justify"> Este artefato parte da proposta de solução a ser implementada em nosso  software para documentar os requisitos não funcionais, abrangendo assuntos relacionados às funcionalidades não utilizáveis como desempenho e qualidade.</p>
+ 
 
 ## 1.3 Definições, Acrônimos e Abreviações
 Alguns dos acrônimos, definições e abreviações usados neste documento são:       
-CAE - Conselho Alimentar educacional.          
-TCU - tribunal de contas da união.       
-PNAE - programa nacional de alimentação escolar.   
-MDS - disciplina Métodos de Desenvolvimento de Software.      
-GPP - disciplina Gestão de Portfólios e Projetos de Software.      
-MTV - Arquitetura padrão Model template view.       
-HTML - HyperText Markup Language, linguagem padrão para construção de páginas web.      
-UX - User Experience, refere-se à experiência do usuário ao usar a aplicação, como por exemplo uma interface amigável e conforto visual.       
++ CAE - Conselho Alimentar educacional.          
++ TCU - tribunal de contas da união.       
++ PNAE - programa nacional de alimentação escolar.   
++ MDS - disciplina Métodos de Desenvolvimento de Software.      
++ GPP - disciplina Gestão de Portfólios e Projetos de Software.      
++ MTV - Arquitetura padrão Model template view.       
++ HTML - HyperText Markup Language, linguagem padrão para construção de páginas web.      
++ UX - User Experience, refere-se à experiência do usuário ao usar a aplicação, como por exemplo uma interface amigável e conforto visual.       
 
 ## 1.4 Referências
++ Documento de visão: https://github.com/fga-gpp-mds/fisCAE-2017-2/wiki/Documento-de-vis%C3%A3o
++ Documento de Arquitetura: https://github.com/fga-gpp-mds/fisCAE-2017-2/wiki/Documento-de-arquitetura
++ cartilha do PNAE: http://portal.tcu.gov.br/main.jsp?lumPageId=8A8182A25B4A7A25015B5E1770516ECC&previewItemId=8A8182A25B4A7A25015B5E21D1AA2BB0&lumItemId=8A8182A25B4A7A25015B5E21D1CD2BB4
+
 
 ## 1.5 Visão Geral
+<p align="justify"> O documento segue a seguinte organização:  na próxima seção  serão listados os requisitos de usabilidade da aplicação; na terceira seção  os requisitos de confiabilidade; na seção de número 4 os requisitos de desempenho da solução; na quinta seção estão especificados os requisitos de suportabilidade; na sexta as restrições de design são expostas já nas seções 7 e 8 estão listados os requisitos de sistema de ajuda e suporte; na nona seção define-se as interfaces do sistema; na décima  seção estão as observações legais perante ao software e por último, os padrões aplicáveis ao software são descritos.</p>
+
 
 ## 2. Funcionalidade
 
