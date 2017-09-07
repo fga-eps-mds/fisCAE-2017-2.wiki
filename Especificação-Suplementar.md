@@ -3,7 +3,7 @@
 | 05/09/2017 | 0.1 | Criação do documento e template | Amanda Bezerra |
 | 06/09/2017 | 0.2 | Adição de conteúdo aos tópicos 4 e 13 | Amanda Bezerra |
 | 06/09/2017 | 0.3 | Adição dos conteúdos dos tópicos 1 e 7 | Mônica Galvão |
-
+| 06/09/2017 | 0.4 | Adição de conteudo ao tópico 6 |José Aquiles|
 
 # 1.Introdução
 ## 1.1 Finalidade. 
@@ -28,7 +28,7 @@ Alguns dos acrônimos, definições e abreviações usados neste documento são:
 + Documento de visão: https://github.com/fga-gpp-mds/fisCAE-2017-2/wiki/Documento-de-vis%C3%A3o
 + Documento de Arquitetura: https://github.com/fga-gpp-mds/fisCAE-2017-2/wiki/Documento-de-arquitetura
 + cartilha do PNAE: http://portal.tcu.gov.br/main.jsp?lumPageId=8A8182A25B4A7A25015B5E1770516ECC&previewItemId=8A8182A25B4A7A25015B5E21D1AA2BB0&lumItemId=8A8182A25B4A7A25015B5E21D1CD2BB4
-
++ nuvem cívica: https://github.com/AppCivicoPlataforma/AppCivico
 
 ## 1.5 Visão Geral
 <p align="justify"> O documento segue a seguinte organização:  na próxima seção  serão listados os requisitos de usabilidade da aplicação; na terceira seção  os requisitos de confiabilidade; na seção de número 4 os requisitos de desempenho da solução; na quinta seção estão especificados os requisitos de suportabilidade; na sexta as restrições de design são expostas já nas seções 7 e 8 estão listados os requisitos de sistema de ajuda e suporte; na nona seção define-se as interfaces do sistema; na décima  seção estão as observações legais perante ao software e por último, os padrões aplicáveis ao software são descritos.</p>
@@ -85,7 +85,8 @@ A ocorrência de falhas deve ser mínima e caso ocorram o tempo médio de reparo
 
 # 6. Suportabilidade
 
-## 6.1 Requisito de Suportabilidade
+## 6.1 nuvem cívica
+<p align="justify">será utilizado a api da nuvem cívica no qual tem informações georreferenciadas sobre escolas públicas de todo país providas do Censo Escolar Instituto Nacional de Estudos e Pesquisas Educacionais Anísio Teixeira (INEP). </p>
   
 # 7. Restrições de Design    
 
