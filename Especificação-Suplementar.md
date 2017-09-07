@@ -111,11 +111,32 @@ A ocorrência de falhas deve ser mínima e caso ocorram o tempo médio de reparo
 
 ## 10.1 Interfaces de Usuário
 
++ Tela onde o usuário pode fazer Login.          
++ Tela onde existem funcionalidades que, o membro do conselho pode usar para manter seu plano de ação.       
++ Tela onde existem funcionalidades que, o membro do conselho pode usar para manter as atividades dentro do plano de ação.   
++ Tela onde existem funcionalidades que, o membro do conselho pode usar para manter seus checklists      
++ Tela onde existem funcionalidades que, o membro do conselho pode usar para manter seus relatórios.      
++ Tela onde existem funcionalidades que, o membro do conselho pode usar para manter o parecer conclusivo.       
++ Tela onde existem funcionalidades que, o membro do conselho pode usar para realizar denúncias.     
++ Tela onde existem funcionalidades que, o membro do conselho pode usar para manter o regimento interno
++ Tela onde existem funcionalidades que, o membro do TCU pode usar para solicitar e receber relatórios e receber denúncias.
+
 ## 10.2 Interfaces de Hardware
+
++ Smartphones.         
++ Tablets.
++ Computadores Notebooks.
++ Computadores Desktop.
 
 ## 10.3 Interfaces de Software
 
++ Navegador Web Google Chrome 61.0.3163.79         
++ Navegador Web Mozilla Firefox 55.0.3
+
 ## 10.4 Interfaces de Comunicações
+
++ Wi-Fi        
++ Internet Móvel
 
 # 11. Requisitos de Licenciamento
 
