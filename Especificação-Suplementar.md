@@ -141,6 +141,17 @@ A ocorrência de falhas deve ser mínima e caso ocorram o tempo médio de reparo
 # 11. Requisitos de Licenciamento
 
 # 12. Observações Legais, de Direitos Autorais 
+<p>Este arquivo é parte do programa FisCAE.</p>
+<p>FisCAE é um software livre; você pode redistribuí-lo e/ou 
+    modificá-lo dentro dos termos da Licença Pública Geral GNU como 
+    publicada pela Fundação do Software Livre (FSF); na versão 3 da 
+    Licença, ou (a seu critério) qualquer versão posterior.</p>
+<p>Este programa é distribuído na esperança de que possa ser  útil, 
+    mas SEM NENHUMA GARANTIA; sem uma garantia implícita de ADEQUAÇÃO
+    a qualquer MERCADO ou APLICAÇÃO EM PARTICULAR. Veja a
+    Licença Pública Geral GNU para maiores detalhes.</p>
+<p>Você deve ter recebido uma cópia da Licença Pública Geral GNU junto
+    com este programa, Se não, veja <a href="http://www.gnu.org/licenses/">http://www.gnu.org/licenses/</a>. </p>
 
 # 13. Padrões Aplicáveis 
 ## 13.1 Documentação
