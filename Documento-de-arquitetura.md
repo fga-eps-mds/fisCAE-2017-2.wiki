@@ -142,7 +142,7 @@ Na arquitetura MTV, os dados serão lidos, escritos e validados na camada Model.
 <p>Fonte: https://pt.slideshare.net/AnushaChickermane/saasy-maps </p>
 
 ## 5.2 Pacotes de Design Significativos do Ponto de Vista da Arquitetura
-![diagrama de classes](https://i.imgur.com/tOyvllE.png)
+![diagrama de classes](https://i.imgur.com/2zi2OZi.png)
 
 # 6. Visão de Processos
 <p align="justify">O software será implementado de forma que o mesmo possa ser utilizado simultaneamente, utilizando para isso o paralelismo (threads), em que a cada nova solicitação de conexão à base de dados, um novo processo (“processo filho”) é criado, fazendo com que o tempo de cpu do hardware sobre o qual roda o software seja compartilhado com todos os novos processos.
