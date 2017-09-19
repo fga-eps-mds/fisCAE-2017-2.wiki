@@ -21,7 +21,7 @@
   - [Relatório de Acompanhamento de Riscos](#)
 * [Plano de Gerenciamento de Custos](#)
 * [Plano de Gerenciamento de Qualidade](#)
-* [Plano de Gerenciamento dos Recursos Humanos](#)
+* [Plano de Gerenciamento dos Recursos Humanos](https://github.com/fga-gpp-mds/fisCAE-2017-2/wiki/Plano-de-Gerenciamento-dos-Recursos-Humanos)
 * [Plano de Gerenciamento de Configuração](#)
 * [Plano de Gerenciamento de Comunicação](#)
 * [Plano de Gerenciamento das Partes Interessadas](#)
