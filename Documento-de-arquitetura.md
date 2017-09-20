@@ -11,6 +11,7 @@
 | 05/09/2017 | 0.9| Revisão dos itens 1 e 2,  adição do item 10 e 11. | Mônica, Miguel, Luis |
 | 05/09/2017 | 1.0 | Liberação baseline | Amanda Bezerra, Luis Bruno, Eduardo Júnio, Mônica Galvão, Mateus Sousa, Miguel Siqueira, José Aquiles
 | 08/09/2017 | 1.1 | Revisão dos tópicos 2, 3, 5 e 8 conforme sugestões de GPP | Mônica Galvão |
+| 19/09/2017 | 1.2 | Atualização do Diagrama de Caso de Uso | Amanda Bezerra, Luis Bruno, Eduardo Júnio, Mônica Galvão, Mateus Sousa, Miguel Siqueira, José Aquiles |
 
 ## Sumário
 
