@@ -3,43 +3,44 @@
 |Data|Versão|Descrição|Autor(es)|           
 |-----|------|---------|----------|            
 |11/09/17|1.0|Criação do Documento|Marcelo Martins|           
-|19/09/17|1.1|Adição das seções 1,2,3 e 4|Marcelo Martins|
+|19/09/17|1.1|Adição das seções 1,2,3|Marcelo Martins|
+|20/09/17|1.2|Adição das demais seções|Marcelo Martins
 
 
 ## 1. Introdução
 
-Este documento fornece orientação sobre como os recursos humanos do projeto devem ser alocados, definidos, gerenciados e monitorados. Além de identificar o papel e as funções de cada recurso.
+Este documento fornece uma orientação sobre como devem ser alocados os recursos humanos, bem como identificar os papeis e as funções de cada recurso.
 
 ## 2. Origem dos recursos
 
-Para a elaboração deste projeto, ao todo serão 12 alunos que participarão diretamente em sua elaboração. São alunos das disciplinas de Métodos de Desenvolvimento de Software (MDS) e Gestão de Portifólios e Projetos de Software (GPP) da Universidade de Brasília - Faculdade Gama, e possuem tarefas distintas. Cada disciplina tem um foco, o desenvolvimento do software, que conta com 7 alunos, e o gerenciamento do projeto, que contabiliza 5 alunos.
+Para a elaboração deste projeto, ao todo serão 12 alunos que participarão diretamente em sua elaboração. São alunos das disciplinas de Métodos de Desenvolvimento de Software (MDS) e Gestão de Portfólios e Projetos de Software (GPP) da Universidade de Brasília - Faculdade Gama, e possuem tarefas distintas. Cada disciplina tem um foco, o desenvolvimento do software, que conta com 7 alunos, e o gerenciamento do projeto, que contabiliza 5 alunos.
 
-## 3. Ciclo de vida
+## 3. Equipe e Responsabilidades
 
-O projeto terá 2 importantes marcos principais e, respectivamente duas fases, explicados no Plano de Gerenciamento de Projetos. A primeira fase realizada por meio de metodologia tradicional terá seus recursos humanos divididos em equipe de desenvolvimento e equipe de gerência de projetos, contando respectivamente com os 7 alunos da disciplina de MDS e 5 alunos da disciplina de GPP. Na segunda fase com o foco voltado para a metodologia ágil, os planos realizados na primeira fase continuam a ser executados pela equipe de gerência, entretanto, a equipe como um todo será responsável pelo desenvolvimento, contando com os 12 alunos neste papel e a permanência da equipe de GPP ainda atuando no monitoramento e controle de toda a equipe.
+|Equipe|Papel|Responsabilidades|             
+|--------|-------|---------------|              
+|GPP|Gerentes de projeto|Planejar o projeto, monitorar e controlar a execução do que foi definido nos planejamentos. Realizar a tomada de decisões dos pontos críticos do projeto e garantir a qualidade do produto entregue.|                  
+|MDS|Desenvolvedores de software|Determinar o escopo do projeto, modelar a solução do problema em software, implementar a solução garantindo que ela está de acordo com o escopo definido.|               
+|Coachs|Consultores técnicos|Auxiliar ambas as equipes no desenvolvimento de suas atividades com a contribuição de conselhos técnicos para tomada de decisões.|          
 
-## 4. Equipe e Responsabilidades
+## 4 - Equipe do projeto
 
-### 4.1. Equipe de Gerenciamento
+As equipes dos projetos foram alocadas considerando apenas os alunos das disciplinas de Gerenciamento de Portfólio e Projeto de Sotware, e Métodos de Desenvolvimento de Software.
 
-|Nome|Papel|Responsabilidade|
-|------|-----|--------|
-|Henrique Lopes Dutra | Gerente | Planejamento, monitoramento e controle do projeto|
-|Hugo da Silva|Gerente | Planejamento, monitoramento e controle do projeto|
-|Marcelo Martins de Oliveira|Gerente|Planejamento, monitoramento e controle do projeto|
-|Matheus Henrique Sousa |Gerente|Planejamento, monitoramento e controle do projeto|
-|Ramon Silva Sales|Gerente|Planejamento, monitoramento e controle do projeto|
+## 5 - Gerenciamento dos membros do projeto
 
-### 4.2. Equipe de Desenvolvimento
+No contexto deste projeto, é possível que os membros das equipes podem desistir do projeto e saírem do projeto. Nestes casos, as atribuições do membro que desistiu será distribuída entre os demais.
 
-|Nome|Papel|Responsabilidade|
-|--------|----------|----------|
-|Amanda Bezerra da Silva|	Desenvolvedor	|Desenvolvimento e documentação do projeto|
-|Eduardo Júnio Veloso|	Desenvolvedor	|Desenvolvimento e documentação do projeto|
-|José Aquiles Guedes|	Desenvolvedor	|Desenvolvimento e documentação do projeto|
-|Luís Bruno Fidelis|	Desenvolvedor	|Desenvolvimento e documentação do projeto|
-|Mateus Augusto Sousa|	Desenvolvedor|	Desenvolvimento e documentação do projeto|
-|Miguel Siqueira Santos|	Desenvolvedor|	Desenvolvimento e documentação do projeto|
-|Mônica Karoline Silva|	Desenvolvedor|	Desenvolvimento e documentação do projeto|
+## 6 - Treinamento
 
+Deve-se realizar um mapeamento das características técnicas de cada membro do projeto de ambas as equipes. A partir disto, os gerentes do projeto devem elaborar uma proposta de treinamento a ser dado e executado principalmente pelos desenvolvedores.
 
+Os treinamentos planejados estarão documentados no Plano de Treinamento, bem como o acompanhamento da execução deles.
+
+## 7 - Controle e Acompanhamento da equipe
+
+O acompanhamento da equipe será realizado por meio do preenchimento da planilha de horas, onde deve-se ter um total de 12 horas trabalhadas na semana ou mais. De acordo com as Comunicações do projeto, serão realizadas reuniões semanais para alinhamento da equipe.
+
+## 8 - Referências
+
+PMI. Um guia do conhecimento em gerenciamento de projetos. Guia PMBOK® 5a. ed. – EUA: Project Management Institute, 2013.
