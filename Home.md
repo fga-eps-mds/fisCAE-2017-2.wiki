@@ -1,5 +1,5 @@
 <b><p align="center"> 
-[Imgur](https://i.imgur.com/SuB9FDT.jpg)
+![](https://imgur.com/SuB9FDT)
 </p></br>
 
 # Projeto FisCAE
