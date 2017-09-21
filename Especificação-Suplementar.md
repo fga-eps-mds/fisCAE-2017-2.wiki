@@ -3,7 +3,9 @@
 | 05/09/2017 | 0.1 | Criação do documento e template | Amanda Bezerra |
 | 06/09/2017 | 0.2 | Adição de conteúdo aos tópicos 4 e 13 | Amanda Bezerra |
 | 06/09/2017 | 0.3 | Adição dos conteúdos dos tópicos 1 e 7 | Mônica Galvão |
-| 06/09/2017 | 0.4 | Adição de conteudo ao tópico 6 |José Aquiles|
+| 06/09/2017 | 0.4 | Adição de conteúdo ao tópico 6 |José Aquiles|
+| 12/09/2017 | 0.5 | Adição de conteúdo ao tópico 12 | Luis Bruno |
+| 21/09/2017 | 0.6 | Adição de conteúdo ao tópico 2 | Luis Bruno |
 
 # 1.Introdução
 ## 1.1 Finalidade. 
