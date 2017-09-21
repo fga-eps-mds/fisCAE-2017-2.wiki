@@ -7,7 +7,7 @@
 
 # 1.Introdução
 ## 1.1 Finalidade. 
-<p align="justify">Este artefato tem por objetivo documentar as especificações suplementares e requisitos não funcionais relacionados à aplicação FisCAE, que será desenvolvido nas disciplinas de Métodos de Desenvolvimento de Software e Gestão de Portfólios e Projetos de Software do segundo semestre de 2017 e tem como cliente o Tribunal de contas da união.</p> 
+<p align="justify">Este artefato tem por objetivo documentar as especificações suplementares e requisitos funcionais e não funcionais relacionados à aplicação FisCAE, que será desenvolvido nas disciplinas de Métodos de Desenvolvimento de Software e Gestão de Portfólios e Projetos de Software do segundo semestre de 2017 e tem como cliente o Tribunal de Contas da União.</p> 
 
 ## 1.2 Escopo. 
 <p align="justify"> Este artefato parte da proposta de solução a ser implementada em nosso  software para documentar os requisitos não funcionais, abrangendo assuntos relacionados às funcionalidades não utilizáveis como desempenho e qualidade.</p>
@@ -36,8 +36,29 @@ Alguns dos acrônimos, definições e abreviações usados neste documento são:
 
 ## 2. Funcionalidade
 
-## 2.1 Requisito Funcional      
- 
+| Requisitos funcionais (Identificador e nome)                         	|
+|----------------------------------------------------------------------	|
+| RF001 - Incluir planejamento de atividades (visitas, reuniões, etc.) |
+| RF002 - Incluir plano de ação |
+| RF003 - Alterar plano de ação |
+| RF004 - Excluir plano de ação |
+| RF005 - Agendar evento (visita ou reunião) |
+| RF006 - Incluir relatório |
+| RF007 - Alterar relatório |
+| RF008 - Excluir relatório |
+| RF009 - Solicitar relatório (membro do TCU) |
+| RF010 - Receber relatório (membro do TCU) |
+| RF011 - Gerar parecer conclusivo |
+| RF012 - Incluir checklist |
+| RF013 - Alterar checklist |
+| RF014 - Excluir checklist |
+| RF015 - Incluir denúncia |
+| RF016 - Receber denúncia (membro do TCU) |
+| RF017 - Incluir regime interno |
+| RF018 - Acessar Cartilha |
+| RF019 - Receber denúncia (membro do TCU) |
+| RF020 - Realizar login com id e senha (membro do conselho e do TCU) |
+
 # 3. Usabilidade.  
 
 ## 3.1 Facilidade de Acesso.  
