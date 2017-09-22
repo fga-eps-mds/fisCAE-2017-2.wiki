@@ -13,7 +13,7 @@ Neste documento, será descrito o planejamento dos principais itens relevantes e
 
 Um item de configuração é um artefato produzido no projeto que necessite de gerenciamento (itSMF, 2002). Portanto, para determinar quais ferramentas serão utilizadas e métodos de versionamento, determina-se quais serão os artefatos que se tornarão itens de configuração. Para o contexto deste projeto, serão considerados dois principais itens de configuração a serem mantidos:
 
-Documentos: Arquivos em texto contendo planejamentos, relatórios de reunião, descrição do produto e projeto e outros semelhantes.
+Documentos: Arquivos em texto contendo planejamentos, descrição do produto e projeto e outros semelhantes.
 Código: É um dos artefatos resultantes da execução deste projeto, sendo composto por conjunto de arquivos texto, que conterão código de uma ou mais linguagens de programação, HTML ou CSS.
 
 ## 3 - Ferramentas
