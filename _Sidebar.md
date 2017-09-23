@@ -23,6 +23,7 @@
 * [Plano de Gerenciamento de Riscos](https://github.com/fga-gpp-mds/fisCAE-2017-2/wiki/Plano-de-Gerenciamento-de-Riscos)
   - [Relatório de Acompanhamento de Riscos](#)
 * [Plano de Gerenciamento de Custos](#)
+* [Plano de Gerenciamento de Aquisições](https://github.com/fga-gpp-mds/fisCAE-2017-2/wiki/Plano-de-Gerenciamento-de-Aquisições)
 * [Plano de Gerenciamento de Qualidade](#)
 * [Plano de Gerenciamento dos Recursos Humanos](https://github.com/fga-gpp-mds/fisCAE-2017-2/wiki/Plano-de-Gerenciamento-dos-Recursos-Humanos)
 * [Plano de Gerenciamento de Configuração](https://github.com/fga-gpp-mds/fisCAE-2017-2/wiki/Plano-de-Gerenciamento-de-Configura%C3%A7%C3%A3o)
