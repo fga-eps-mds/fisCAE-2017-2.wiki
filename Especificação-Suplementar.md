@@ -6,6 +6,7 @@
 | 06/09/2017 | 0.4 | Adição de conteúdo ao tópico 6 |José Aquiles|
 | 12/09/2017 | 0.5 | Adição de conteúdo ao tópico 12 | Luis Bruno |
 | 21/09/2017 | 0.6 | Adição de conteúdo ao tópico 2 | Luis Bruno |
+| 23/09/2017 | 0.7 | Adição de conteúdo ao tópico 11 | José Aquiles |
 
 # 1.Introdução
 ## 1.1 Finalidade. 
@@ -162,6 +163,26 @@ A ocorrência de falhas deve ser mínima e caso ocorram o tempo médio de reparo
 + Internet Móvel
 
 # 11. Requisitos de Licenciamento
+<p>MIT License</p>
+</br>
+<p>Copyright (c) 2017 FGA (GPP/MDS)</p>
+</br>
+<p> Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:</p>
+<p>The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.</p>
+<p>THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.</p>
+
 
 # 12. Observações Legais, de Direitos Autorais 
 <p>Este arquivo é parte do programa FisCAE.</p>
