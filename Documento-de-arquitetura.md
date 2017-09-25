@@ -1,17 +1,16 @@
 | **Data** | **Versão** | **Descrição** | **Autor(es)** |
 | --- | --- | --- | --- |
-| 30/08/2017 | 0.1 | Criação do documento, template do documento de arquitetura, itens 1 e 2.  | Mônica Galvão e Amanda Bezerra|
-| 30/08/2017 | 0.2 | Adição de conteúdo aos tópicos 3 e 9 | Amanda Bezerra |
-| 31/08/2017 | 0.3 | Adição inicial de conteúdo e estruturação do documento | Eduardo Júnio |
-| 01/09/2017 | 0.4 | Elaboração do Diagrama de Caso de Uso | Amanda Bezerra, José Aquiles, Mateus Augusto, Eduardo Júnio, Luís Bruno e Marcelo Oliveira |
-| 03/09/2017 | 0.5 | Revisão dos tópicos 3, 7 e 9 e estruturação do documento| Amanda Bezerra |
-| 04/09/2017 | 0.6 | Adição de imagens do drive e conteúdo nos tópicos 8.1.2 e 5.2 | José Aquiles |
-| 04/09/2017 | 0.7 | Visão geral dos casos de uso, tópico 4.0 e sub-tópicos | Mateus Augusto |  
-| 04/09/2017 | 0.8 | Adição de conteúdo ao tópico 6 | Eduardo Júnio |
-| 05/09/2017 | 0.9| Revisão dos itens 1 e 2,  adição do item 10 e 11. | Mônica, Miguel, Luis |
-| 05/09/2017 | 1.0 | Liberação baseline | Amanda Bezerra, Luis Bruno, Eduardo Júnio, Mônica Galvão, Mateus Sousa, Miguel Siqueira, José Aquiles
-| 08/09/2017 | 1.1 | Revisão dos tópicos 2, 3, 5 e 8 conforme sugestões de GPP | Mônica Galvão |
-| 19/09/2017 | 1.2 | Atualização do Diagrama de Caso de Uso | Amanda Bezerra, Luis Bruno, Eduardo Júnio, Mônica Galvão, Mateus Sousa, Miguel Siqueira, José Aquiles |
+| 30/08/2017 | 1.0 | Criação do documento, template do documento de arquitetura, itens 1 e 2.  | Mônica Galvão e Amanda Bezerra|
+| 30/08/2017 | 2.1 | Adição de conteúdo aos tópicos 3 e 9 | Amanda Bezerra |
+| 31/08/2017 | 2.2 | Adição inicial de conteúdo e estruturação do documento | Eduardo Júnio |
+| 01/09/2017 | 3.0 | Elaboração do Diagrama de Caso de Uso | Amanda Bezerra, José Aquiles, Mateus Augusto, Eduardo Júnio, Luís Bruno e Marcelo Oliveira |
+| 03/09/2017 | 4.0 | Revisão dos tópicos 3, 7 e 9 e estruturação do documento| Amanda Bezerra |
+| 04/09/2017 | 4.1 | Adição de imagens do drive e conteúdo nos tópicos 8.1.2 e 5.2 | José Aquiles |
+| 04/09/2017 | 4.2 | Visão geral dos casos de uso, tópico 4.0 e sub-tópicos | Mateus Augusto |  
+| 04/09/2017 | 4.3 | Adição de conteúdo ao tópico 6 | Eduardo Júnio |
+| 05/09/2017 | 5.0| Revisão dos itens 1 e 2,  adição do item 10 e 11. | Mônica, Miguel, Luis |
+| 08/09/2017 | 6.0 | Revisão dos tópicos 2, 3, 5 e 8 conforme sugestões de GPP | Mônica Galvão |
+| 19/09/2017 | 6.1 | Atualização do Diagrama de Caso de Uso | Amanda Bezerra, Luis Bruno, Eduardo Júnio, Mônica Galvão, Mateus Sousa, Miguel Siqueira, José Aquiles |
 
 ## Sumário
 
