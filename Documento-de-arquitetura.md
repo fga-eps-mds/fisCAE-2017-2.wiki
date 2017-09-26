@@ -115,7 +115,11 @@ As ferramentas de desenvolvimento serão:</p>
 | Membro TCU | É um órgão auxiliar do Congresso Nacional que tem a responsabilidade de exercer a fiscalização da aplicação de recursos públicos federais garantindo a sua correta utilização. |
 
 ## 4.2 Diagrama de Caso de Uso
-![Diagrama de Caso de Uso](https://i.imgur.com/bH3lBXk.jpg)
+### 4.2.1 Versão 1.0 
+![Versão 1.0](https://i.imgur.com/bH3lBXk.jpg)
+
+### 4.2.2 Versão 2.0 
+![Versão 2.0](https://i.imgur.com/IwFcTUa.jpg)
 
 ## 4.3 Descrição de Caso de Uso
 | **Caso de Uso** | **Descrição** |
