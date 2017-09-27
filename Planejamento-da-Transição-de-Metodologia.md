@@ -35,7 +35,9 @@ A importância da daily foi explicada para todos os membros do Grupo, onde todos
 
 ## 3.3 Quadro de Conhecimento
 
-Quadro inicial feito:
+Quadro inicial feito
+
+<br><p align="center"> <img src="https://i.imgur.com/YTGIBYB.png" width="825"></p></br>
 
 # 4. Dividas Técnicas da R1
 
