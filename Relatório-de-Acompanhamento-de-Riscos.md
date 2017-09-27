@@ -92,11 +92,11 @@ Alguns membros de MDS já se conheciam, então isso foi formando núcleos explí
 
 * Equipe grande
 
-- Dificuldade de alinhamento
+1. Dificuldade de alinhamento
 
 A equipe de desenvolvimento possui sete membros, e a equipe de gerência possui 5 membros, e como apontado desde o início do projeto, o tamanho da equipe é um risco enorme. E pensando na melhor forma de alinhar e de padronizar conhecimentos necessários, foram realizados vários treinamentos com MDS.
 
-- Comunicação
+2. Comunicação
 
 A comunicação foi sempre um tópico de discussão entre os membros, onde diversas ferramentas foram usadas para amenizar os impactos. Mesmo com isso acontecendo, demorou mais de semana para que todos os doze membros conseguissem uma reunião com todos os presentes
 
