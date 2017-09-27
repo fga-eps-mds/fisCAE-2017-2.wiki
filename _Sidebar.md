@@ -28,8 +28,8 @@
 * [Plano de Gerenciamento de Qualidade](#)
 * [Plano de Gerenciamento dos Recursos Humanos](https://github.com/fga-gpp-mds/fisCAE-2017-2/wiki/Plano-de-Gerenciamento-dos-Recursos-Humanos)
 * [Plano de Gerenciamento de Configuração](https://github.com/fga-gpp-mds/fisCAE-2017-2/wiki/Plano-de-Gerenciamento-de-Configura%C3%A7%C3%A3o)
-* [Plano de Gerenciamento de Comunicação](#)
-* [Plano de Gerenciamento das Partes Interessadas](#)
+* [Plano de Gerenciamento de Comunicação](https://github.com/fga-gpp-mds/fisCAE-2017-2/wiki/Plano-de-Gerenciamento-de-Comunica%C3%A7%C3%A3o)
+* [Plano de Gerenciamento das Partes Interessadas](https://github.com/fga-gpp-mds/fisCAE-2017-2/wiki/Plano-de-Gerenciamento-das-Partes-Interessadas)
 
 ***
 #### [Membros da Equipe](https://github.com/fga-gpp-mds/2017.2-Grupo12/wiki/Membros-do-grupo)
