@@ -3,7 +3,7 @@
 # Release 1
 
 * [Protótipo](https://github.com/fga-gpp-mds/2017.2-Grupo12/wiki/Prot%C3%B3tipo)
-* [Canvas](#)
+* [Canvas](https://github.com/fga-gpp-mds/fisCAE-2017-2/wiki/Canvas)
 * [Folha de Estilo](#)
 * [Planilha de horas trabalhadas](https://docs.google.com/spreadsheets/d/1j7v0cveF-ghPdQqGkbASm7Z3EHLHAhPW1vcEeJW1OpY/edit?usp=sharing)
 
