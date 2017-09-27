@@ -3,7 +3,7 @@
 |Data|Versão|Descrição|Autor(es)|           
 |-----|------|---------|----------|            
 |01/09/17|1.0|Documento inicial|Henrique Lopes|
-|02/09/17|2.0|Descrição completa|Henrique Lopes|
+|02/09/17|1.2|Descrição completa|Henrique Lopes|
 
 # 1. Estrutura Analítica dos Riscos - EAR
 
