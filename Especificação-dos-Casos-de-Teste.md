@@ -63,6 +63,44 @@ o usuário será redirecionado para uma pagina que exibirá um campo no qual aqu
 
 nome de usuario e senha.
 
+## TC04-preencher login incorretamente
+
+
+<h5>1. descrição</h5>
+
+o usuário irá preencher os campos de login com um usuário que não está registrado no banco de dados.
+
+<h5>2. pré-condições</h5>
+
+o usuario deverá acessar a pagina de login e ter feito um registro antes.
+
+<h5>3. pós-condições</h5>
+
+o usuário será redirecionado para a mesma página e não terá feito login.
+
+<h5>4. dados necessarios</h5>
+
+nome de usuario e senha.
+
+## TC05-inserir dados incorretos para o tipo especificado.
+
+
+<h5>1. descrição</h5>
+
+o usuário irá preencher algum campo com o tipo que não é para ser inserido naquele campo ex.: inserir um dado de caracter onde só é permitido numero.
+
+<h5>2. pré-condições</h5>
+
+o usuario deverá acessar a página de login ou registro.
+
+<h5>3. pós-condições</h5>
+
+o usuário não conseguirá preencher o campo.
+
+<h5>4. dados necessarios</h5>
+
+nome de usuário,nome,email,cpf,uf,município,bairro ou senha.
+
 # UC02 Manter Checklist
 
 ## TC01
