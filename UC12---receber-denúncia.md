@@ -1,4 +1,7 @@
 <h1>UC12 - receber denúncia</h1> 
+| **Data** | **Versão** | **Descrição** | **Autor(es)** |
+| --- | --- | --- | --- |
+| 27/09/2017 | 1.0 | liberação de baseline | José Aquiles |
 
 <h2>1. Descrição:</h2>
 Este caso de uso é destinado a autoridades que receberão as denúncias por meio do preenchimento de formulários feito pelos conselheiros do CAE.
