@@ -58,17 +58,17 @@ Todos os integrantes do grupo estão responsáveis por acompanhar os riscos do p
 
 | **Categoria** | **Subcategoria** | **Causa** | **Risco** | **Descrição** | **Cujo impacto é** |
 | :---: | :---: | :---: | :---: | :---: | :---: |
-| Técnico | Tecnologia | Qualificação de membro | R27 | Membro do grupo ser designer | Usabilidade e design do sistema |
+| Técnico | Tecnologia | Qualificação de membro | R28 | Membro do grupo ser designer | Usabilidade e design do sistema |
 | Externo | Cliente | Satisfação do cliente | R28 | Aderência do cliente ao sistema | Reconhecimento do trabalho realizado | 
-| | Universidade | Reconhecimento do trabalho realizado | R29 | Ganhar incentivo financeiro | Motivação da equipe em manter o projeto |
-| Organizacional | Recursos | Boa integração do time | R30 | Alta produtividade da equipe | Entregas antecipadas das funcionalidades | 
-| | Recursos | Motivação de membros | R31 | Integração da equipe | Alinhamento de conhecimento e alta produtividade | 
-| | Recursos | Membros da equipe já trabalharam juntos | R32 | Boa relação da equipe de gerência | Boa comunicação entre a equipe de gerência | 
-| | Recursos | Entender a importância da gestão de pessoas | R33 | Preocupação com gestão de pessoas | Busca por manter os membros motivados | 
-| Gerenciamento de Projetos | Planejamento | Muitos membros na equipe | R34 | Conhecimentos e perfis bastantes diversificados na equipe | Conhecimento alinhado e equipe motivada | 
-| | Controle | Alta produtividade da equipe | R35 | Entrega antecipada de funcionalidades | Maior tempo para focar na qualidade da entrega | 
-| | Planejamento | Organização da gerência | R36 | Planejamentos serem seguidos | Não atraso do cronograma | 
-| | Controle | Monitoramento e controle do projeto serem seguidos | R37 | Resposta a mudanças | Replanejamento dos planos | 
+| | Universidade | Reconhecimento do trabalho realizado | R30 | Ganhar incentivo financeiro | Motivação da equipe em manter o projeto |
+| Organizacional | Recursos | Boa integração do time | R31 | Alta produtividade da equipe | Entregas antecipadas das funcionalidades | 
+| | Recursos | Motivação de membros | R32 | Integração da equipe | Alinhamento de conhecimento e alta produtividade | 
+| | Recursos | Membros da equipe já trabalharam juntos | R33 | Boa relação da equipe de gerência | Boa comunicação entre a equipe de gerência | 
+| | Recursos | Entender a importância da gestão de pessoas | R34 | Preocupação com gestão de pessoas | Busca por manter os membros motivados | 
+| Gerenciamento de Projetos | Planejamento | Muitos membros na equipe | R35 | Conhecimentos e perfis bastantes diversificados na equipe | Conhecimento alinhado e equipe motivada | 
+| | Controle | Alta produtividade da equipe | R36 | Entrega antecipada de funcionalidades | Maior tempo para focar na qualidade da entrega | 
+| | Planejamento | Organização da gerência | R37 | Planejamentos serem seguidos | Não atraso do cronograma | 
+| | Controle | Monitoramento e controle do projeto serem seguidos | R38 | Resposta a mudanças | Replanejamento dos planos | 
 
 ## 4. Respostas aos riscos
 ### 4.1 Riscos Negativos
