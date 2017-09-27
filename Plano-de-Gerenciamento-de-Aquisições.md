@@ -37,4 +37,5 @@ Já no encerramento das aquisições, como o nome já diz, tem o objetivo de enc
 # 3. Referências
 
 PMI. Um guia do conhecimento em gerenciamento de projetos. Guia PMBOK 5a. ed. - EUA: _Project Management Institute_, 2013.
+
 Eduardo Montes, 2017, _Processo de aquisição_, imagem, visto em Setembro 2017, <<https://escritoriodeprojetos.com.br/images/processos-de-gerenciamento-das-aquisicoes.png>>.
