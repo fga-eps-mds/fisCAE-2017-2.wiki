@@ -9,9 +9,33 @@
 
 # UC01 Manter Usuário
 
-## TC01
+## TC01-preencher formulario de registro corretamente
+
+<h5>1. descrição</h5>
+
+o usuário irá preencher todos os dados do formulário que são obrigatórios e com os dados apropriados para aquele campo.
+
+<h5>2. pré-condições</h5>
+
+o usuário deverá acessar a pagina de registro.
+
+<h5>3. pós-condições</h5>
+
+o usuário deve conseguir submeter os dados e ser redirecionado para a pagina de login.
+
+<h5>4. dados necessarios</h5>
+
+nome de usuário,nome,email,cpf,uf,município,bairro,senha.
 
 ## TC02
+
+<h5>1. descrição</h5>
+
+<h5>2. pré-condições</h5>
+
+<h5>3. pós-condições</h5>
+
+<h5>4. dados necessarios</h5>
 
 # UC02 Manter Checklist
 
