@@ -20,97 +20,97 @@
  3.5. [TC 05 - Sucesso ao consultar um checklist preenchido](https://github.com/fga-gpp-mds/fisCAE-2017-2/wiki/Relat%C3%B3rio-de-Execu%C3%A7%C3%A3o-dos-Casos-de-Teste#tc-04---sucesso-ao-consultar-um-checklist-preenchido)  
 # UC01 Manter Usuário
 
-## TC01-preencher formulário de registro corretamente
+## TC01 - Preencher formulário de registro corretamente
 
-<h5>1. descrição</h5>
+<h5>1. Descrição</h5>
 
-o usuário irá preencher todos os dados do formulário que são obrigatórios e com os dados apropriados para aquele campo.
+O usuário irá preencher todos os dados do formulário que são obrigatórios e com os dados apropriados para aquele campo.
 
-<h5>2. pré-condições</h5>
+<h5>2. Pré-condições</h5>
 
-o usuário deverá acessar a pagina de registro.
+O usuário deverá acessar a pagina de registro.
 
-<h5>3. pós-condições</h5>
+<h5>3. Pós-condições</h5>
 
-o usuário deve conseguir submeter os dados e ser redirecionado para a pagina de login.
+O usuário deve conseguir submeter os dados e ser redirecionado para a pagina de login.
 
-<h5>4. dados necessarios</h5>
+<h5>4. Dados necessários</h5>
 
-nome de usuário,nome,email,cpf,uf,município,bairro,senha.
+Nome de usuário, nome, e-mail, CPF, UF, município, bairro, senha.
 
-## TC02-preencher formulário de registro incorretamente
+## TC02 - preencher formulário de registro incorretamente
 
-<h5>1. descrição</h5>
+<h5>1. Descrição</h5>
 
-o usuário irá submeter o registro com algum campo obragatório sem estar preenchido
+O usuário irá submeter o registro com algum campo obrigatório sem estar preenchido
 
-<h5>2. pré-condições</h5>
+<h5>2. Pré-condições</h5>
 
-o usuario deverá acessar a pagina de registro
+O usuário deverá acessar a página de registro
 
-<h5>3. pós-condições</h5>
+<h5>3. Pós-condições</h5>
 
-a pagina deve pedir para que preencha os campos obrigatórios que não foram preenchidos
+A página deve pedir para que preencha os campos obrigatórios que não foram preenchidos
 
-<h5>4. dados necessarios</h5>
+<h5>4. Dados necessários</h5>
 
-nome de usuário,nome,email,cpf,uf,município,bairro,senha.
+Nome de usuário, nome, e-mail, CPF, UF, município, bairro, senha.
 
-## TC03-preencher login corretamente
+## TC03 - Preencher login corretamente
 
-<h5>1. descrição</h5>
+<h5>1. Descrição</h5>
 
-o usuário irá preencher os campos de login com algum usuário registrado no banco de dados.
+O usuário irá preencher os campos de login com algum usuário registrado no banco de dados.
 
-<h5>2. pré-condições</h5>
+<h5>2. Pré-condições</h5>
 
-o usuario deverá acessar a pagina de login e ter feito um registro antes.
+O usuário deverá acessar a página de login e ter feito um registro antes.
 
-<h5>3. pós-condições</h5>
+<h5>3. Pós-condições</h5>
 
-o usuário será redirecionado para uma pagina que exibirá um campo no qual aquele usuário está registrado ex.: nome,email etc.
+O usuário será redirecionado para uma pagina que exibirá um campo no qual aquele usuário está registrado ex.: nome, e-mail etc.
 
-<h5>4. dados necessarios</h5>
+<h5>4. Dados necessários</h5>
 
-nome de usuario e senha.
+Nome de usuário e senha.
 
-## TC04-preencher login incorretamente
-
-
-<h5>1. descrição</h5>
-
-o usuário irá preencher os campos de login com um usuário que não está registrado no banco de dados.
-
-<h5>2. pré-condições</h5>
-
-o usuario deverá acessar a pagina de login e ter feito um registro antes.
-
-<h5>3. pós-condições</h5>
-
-o usuário será redirecionado para a mesma página e não terá feito login.
-
-<h5>4. dados necessarios</h5>
-
-nome de usuario e senha.
-
-## TC05-inserir dados incorretos para o tipo especificado.
+## TC04 - Preencher login incorretamente
 
 
-<h5>1. descrição</h5>
+<h5>1. Descrição</h5>
 
-o usuário irá preencher algum campo com o tipo que não é para ser inserido naquele campo ex.: inserir um dado de caracter onde só é permitido numero.
+O usuário irá preencher os campos de login com um usuário que não está registrado no banco de dados.
 
-<h5>2. pré-condições</h5>
+<h5>2. Pré-condições</h5>
 
-o usuario deverá acessar a página de login ou registro.
+O usuário deverá acessar a página de login e ter feito um registro antes.
 
-<h5>3. pós-condições</h5>
+<h5>3. Pós-condições</h5>
 
-o usuário não conseguirá preencher o campo.
+O usuário será redirecionado para a mesma página e não terá feito login.
 
-<h5>4. dados necessarios</h5>
+<h5>4. Dados necessários</h5>
 
-nome de usuário,nome,email,cpf,uf,município,bairro ou senha.
+Nome de usuário e senha.
+
+## TC05 - Inserir dados incorretos para o tipo especificado.
+
+
+<h5>1. Descrição</h5>
+
+O usuário irá preencher algum campo com o tipo que não é para ser inserido naquele campo ex.: inserir um dado de caracter onde só é permitido numero.
+
+<h5>2. Pré-condições</h5>
+
+O usuário deverá acessar a página de login ou registro.
+
+<h5>3. Pós-condições</h5>
+
+O usuário não conseguirá preencher o campo.
+
+<h5>4. Dados necessários</h5>
+
+Nome de usuário, nome, e-mail, CPF, UF, município, bairro ou senha.
 
 # UC02 Manter Checklist
 
