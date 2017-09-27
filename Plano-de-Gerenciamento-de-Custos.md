@@ -2,6 +2,7 @@
 
 | Data | Versão | Descrição | Autor(es) |
 | :---: | :---: | --- | :---: |
+| 27/09/2017 | 0.1 | Introdução e Estimação dos Custos | Hugo Catarino |
 
 
 
