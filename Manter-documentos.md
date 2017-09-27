@@ -1,3 +1,6 @@
+## 1. Descrição
+<p align="justify">Este caso de uso é destinado aos membros do conselho, que por meio do sistema manterá disponível para acesso os documentos produzidos.</p>
+       
 ## 2. Atores
 + Membros do Conselho.
 
@@ -7,8 +10,8 @@
 + Usuário deve estar logado no sistema.
 
 ## 4. Fluxo de Eventos  
-4.1 Fluxo Principal (FP):        
-      
+### 4.1 Fluxo Principal (FP):        
+4.1.1 - Plano de ação           
 <p align="justify">Essa funcionalidade se inicia quando o membro do conselho seleciona a opção “Plano de ação” em um dos menus apresentados.</p>          
 <p align="justify">O membro do conselho seleciona uma das opções disponíveis a ele, tais como: visualizar plano de ação, alterar plano de ação ou remover plano de ação.</p>         
    
