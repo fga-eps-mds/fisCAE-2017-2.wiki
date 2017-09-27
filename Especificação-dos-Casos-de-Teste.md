@@ -12,7 +12,7 @@
 
 2. [UC01 - Manter Usuário]() 
 
-3. [UC03 - Manter checklist](https://github.com/fga-gpp-mds/fisCAE-2017-2/wiki/Relat%C3%B3rio-de-Execu%C3%A7%C3%A3o-dos-Casos-de-Teste#3-uc02-manter-checklist)     
+3. [UC02 - Manter checklist](https://github.com/fga-gpp-mds/fisCAE-2017-2/wiki/Relat%C3%B3rio-de-Execu%C3%A7%C3%A3o-dos-Casos-de-Teste#3-uc02-manter-checklist)     
  3.1. [TC 01 - Sucesso ao pesquisar escola](https://github.com/fga-gpp-mds/fisCAE-2017-2/wiki/Relat%C3%B3rio-de-Execu%C3%A7%C3%A3o-dos-Casos-de-Teste#tc-01---sucesso-ao-pesquisar-escola)     
  3.2. [TC 02 - Falha ao pesquisar escola](https://github.com/fga-gpp-mds/fisCAE-2017-2/wiki/Relat%C3%B3rio-de-Execu%C3%A7%C3%A3o-dos-Casos-de-Teste#tc-02---falha-ao-pesquisar-escola)  
  3.3. [TC 03 - Sucesso ao responder uma questão do checklist](https://github.com/fga-gpp-mds/fisCAE-2017-2/wiki/Relat%C3%B3rio-de-Execu%C3%A7%C3%A3o-dos-Casos-de-Teste#tc-03---sucesso-ao-responder-uma-quest%C3%A3o-do-checklist)  
@@ -196,6 +196,63 @@ _**Pós-Condições:**_
 
 _**Dados Necessários:**_   
 * Nome da escola.
+
+# UC10 Manter relatórios
+
+### TC01 - Falha ao enviar arquivo     
+
+_**Descrição:**_       
+
+Esse caso de teste analisa a falha ao enviar um relatório, por não ser do formato pdf.        
+ 
+_**Pŕe-condições:**_      
+* O usuário deve estar conectado à internet.     
+* O membro do conselho deve estar logado no sistema.    
+* Acessar uma das opções: inserir ou alterar relatório.    
+_**Pós-condições:**_     
+
+* O sistema deve mostrar uma mensagem de erro informando que o formato do arquivo não é válido, e recarregar a página.    
+
+_**Dados necessários:**_     
+* Um arquivo diferente do formato pdf.     
+
+### TC02 - Sucesso ao enviar arquivo     
+
+_**Descrição:**_       
+
+Esse caso de teste verifica o sucesso ao enviar um arquivo no formato correto (pdf).     
+ 
+_**Pŕe-condições:**_      
+* O usuário deve estar conectado à internet.     
+* O membro do conselho deve estar logado no sistema.    
+* Acessar uma das opções: inserir ou alterar relatório.     
+
+_**Pós-condições:**_     
+
+* O sistema deve mostrar uma mensagem de sucesso ao enviar o arquivo. Além disso, o novo arquivo enviado deve estar disponível para visualização/edição/exclusão.
+
+_**Dados necessários:**_     
+* Um arquivo no formato pdf.     
+
+### TC03 - Visualizar arquivo        
+
+_**Descrição:**_       
+
+Esse caso de teste verificará a abertura de um arquivo já enviado ao sistema.     
+ 
+_**Pŕe-condições:**_      
+* O usuário deve estar conectado à internet.     
+* O membro do conselho deve estar logado no sistema.    
+* Acessar a opção Visualizar relatório.     
+* Ter relatórios já enviados ao sistema.     
+
+_**Pós-condições:**_     
+
+* O sistema deve carregar uma página com o arquivo no formato pdf selecionado em modo de visualização.
+
+_**Dados necessários:**_     
+* Nenhum.     
+
 
 
 # UC15 Acessar Documentos
