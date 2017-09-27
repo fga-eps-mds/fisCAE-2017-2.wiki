@@ -29,8 +29,8 @@ Este documento visa esclarecer as atividades no processo de aquisições descrit
 # 3. Referências
 
 _Monitoria_.Universidade de Brasília. Visto em Setembro 2017,
- <http://unb2.unb.br/administracao/decanatos/deg/monitoria.htm/>.
+ <<http://unb2.unb.br/administracao/decanatos/deg/monitoria.htm/>>.
 
-_Planos_. Vivo. Visto em Setembro 2017, <https://assine.vivo.com.br/banda-larga/>.
+_Planos_. Vivo. Visto em Setembro 2017, <<https://assine.vivo.com.br/banda-larga/>>.
 
-_Assinatura_. NET. Visto em Setembro 2017, <http://www.netcombo.com.br/tv-por-assinatura/assine/>.
+_Assinatura_. NET. Visto em Setembro 2017, <<http://www.netcombo.com.br/tv-por-assinatura/assine/>>.
