@@ -136,14 +136,15 @@ A ocorrência de falhas deve ser mínima e caso ocorram o tempo médio de reparo
 
 ## 10.1 Interfaces de Usuário
 
-+ Tela onde o usuário pode fazer Login.          
-+ Tela onde existem funcionalidades que, o membro do conselho pode usar para manter seu plano de ação.       
-+ Tela onde existem funcionalidades que, o membro do conselho pode usar para manter as atividades dentro do plano de ação.   
++ Tela onde o usuário pode fazer Login. 
++ Tela onde o usuário pode se cadastrar.
++ Tela onde o usuário pode alterar ou remover seu cadastro no sistema.
++ Tela onde o usuário pode agendar eventos, como visitas às escolas e reuniões entre os membros.           
 + Tela onde existem funcionalidades que, o membro do conselho pode usar para manter seus checklists      
 + Tela onde existem funcionalidades que, o membro do conselho pode usar para manter seus relatórios.      
 + Tela onde existem funcionalidades que, o membro do conselho pode usar para manter o parecer conclusivo.       
 + Tela onde existem funcionalidades que, o membro do conselho pode usar para realizar denúncias.     
-+ Tela onde existem funcionalidades que, o membro do conselho pode usar para manter o regimento interno
++ Tela onde existem funcionalidades que, o membro do conselho pode usar para manter a sua documentação, assim como, Cartilha do CAE, regime interno, plano de ação, etc.
 + Tela onde existem funcionalidades que, o membro do TCU pode usar para solicitar e receber relatórios e receber denúncias.
 
 ## 10.2 Interfaces de Hardware
