@@ -11,6 +11,7 @@
 | 05/09/2017 | 5.0| Revisão dos itens 1 e 2,  adição do item 10 e 11. | Mônica, Miguel, Luis |
 | 08/09/2017 | 6.0 | Revisão dos tópicos 2, 3, 5 e 8 conforme sugestões de GPP | Mônica Galvão |
 | 19/09/2017 | 6.1 | Atualização do Diagrama de Caso de Uso | Amanda Bezerra, Luis Bruno, Eduardo Júnio, Mônica Galvão, Mateus Sousa, Miguel Siqueira, José Aquiles |
+| 26/09/2017 | 6.2 | Atualização do Diagrama de Caso de Uso e Descrição de Caso de Uso | Amanda Bezerra, Luis Bruno, Eduardo Júnio, Mônica Galvão, Mateus Sousa, José Aquiles |
 
 ## Sumário
 
@@ -124,17 +125,16 @@ As ferramentas de desenvolvimento serão:</p>
 ## 4.3 Descrição de Caso de Uso
 | **Caso de Uso** | **Descrição** |
 | --- | --- |
-| Manter Plano de Ação | Os Membros do Conselho podem criar, remover ou alterar alguma atividade dentro do plano de ação. |
-| Planejar Atividades | Os Membros do Conselho podem planejar atividades anuais, tais como, visitas, reuniões, levantamento de custos, análise e acompanhamento etc. |
+| Manter Documentação | Os Membros do Conselho podem criar, acessar, remover ou alterar os documentos necessários para organização e funcionamento do CAE, como, a Cartilha informativa, Regime Interno, Plano de Ação etc. |
+| Agendar Evento | Os Membros do Conselho podem agendar um evento, ou seja, uma visita à uma escola, ou uma reunião entre conselheiros e membros do TCU. |
 | Manter Checklist | Os Membros do Conselho podem criar, remover ou alterar algum ponto a ser avaliado no checklist. |
 | Manter Relatório | Os Membros do Conselho podem criar, remover ou alterar algum ponto a ser relatado no relatório. |
 | Gerar Parecer Conclusivo | Os Membros do Conselho podem elaborar um relatório final, contendo os dados mais relevantes dentre os relatórios gerados. |
 | Realizar Denúncia | Os Membros do Conselho podem relatar ao TCU ou à outra autoridade competente sobre alguma irregularidade. |
-| Definir Regime Interno | Os Membros do Conselho podem estabelecer normas e regras a fim de que haja uma melhor organização entre eles. |
 | Receber Denúncia | O TCU pode receber as denúncias relatadas pelos Membros do Conselho. |
 | Receber Relatórios | O TCU pode receber os relatórios feitos pelos Membros do Conselho. |
 | Solicitar Relatórios | O TCU pode solicitar relatórios e/ou o parecer conclusivo aos Membros do Conselho. |
-| Login | Tanto os Membros do Conselho quanto os Membros do TCU podem realizar seu login no sistema. |
+| Manter Usuário | Tanto os Membros do Conselho quanto os Membros do TCU podem criar, acessar, alterar e excluir suas contas de usuários no sistema. |
 
 # 5. Visão Lógica
 ## 5.1 Visão Geral
