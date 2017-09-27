@@ -1,3 +1,6 @@
+1. [Introdução]()
+2. [Manter checklist](https://github.com/fga-gpp-mds/fisCAE-2017-2/wiki/Relat%C3%B3rio-de-Execu%C3%A7%C3%A3o-dos-Casos-de-Teste#3-uc02-manter-checklist)
+
 # 1. Introdução
 
 Este documento tem como objetivo relatar e documentar os testes realizados no desenvolver da solução do projeto FisCAE
