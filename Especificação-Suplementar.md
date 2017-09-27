@@ -8,6 +8,7 @@
 | 21/09/2017 | 3.3 | Adição de conteúdo ao tópico 2 | Luis Bruno |
 | 23/09/2017 | 3.4 | Adição de conteúdo ao tópico 11 | José Aquiles |
 | 23/09/2017 | 4.0 | Adição de conteúdo dos tópicos 5,9 e 10 | Mateus Sousa e Eduardo Junio|
+| 27/09/2017 | 4.1 | Atualização das interfaces(telas) | Mateus Sousa |
 
 # 1.Introdução
 ## 1.1 Finalidade. 
