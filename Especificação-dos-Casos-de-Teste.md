@@ -106,10 +106,6 @@ nome de usuário,nome,email,cpf,uf,município,bairro ou senha.
 ## 1.Introdução
 Este documento tem como objetivo relatar e documentar os testes realizados no desenvolver da solução do projeto FisCAE
 
-## 2. UC01 Manter Usuário
-
-## 3. UC02 Manter Checklist     
-
 ### TC 01 - Sucesso ao pesquisar escola
 _**Descrição:**_    
 Esse caso de teste verificará se a escola foi pesquisada corretamente.
