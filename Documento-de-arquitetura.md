@@ -11,7 +11,7 @@
 | 05/09/2017 | 5.0| Revisão dos itens 1 e 2,  adição do item 10 e 11. | Mônica, Miguel, Luis |
 | 08/09/2017 | 6.0 | Revisão dos tópicos 2, 3, 5 e 8 conforme sugestões de GPP | Mônica Galvão |
 | 19/09/2017 | 6.1 | Atualização do Diagrama de Caso de Uso | Amanda Bezerra, Luis Bruno, Eduardo Júnio, Mônica Galvão, Mateus Sousa, Miguel Siqueira, José Aquiles |
-| 26/09/2017 | 6.2 | Atualização do Diagrama de Caso de Uso e Descrição de Caso de Uso | Amanda Bezerra, Luis Bruno, Eduardo Júnio, Mônica Galvão, Mateus Sousa, José Aquiles |
+| 26/09/2017 | 6.2 | Atualização do Diagrama de Caso de Uso e Descrição de Caso de Uso | Amanda Bezerra, Luis Bruno, Eduardo Júnio, Mônica Galvão, Mateus Sousa, José Aquiles, Marcelo Oliveira, Matheus Costa, Ramon Sales e Hugo Catarino |
 
 ## Sumário
 
