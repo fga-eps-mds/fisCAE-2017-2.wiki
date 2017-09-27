@@ -1,5 +1,9 @@
 <h1>UC11 - realizar denúncia</h1> 
 
+| **Data** | **Versão** | **Descrição** | **Autor(es)** |
+| --- | --- | --- | --- |
+| 27/09/2017 | 1.0 | liberação de baseline | José Aquiles |
+
 <h2>1. Descrição:</h2>
 
 Este caso de uso é destinado ao membro do conselho, que por meio do sistema realizará uma denúncia caso alguma irregularidade esteja acontecendo em uma escola.
