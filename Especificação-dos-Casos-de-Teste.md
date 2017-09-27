@@ -8,16 +8,20 @@
 22/09/2017 | 1.3      | Usuário  | Henrique, Hugo, José, Miguel
 # Sumário
 
-1. [Introdução](https://github.com/fga-gpp-mds/fisCAE-2017-2/wiki/Relat%C3%B3rio-de-Execu%C3%A7%C3%A3o-dos-Casos-de-Teste#1introdu%C3%A7%C3%A3o) 
+1. [Introdução](https://github.com/fga-gpp-mds/fisCAE-2017-2/wiki/Especifica%C3%A7%C3%A3o-dos-Casos-de-Teste#1-introdu%C3%A7%C3%A3o) 
 
-2. [UC01 - Manter Usuário]() 
+2. [UC01 - Manter Usuário](https://github.com/fga-gpp-mds/fisCAE-2017-2/wiki/Especifica%C3%A7%C3%A3o-dos-Casos-de-Teste#2-uc01-manter-usu%C3%A1rio) 
 
 3. [UC02 - Manter checklist](https://github.com/fga-gpp-mds/fisCAE-2017-2/wiki/Relat%C3%B3rio-de-Execu%C3%A7%C3%A3o-dos-Casos-de-Teste#3-uc02-manter-checklist)     
  3.1. [TC 01 - Sucesso ao pesquisar escola](https://github.com/fga-gpp-mds/fisCAE-2017-2/wiki/Relat%C3%B3rio-de-Execu%C3%A7%C3%A3o-dos-Casos-de-Teste#tc-01---sucesso-ao-pesquisar-escola)     
  3.2. [TC 02 - Falha ao pesquisar escola](https://github.com/fga-gpp-mds/fisCAE-2017-2/wiki/Relat%C3%B3rio-de-Execu%C3%A7%C3%A3o-dos-Casos-de-Teste#tc-02---falha-ao-pesquisar-escola)  
  3.3. [TC 03 - Sucesso ao responder uma questão do checklist](https://github.com/fga-gpp-mds/fisCAE-2017-2/wiki/Relat%C3%B3rio-de-Execu%C3%A7%C3%A3o-dos-Casos-de-Teste#tc-03---sucesso-ao-responder-uma-quest%C3%A3o-do-checklist)  
  3.4. [TC 04 - Falha ao responder uma questão do checklist](https://github.com/fga-gpp-mds/fisCAE-2017-2/wiki/Relat%C3%B3rio-de-Execu%C3%A7%C3%A3o-dos-Casos-de-Teste#tc-04---falha-ao-responder-uma-quest%C3%A3o-do-checklist)  
- 3.5. [TC 05 - Sucesso ao consultar um checklist preenchido](https://github.com/fga-gpp-mds/fisCAE-2017-2/wiki/Relat%C3%B3rio-de-Execu%C3%A7%C3%A3o-dos-Casos-de-Teste#tc-04---sucesso-ao-consultar-um-checklist-preenchido)  
+ 3.5. [TC 05 - Sucesso ao consultar um checklist preenchido](https://github.com/fga-gpp-mds/fisCAE-2017-2/wiki/Relat%C3%B3rio-de-Execu%C3%A7%C3%A3o-dos-Casos-de-Teste#tc-04---sucesso-ao-consultar-um-checklist-preenchido)   
+
+## 1.Introdução
+Este documento tem como objetivo relatar e documentar os testes realizados no desenvolver da solução do projeto FisCAE
+
 # UC01 Manter Usuário
 
 ## TC01 - Preencher formulário de registro corretamente
@@ -113,9 +117,6 @@ O usuário não conseguirá preencher o campo.
 Nome de usuário, nome, e-mail, CPF, UF, município, bairro ou senha.
 
 # UC02 Manter Checklist
-
-## 1.Introdução
-Este documento tem como objetivo relatar e documentar os testes realizados no desenvolver da solução do projeto FisCAE
 
 ### TC 01 - Sucesso ao pesquisar escola
 _**Descrição:**_    
@@ -252,3 +253,24 @@ _**Pós-condições:**_
 
 _**Dados necessários:**_     
 * Nenhum.     
+
+
+### TC04 - Excluir relatório        
+
+_**Descrição:**_       
+
+Esse caso de teste verificará a exclusão de um relatório já enviado ao sistema.       
+ 
+_**Pŕe-condições:**_      
+* O usuário deve estar conectado à internet.     
+* O membro do conselho deve estar logado no sistema.    
+* Ter relatórios já enviados ao sistema.     
+* Acessar a opção Excluir relatório.     
+
+_**Pós-condições:**_     
+
+* O sistema deve mostrar uma mensagem de confirmação de exclusão. A opção 'sim' deve ser selecionada, o sistema deve recarregar a página e o relatório excluído não deve estar presente na lista de relatórios.     
+
+_**Dados necessários:**_     
+* Nenhum.    
+
