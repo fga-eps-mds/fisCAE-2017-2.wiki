@@ -37,7 +37,7 @@ _**Dados Necessários:**_
 * Nome da escola.
 
 ### TC 03 - Sucesso ao responder uma questão do checklist
-_**Descrição:**_
+_**Descrição:**_     
 Esse caso de teste verificará se uma questão do checklist foi respondida de forma correta.
 
 _**Pré-Condições:**_
@@ -53,7 +53,7 @@ _**Dados Necessários:**_
 * Resposta à questão.
 
 ### TC 04 - Falha ao responder uma questão do checklist
-_**Descrição: **_
+_**Descrição:**_
 * Esse caso de uso verificará se uma questão do checklist não foi respondida corretamente.
 
 _**Pré-Condições**_
@@ -63,15 +63,15 @@ _**Pré-Condições**_
 * Selecionar um checklist dentre os três apresentados;
 * Preencher de forma inválida a resposta de uma questão.
 
-_** Pós-Condições**_
+_**Pós-Condições**_
 * Uma mensagem é apresentada ao membro do conselho informando que que a questão foi respondida de forma incorreta;
 * O membro não consegue concluir o checklist até corrigir o erro.
 
-_**Dados necessários:**_
+_**Dados necessários:**_   
 * Resposta à questão.
 
 ### TC 04 - Sucesso ao consultar um checklist preenchido.
-_**Descrição:**_
+_**Descrição:**_   
 Esse caso de teste verificará se o checklist foi consultado e visualizado corretamente.
 
 _**Pré-Condições:**_
@@ -80,11 +80,10 @@ _**Pré-Condições:**_
 * Preencher de forma válida o campo de texto referente ao nome da escola;
 * Escolher o checklist desejado.
 
-_**Pós-condições:**_
+_**Pós-Condições:**_         
 * O membro do conselho será capaz de visualizar os dados referentes ao checklist bem como as questões e respostas anteriormente preenchidas para o mesmo.
 
-_**Dados Necessários:**_
+_**Dados Necessários:**_   
 * Nome da escola.
-
 
 ### 4. UC15 Acessar Documentos
