@@ -45,6 +45,24 @@ a pagina deve pedir para que preencha os campos obrigatórios que não foram pre
 
 nome de usuário,nome,email,cpf,uf,município,bairro,senha.
 
+## TC03-preencher login corretamente
+
+<h5>1. descrição</h5>
+
+o usuário irá preencher os campos de login com algum usuário registrado no banco de dados.
+
+<h5>2. pré-condições</h5>
+
+o usuario deverá acessar a pagina de login e ter feito um registro antes.
+
+<h5>3. pós-condições</h5>
+
+o usuário será redirecionado para uma pagina que exibirá um campo no qual aquele usuário está registrado ex.: nome,email etc.
+
+<h5>4. dados necessarios</h5>
+
+nome de usuario e senha.
+
 # UC02 Manter Checklist
 
 ## TC01
