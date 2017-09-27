@@ -2,11 +2,11 @@
 
 **Data** | **Versão** | **Descrição** | **Autor(es)**
 ---------|------------|---------------|---------------
-20/07/2017 | 1.0      | Baixa fidelidade inicial  | Henrique Lopes
-25/07/2017 | 1.1      | Baixa fidelidade          | Henrique Lopes
-29/07/2017 | 2.0      | Alta fidelidade           | Henrique Lopes
-31/07/2017 | 2.1      | Alta fidelidade evolução  | Henrique Lopes
-16/08/2017 | 3.0      | Alta fidelidade nova      | Henrique Lopes
+20/08/2017 | 1.0      | Baixa fidelidade inicial  | Henrique Lopes
+25/08/2017 | 1.1      | Baixa fidelidade          | Henrique Lopes
+29/08/2017 | 2.0      | Alta fidelidade           | Henrique Lopes
+31/08/2017 | 2.1      | Alta fidelidade evolução  | Henrique Lopes
+16/09/2017 | 3.0      | Alta fidelidade nova      | Henrique Lopes
 
 # 1. Introdução
 
