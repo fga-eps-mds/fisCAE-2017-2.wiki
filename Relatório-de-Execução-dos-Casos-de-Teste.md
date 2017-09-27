@@ -7,9 +7,8 @@ Este documento tem como objetivo relatar e documentar os testes realizados no de
 ## 3. UC02 Manter Checklist     
 
 ### TC 01 - Sucesso ao pesquisar escola
-
-_**Descrição:**_
-<p align="justify">Esse caso de teste verificará se a escola foi pesquisada corretamente.</p>
+_**Descrição:**_    
+Esse caso de teste verificará se a escola foi pesquisada corretamente.
 
 _**Pré-Condições:**_
 * O membro do conselho deve estar logado no sistema;  
@@ -19,13 +18,11 @@ _**Pré-Condições:**_
 _**Pós-Condições:**_
 * O membro do conselho será capaz de prosseguir e iniciar de fato o checklist.
 
-Dados Necessários:
-Nome da escola.
-
+_**Dados Necessários:**_
+* Nome da escola.
 
 ### TC 02 - Falha ao pesquisar escola
-
-_**Descrição:**_
+_**Descrição:**_   
 Esse caso de teste verificará se a escola não foi pesquisada corretamente.
 
 _**Pré-Condições:**_
@@ -39,9 +36,7 @@ _**Pós-Condições:**_
 _**Dados Necessários:**_
 * Nome da escola.
 
-
 ### TC 03 - Sucesso ao responder uma questão do checklist
-
 _**Descrição:**_
 Esse caso de teste verificará se uma questão do checklist foi respondida de forma correta.
 
@@ -57,13 +52,11 @@ _**Pós-Condições:**_
 _**Dados Necessários:**_
 * Resposta à questão.
 
-
 ### TC 04 - Falha ao responder uma questão do checklist
-
-Descrição: Esse caso de uso verificará se uma questão do checklist não foi respondida corretamente.
+_**Descrição: **_
+* Esse caso de uso verificará se uma questão do checklist não foi respondida corretamente.
 
 _**Pré-Condições**_
-
 * O membro do conselho deve estar logado no sistema;
 * Selecionar a opção iniciar visita;
 * Preencher de forma válida o nome da escola;
@@ -77,9 +70,7 @@ _** Pós-Condições**_
 _**Dados necessários:**_
 * Resposta à questão.
 
-
 ### TC 04 - Sucesso ao consultar um checklist preenchido.
-
 _**Descrição:**_
 Esse caso de teste verificará se o checklist foi consultado e visualizado corretamente.
 
