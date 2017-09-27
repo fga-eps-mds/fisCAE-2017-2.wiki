@@ -252,11 +252,3 @@ _**Pós-condições:**_
 
 _**Dados necessários:**_     
 * Nenhum.     
-
-
-
-# UC15 Acessar Documentos
-
-## TC01
-
-## TC02
