@@ -13,6 +13,7 @@
 * [Documento de Arquitetura](https://github.com/fga-gpp-mds/2017.2-Grupo12/wiki/Documento-de-arquitetura)
 * [Especificação Suplementar](https://github.com/fga-gpp-mds/fisCAE-2017-2/wiki/Especificação-Suplementar)
 * [Especificação dos Casos de Uso](https://github.com/fga-gpp-mds/fisCAE-2017-2/wiki/Especifica%C3%A7%C3%B5es-de-casos-de-uso)
+* [Especificação dos Casos de Teste](https://github.com/fga-gpp-mds/fisCAE-2017-2/wiki/Especifica%C3%A7%C3%A3o-dos-Casos-de-Teste)
 
 ## Gestão de Portfólios e Projetos
 * [Termo de Abertura do Projeto](https://github.com/fga-gpp-mds/2017.2-Grupo12/wiki/Termo-de-Abertura)
