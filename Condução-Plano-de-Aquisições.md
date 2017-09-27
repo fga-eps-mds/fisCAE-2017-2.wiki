@@ -14,23 +14,23 @@ Este documento visa esclarecer as atividades no processo de aquisições descrit
 
 |Produto|Quantidade|Preço médio (R$)|Justificativa|Potenciais fornecedores|Total (R$)|           
 |-----|------|---------|----------|----------|---------|            
-|Notebook|11|3330|Equipamento eletrônico para o desenvolvimento e documentação do projeto|Dell, Apple, Asus, Lenovo, Samsung e Acer|36630|
-|Computador pessoal|1|1500|Equipamento eletrônico para o desenvolvimento e documentação do projeto|Positivo|1500|
-|Total (R$)|||||38130|
+|Notebook|11|3.330,00|Equipamento eletrônico para o desenvolvimento e documentação do projeto|Dell, Apple, Asus, Lenovo, Samsung e Acer|36.630,00|
+|Computador pessoal|1|1.500,00|Equipamento eletrônico para o desenvolvimento e documentação do projeto|Positivo|1.500,00|
+|Total (R$)|||||38.130,00|
 
 ## 2.2. Serviços
 
 |Serviço|Quantidade|Tempo (semanas)|Justificativa|Potenciais fornecedores|Total (R$)|           
 |-----|------|---------|----------|----------|---------|            
-|Internet|1|18|Para o auxílio no desenvolvimento do projeto e para comunicaçãoda equipe |Vivo e Net|412.50|
-|Couch|1|18|Para o auxílio na gerência e desenvolvimento da equipe|Positivo|1500|
-|Total (R$)|||||862.50|
+|Internet|1|18|Para o auxílio no desenvolvimento do projeto e para comunicaçãoda equipe |Vivo[2] e Net[3]|412,50|
+|Couch|1|18|Para o auxílio na gerência e desenvolvimento da equipe|Universidade de Brasília|450,00[1]|
+|Total (R$)|||||862,50|
 
 # 3. Referências
 
-_Monitoria_.Universidade de Brasília. Visto em Setembro 2017,
+[1] _Monitoria_.Universidade de Brasília. Visto em Setembro 2017,
  <<http://unb2.unb.br/administracao/decanatos/deg/monitoria.htm/>>.
 
-_Planos_. Vivo. Visto em Setembro 2017, <<https://assine.vivo.com.br/banda-larga/>>.
+[2] _Planos_. Vivo. Visto em Setembro 2017, <<https://assine.vivo.com.br/banda-larga/>>.
 
-_Assinatura_. NET. Visto em Setembro 2017, <<http://www.netcombo.com.br/tv-por-assinatura/assine/>>.
+[3] _Assinatura_. NET. Visto em Setembro 2017, <<http://www.netcombo.com.br/tv-por-assinatura/assine/>>.
