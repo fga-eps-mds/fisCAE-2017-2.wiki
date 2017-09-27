@@ -11,13 +11,7 @@
  3.4. [TC 04 - Falha ao responder uma questão do checklist](https://github.com/fga-gpp-mds/fisCAE-2017-2/wiki/Relat%C3%B3rio-de-Execu%C3%A7%C3%A3o-dos-Casos-de-Teste#tc-04---falha-ao-responder-uma-quest%C3%A3o-do-checklist)  
  3.5. [TC 05 - Sucesso ao consultar um checklist preenchido](https://github.com/fga-gpp-mds/fisCAE-2017-2/wiki/Relat%C3%B3rio-de-Execu%C3%A7%C3%A3o-dos-Casos-de-Teste#tc-04---sucesso-ao-consultar-um-checklist-preenchido)  
 
- 
- 
-
-
-
-
-
+# 1.Introdução
 Este documento tem como objetivo relatar e documentar os testes realizados no desenvolver da solução do projeto FisCAE
 
 ## 2. UC01 Manter Usuário
