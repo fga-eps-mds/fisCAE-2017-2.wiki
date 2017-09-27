@@ -9,7 +9,7 @@
 
 # UC01 Manter Usuário
 
-## TC01-preencher formulario de registro corretamente
+## TC01-preencher formulário de registro corretamente
 
 <h5>1. descrição</h5>
 
@@ -27,15 +27,23 @@ o usuário deve conseguir submeter os dados e ser redirecionado para a pagina de
 
 nome de usuário,nome,email,cpf,uf,município,bairro,senha.
 
-## TC02
+## TC02-preencher formulário de registro incorretamente
 
 <h5>1. descrição</h5>
 
+o usuário irá submeter o registro com algum campo obragatório sem estar preenchido
+
 <h5>2. pré-condições</h5>
+
+o usuario deverá acessar a pagina de registro
 
 <h5>3. pós-condições</h5>
 
+a pagina deve pedir para que preencha os campos obrigatórios que não foram preenchidos
+
 <h5>4. dados necessarios</h5>
+
+nome de usuário,nome,email,cpf,uf,município,bairro,senha.
 
 # UC02 Manter Checklist
 
