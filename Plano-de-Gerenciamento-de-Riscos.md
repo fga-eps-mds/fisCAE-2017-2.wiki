@@ -3,20 +3,20 @@
 |Data|Versão|Descrição|Autor(es)|           
 |-----|------|---------|----------|            
 |10/09/17|1.0|Criação do Documento|Marcelo Martins|
-|12/09/17|1.1|Disponibilização do Documento|Ramon Sales|
+|26/09/17|1.1|Disponibilização do Documento|Ramon Sales|
 |28/09/17|1.2|Incorreção na formatação do texto|Ramon Sales|
 
 ## Sumário
 
-1. [Introdução](https://github.com/fga-gpp-mds/fisCAE-2017-2/wiki/Plano-de-Gerenciamento-de-Riscos/_edit#1-introdu%C3%A7%C3%A3o)
-2. [Planejamento de riscos do projeto](https://github.com/fga-gpp-mds/fisCAE-2017-2/wiki/Plano-de-Gerenciamento-de-Riscos/_edit#2-planejamento-de-riscos-do-projeto)
-3. [Identificação dos Riscos](https://github.com/fga-gpp-mds/fisCAE-2017-2/wiki/Plano-de-Gerenciamento-de-Riscos/_edit#3-identifica%C3%A7%C3%A3o-dos-riscos)
-4. [Análise qualitativa dos riscos](https://github.com/fga-gpp-mds/fisCAE-2017-2/wiki/Plano-de-Gerenciamento-de-Riscos/_edit#4-an%C3%A1lise-qualitativa-dos-riscos)
-5. [Análise quantitativa dos riscos](https://github.com/fga-gpp-mds/fisCAE-2017-2/wiki/Plano-de-Gerenciamento-de-Riscos/_edit#5-an%C3%A1lise-quantitativa-dos-riscos)
-6. [Planejamento de respostas aos riscos](https://github.com/fga-gpp-mds/fisCAE-2017-2/wiki/Plano-de-Gerenciamento-de-Riscos/_edit#6-planejamento-de-respostas-aos-riscos)
-7. [Registro dos Riscos](https://github.com/fga-gpp-mds/fisCAE-2017-2/wiki/Plano-de-Gerenciamento-de-Riscos/_edit#7-registro-dos-riscos)
-8. [Controle dos Riscos](https://github.com/fga-gpp-mds/fisCAE-2017-2/wiki/Plano-de-Gerenciamento-de-Riscos/_edit#8-controlar-os-riscos)
-9. [Referências Bibliográficas](https://github.com/fga-gpp-mds/fisCAE-2017-2/wiki/Plano-de-Gerenciamento-de-Riscos/_edit#9-refer%C3%AAncias-bibliogr%C3%A1ficas)
+1. [Introdução](https://github.com/fga-gpp-mds/fisCAE-2017-2/wiki/Plano-de-Gerenciamento-de-Riscos#1-introdu%C3%A7%C3%A3o)
+2. [Planejamento de riscos do projeto](https://github.com/fga-gpp-mds/fisCAE-2017-2/wiki/Plano-de-Gerenciamento-de-Riscos#2-planejamento-de-riscos-do-projeto)
+3. [Identificação dos Riscos](https://github.com/fga-gpp-mds/fisCAE-2017-2/wiki/Plano-de-Gerenciamento-de-Riscos#3-identifica%C3%A7%C3%A3o-dos-riscos)
+4. [Análise qualitativa dos riscos](https://github.com/fga-gpp-mds/fisCAE-2017-2/wiki/Plano-de-Gerenciamento-de-Riscos#4-an%C3%A1lise-qualitativa-dos-riscos)
+5. [Análise quantitativa dos riscos](https://github.com/fga-gpp-mds/fisCAE-2017-2/wiki/Plano-de-Gerenciamento-de-Riscos#4-an%C3%A1lise-qualitativa-dos-riscos)
+6. [Planejamento de respostas aos riscos](https://github.com/fga-gpp-mds/fisCAE-2017-2/wiki/Plano-de-Gerenciamento-de-Riscos#6-planejamento-de-respostas-aos-riscos)
+7. [Registro dos Riscos](https://github.com/fga-gpp-mds/fisCAE-2017-2/wiki/Plano-de-Gerenciamento-de-Riscos#7-registro-dos-riscos)
+8. [Controle dos Riscos](https://github.com/fga-gpp-mds/fisCAE-2017-2/wiki/Plano-de-Gerenciamento-de-Riscos#8-controlar-os-riscos)
+9. [Referências Bibliográficas](https://github.com/fga-gpp-mds/fisCAE-2017-2/wiki/Plano-de-Gerenciamento-de-Riscos#9-refer%C3%AAncias-bibliogr%C3%A1ficas)
 
 ***
 
