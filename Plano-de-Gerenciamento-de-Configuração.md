@@ -8,13 +8,13 @@
 
 ## 1 - Introdução
 
-Neste documento, será descrito o planejamento dos principais itens relevantes em relação a Gerência de Configuração do Projeto. Objetiva-se por meio deste, definir as Políticas de Configuração do projeto, que serão utilizadas ao longo do desenvolvimento e manutenção do mesmo.
+Neste documento, será descrito o planejamento dos principais itens relevantes em relação a Gerência de Configuração. Esse documento busca definir as Políticas de Configurações que serão utilizadas ao longo do desenvolvimento e manutenção do projeto.
 
 ## 2 - Item de configuração
 
-Um item de configuração é um artefato produzido no projeto que necessite de gerenciamento (itSMF, 2002). Portanto, para determinar quais ferramentas serão utilizadas e métodos de versionamento, determina-se quais serão os artefatos que se tornarão itens de configuração. Para o contexto deste projeto, serão considerados dois principais itens de configuração a serem mantidos:
+Um item de configuração é um artefato produzido no projeto que necessita de gerenciamento (itSMF, 2002). Portanto, para determinar quais ferramentas serão utilizadas e os métodos de versionamento, foi determinado os artefatos que se tornarão itens de configuração. Para o contexto deste projeto, serão considerados dois principais:
 
-Documentos: Arquivos em texto contendo planejamentos, descrição do produto e projeto e outros semelhantes.
+Documentos: Arquivos em texto contendo planejamentos, descrição do produto e projeto e outros semelhantes.     
 Código: É um dos artefatos resultantes da execução deste projeto, sendo composto por conjunto de arquivos texto, que conterão código de uma ou mais linguagens de programação, HTML ou CSS.
 
 ## 3 - Ferramentas
