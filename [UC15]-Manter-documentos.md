@@ -1,3 +1,7 @@
+| **Data** | **Versão** | **Descrição** | **Autor(es)** |
+| --- | --- | --- | --- |
+| 26/09/2017 | 1.0 | Liberação de baseline | Mateus Augusto, Bruno Luiz e Eduardo Júnio |
+
 ## 1. Descrição
 <p align="justify">Este caso de uso é destinado aos membros do conselho, que por meio do sistema manterá disponível para acesso os documentos produzidos.</p>
        
