@@ -13,6 +13,8 @@
 
 [UC07] - [Agendar Visita](https://github.com/fga-gpp-mds/fisCAE-2017-2/wiki/UC07-Agendar-Visita)
 
+[UC08] - [Manter Plano de Ação](https://github.com/fga-gpp-mds/fisCAE-2017-2/wiki/UC08-Manter-Plano-de-A%C3%A7%C3%A3o)
+
 [UC10] - [Manter Relatório](https://github.com/fga-gpp-mds/fisCAE-2017-2/wiki/UC10-Manter-Relat%C3%B3rio)
 
 [UC11] - [Realizar denúncia](https://github.com/fga-gpp-mds/fisCAE-2017-2/wiki/UC11---realizar-den%C3%BAncia)
