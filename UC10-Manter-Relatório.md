@@ -1,3 +1,11 @@
+### Histórico de Versão
+
+| **Data** | **Versão** | **Descrição** | **Autor(es)** |
+| --- | --- | --- | --- |
+| 24/09/2017 | 0.1 | Criação do documento. | Luis Bruno, Mateus Sousa |
+| 27/09/2017 | 1.0 | Liberação baseline | Luis Bruno, Mateus Sousa |
+
+
 
 ## 1. Descrição:     
 
