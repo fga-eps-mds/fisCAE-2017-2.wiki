@@ -9,6 +9,8 @@
 
 [UC05] - [Agendar Evento](https://github.com/fga-gpp-mds/fisCAE-2017-2/wiki/UC05-Agendar-Evento)
 
+[UC06] - [Agendar Reunião](https://github.com/fga-gpp-mds/fisCAE-2017-2/wiki/UC06-Agendar-Reuni%C3%A3o)
+
 [UC10] - [Manter Relatório](https://github.com/fga-gpp-mds/fisCAE-2017-2/wiki/UC10-Manter-Relat%C3%B3rio)
 
 [UC11] - [Realizar denúncia](https://github.com/fga-gpp-mds/fisCAE-2017-2/wiki/UC11---realizar-den%C3%BAncia)
