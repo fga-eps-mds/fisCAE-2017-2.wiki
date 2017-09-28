@@ -110,4 +110,4 @@ A equipe de gerenciamento do projeto manterá sobre revisão constante todos os 
 
 ## 7 - Referências
 
-itSMF. International: IT Service Management, an introduction. London: Van Haren Publishing, 2002. RSC. Rational Software Corporation. Templates em HTML. 2001. Acessado em: 24 de Março de 2017. Disponível em: http://www.funpar.ufpr.br:8080/rup/webtmpl/index.htm.
+itSMF. International: IT Service Management, an introduction. London: Van Haren Publishing, 2002. RSC. Rational Software Corporation. Templates em HTML. 2001.Disponível em: [Funpar](http://www.funpar.ufpr.br:8080/rup/webtmpl/index.htm.)
