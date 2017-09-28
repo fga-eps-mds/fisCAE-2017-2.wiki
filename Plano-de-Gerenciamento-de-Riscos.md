@@ -2,8 +2,9 @@
         
 |Data|Versão|Descrição|Autor(es)|           
 |-----|------|---------|----------|            
-|20/09/17|1.0|Criação do Documento|Marcelo Martins|
-|26/09/17|1.1|Disponibilização do Documento|Ramon Sales|
+|10/09/17|1.0|Criação do Documento|Marcelo Martins|
+|12/09/17|1.1|Disponibilização do Documento|Ramon Sales|
+|28/09/17|1.2|Incorreção na formatação do texto|Ramon Sales|
 
 ## Sumário
 
@@ -120,19 +121,25 @@ Tendo em vista os riscos do tipo positivo e os riscos do tipo negativo, são uti
 
 A seguir são utilizadas estratégias que lidam com as ameaças que podem infligir impactos negativos  nos objetivos do projeto:
 
-Prevenir: A prevenção de riscos é uma estratégia utilizada em resposta ao risco em que a equipe do projeto busca eliminar a ameaça ou defender o projeto de seu impacto.
-Transferir: Consiste na estratégia de transferir o impacto do risco a terceiros, juntamente com a responsabilidade por gerar uma resposta, passando a responsabilidade de gerenciamento para outra parte.
-Mitigar: A mitigação do risco envolve a tentativa de diminuir sua probabilidade de ocorrer ou o impacto associado a este risco, de maneira que é mais eficaz do que tentar reparar os danos causados por um risco ocorrido.
-Aceitar: Aceitar o risco significa saber que este existe e não agir em resposta a ele, a menos que ocorra. Quando não houver possibilidade de lidar com o risco ou não for possível elaborar nenhuma alternativa de resposta, esta estratégia pode ser utilizada.
+**Prevenir:** A prevenção de riscos é uma estratégia utilizada em resposta ao risco em que a equipe do projeto busca eliminar a ameaça ou defender o projeto de seu impacto.
+
+**Transferir:** Consiste na estratégia de transferir o impacto do risco a terceiros, juntamente com a responsabilidade por gerar uma resposta, passando a responsabilidade de gerenciamento para outra parte.
+
+**Mitigar:** A mitigação do risco envolve a tentativa de diminuir sua probabilidade de ocorrer ou o impacto associado a este risco, de maneira que é mais eficaz do que tentar reparar os danos causados por um risco ocorrido.
+
+**Aceitar:** Aceitar o risco significa saber que este existe e não agir em resposta a ele, a menos que ocorra. Quando não houver possibilidade de lidar com o risco ou não for possível elaborar nenhuma alternativa de resposta, esta estratégia pode ser utilizada.
 
 ### 6.2 Riscos Positivos
 
 A seguir são utilizada estratégias que buscam tratar riscos com impactos potencialmente positivos aos objetivos do projeto:
 
-Explorar: Deve ser utilizada para riscos com impactos positivos quando a organização deseja garantir que a oportunidade seja concretizada.
-Melhorar: Consiste na estratégia de identificar e maximizar os principais impulsionadores desses riscos de impacto positivo de maneira a aumentar sua probabilidade de ocorrência.
-Compartilhar: Compartilhar um risco positivo é uma estratégia que busca alocar integral ou parcialmente esse risco a um terceiro que seja mais qualificado a explorar a oportunidade para benefício do projeto.
-Aceitar: Essa estratégia visa estar sempre disposto a aproveitar a oportunidade caso esta ocorra, mas não persegui-la ativamente.
+**Explorar:** Deve ser utilizada para riscos com impactos positivos quando a organização deseja garantir que a oportunidade seja concretizada.
+
+**Melhorar:** Consiste na estratégia de identificar e maximizar os principais impulsionadores desses riscos de impacto positivo de maneira a aumentar sua probabilidade de ocorrência.
+
+**Compartilhar:** Compartilhar um risco positivo é uma estratégia que busca alocar integral ou parcialmente esse risco a um terceiro que seja mais qualificado a explorar a oportunidade para benefício do projeto.
+
+**Aceitar:** Essa estratégia visa estar sempre disposto a aproveitar a oportunidade caso esta ocorra, mas não persegui-la ativamente.
 
 ## 7. Registro dos riscos
 
