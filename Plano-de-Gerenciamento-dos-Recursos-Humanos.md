@@ -33,7 +33,7 @@ No contexto deste projeto, é possível que os membros das equipes podem desisti
 
 ## 6 - Treinamento
 
-Deve-se realizar um mapeamento das características técnicas de cada membro do projeto de ambas as equipes. A partir disto, os gerentes do projeto devem elaborar uma proposta de treinamento a ser dado e executado principalmente para desenvolvedores.
+Deve-se realizar um mapeamento das características técnicas de cada membro do projeto de ambas as equipes. A partir disto, os gerentes do projeto devem elaborar uma proposta de treinamento a ser dado e executado principalmente para os desenvolvedores.
 
 ## 7 - Controle e Acompanhamento da equipe
 
