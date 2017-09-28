@@ -1,3 +1,7 @@
+| **Data** | **Versão** | **Descrição** | **Autor(es)** |
+| --- | --- | --- | --- |
+| 14/09/2017 | 1.0 | Liberação de baseline | Mateus Augusto Sousa e Silva |
+
 ## 1. Descrição
 <p align="justify">Este caso de uso é destinado ao membro do conselho, através deste é possível acessar o arquivo Cartilha_para_Conselheiros_do_PNAE_WEB.pdf.</p>
        
