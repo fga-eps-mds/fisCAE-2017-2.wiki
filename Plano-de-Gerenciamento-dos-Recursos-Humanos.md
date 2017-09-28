@@ -35,8 +35,6 @@ No contexto deste projeto, é possível que os membros das equipes podem desisti
 
 Deve-se realizar um mapeamento das características técnicas de cada membro do projeto de ambas as equipes. A partir disto, os gerentes do projeto devem elaborar uma proposta de treinamento a ser dado e executado principalmente pelos desenvolvedores.
 
-Os treinamentos planejados estarão documentados no Plano de Treinamento, bem como o acompanhamento da execução deles.
-
 ## 7 - Controle e Acompanhamento da equipe
 
 O acompanhamento da equipe será realizado por meio do preenchimento da planilha de horas, onde deve-se ter um total de 12 horas trabalhadas na semana ou mais. De acordo com as Comunicações do projeto, serão realizadas reuniões semanais para alinhamento da equipe.
