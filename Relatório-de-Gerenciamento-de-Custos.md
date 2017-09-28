@@ -6,7 +6,7 @@
 
 # 1. Custo por iteração
 
-![](https://i.imgur.com/zO8E0kU.png)
+![](https://i.imgur.com/OjgAsEP.png)
 
 # 2. EVM
 ![](https://i.imgur.com/NX0DfTT.png)
