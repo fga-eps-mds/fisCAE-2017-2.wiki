@@ -35,7 +35,7 @@ Campo | Formato | Obrigatoriedade | Valor
 ------|------|------|------               
 Estado | Caixa de seleção [strings] | sim | Todos os estados disponíveis     
 Conselheiros | Caixa de seleção | sim | Todos os CAEs disponíveis.
-Solicitação | String de tamanho indeterminado | sim | -
+Solicitação | String de tamanho indeterminado | sim | 
 
 ## 6. Pós-condição:     
 * Não se aplica
