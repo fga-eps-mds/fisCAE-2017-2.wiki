@@ -215,6 +215,22 @@ _**Pós-condições:**_
 _**Dados necessários:**_    
 * Nenhum.    
 
+### TC02 Falha ao baixar a cartilha     
+
+_**Descrição:**_    
+* Esse caso de teste verifica o comportamento do sistema quando há tentativa de fazer o download da cartilha, mas não há conexão.     
+
+_**Pré-condições:**_    
+* O usuário deve ir na opção acessar cartilha.    
+* O usuário deve clicar em Baixar Cartilha.     
+
+_**Pós-condições:**_    
+* O sistema deve mostrar uma mensagem de erro de conexão e recarregar a página.     
+
+_**Dados necessários:**_    
+* Nenhum.   
+
+
 
 # UC10 Manter relatórios
 
@@ -228,6 +244,7 @@ _**Pŕe-condições:**_
 * O usuário deve estar conectado à internet.     
 * O membro do conselho deve estar logado no sistema.    
 * Acessar uma das opções: inserir ou alterar relatório.    
+
 _**Pós-condições:**_     
 
 * O sistema deve mostrar uma mensagem de erro informando que o formato do arquivo não é válido, e recarregar a página.    
