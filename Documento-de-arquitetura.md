@@ -120,7 +120,7 @@ As ferramentas de desenvolvimento serão:</p>
 ![Versão 1.0](https://i.imgur.com/bH3lBXk.jpg)
 
 ### 4.2.2 Versão 2.0 
-![Versão 2.0](https://i.imgur.com/IwFcTUa.jpg)
+![Versão 2.0](https://i.imgur.com/P6T8AtV.jpg)
 
 ## 4.3 Descrição de Caso de Uso
 | **Caso de Uso** | **Descrição** |
