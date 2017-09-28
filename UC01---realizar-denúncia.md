@@ -1,8 +1,8 @@
-<h1>UC01 - realizar denúncia</h1> 
+<h1>UC01 - Realizar denúncia</h1> 
 
 | **Data** | **Versão** | **Descrição** | **Autor(es)** |
 | --- | --- | --- | --- |
-| 27/09/2017 | 1.0 | liberação de baseline | José Aquiles e Miguel Santos |
+| 27/09/2017 | 1.0 | Liberação de baseline | José Aquiles e Miguel Santos |
 
 <h2>1. Descrição:</h2>
 
@@ -11,9 +11,9 @@ Criação e manutenção das funcionalidades de login, registro e manutenção d
 
 Membros do Conselho.
 
-<h2>3. Pré-Condições:<h2>
+<h2>3. Pré-Condições:</h2>
 
-O usuário deve ter acesso à internet;
+O usuário deve ter acesso à internet;     
 Usuário deve estar logado no sistema;
 
 <h2>4. Fluxo de Eventos</h2>
@@ -23,7 +23,7 @@ Usuário deve estar logado no sistema;
 Este caso de uso se inicia quando o membro do conselho seleciona a opção “registrar ou login”
 <h3>4.2. Fluxos Alternativos</h3>
 
-Recuperação de senha.
+Recuperação de senha.     
 Recuperação de nome de usuário.
 
 <h3>4.3. Fluxo de Exceção:</h3>
