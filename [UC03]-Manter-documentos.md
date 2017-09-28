@@ -111,11 +111,11 @@
 + <p align="justify"> Não se aplica</p>
 
 ### 4.3. Fluxo de Exceção:
- <p align="justify">[FE01]</p>        
+#### [FE01]     
 + <p align="justify">Caso ocorra alguma falha na conexão, o sistema retornará uma mensagem de erro;</p>
 + <p align="justify">O sistema recarrega a página.</p>
 
- <p align="justify">[FE02]</p>  
+#### [FE02] 
 + <p align="justify">O usuário seleciona um arquivo no formato diferente do suportado
 + <p align="justify">O sistema envia uma mensagem de erro;
 + <p align="justify">O sistema recarrega a janela para seleção do arquivo.
