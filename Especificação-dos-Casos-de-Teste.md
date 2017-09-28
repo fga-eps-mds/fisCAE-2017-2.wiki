@@ -97,7 +97,7 @@ O usuário será redirecionado para a mesma página e não terá feito login.
 
 Nome de usuário e senha.
 
-## TC05 - Inserir dados incorretos para o tipo especificado.
+### TC05 - Inserir dados incorretos para o tipo especificado.
 
 
 <h5>1. Descrição</h5>
@@ -218,7 +218,7 @@ _**Dados necessários:**_
 ### TC02 Falha ao baixar a cartilha     
 
 _**Descrição:**_    
-* Esse caso de teste verifica o comportamento do sistema quando há tentativa de fazer o download da cartilha, mas não há conexão.     
+* <p align=justify>Esse caso de teste verifica o comportamento do sistema quando há tentativa de fazer o download da cartilha, mas não há conexão.</p>     
 
 _**Pré-condições:**_    
 * O usuário deve ir na opção acessar cartilha.    
@@ -243,7 +243,7 @@ _**Pré-condições:**_
 * Acessar a opção "Gerar Parecer Conclusivo".    
 
 _**Pós-condições:**_    
-* O sistema deve mostrar mensagem de erro no campo que está incorreto ou faltando. Enquanto o campo não for preenchido, não deve ser possível prosseguir com o formulário.     
+* <p align=justify>O sistema deve mostrar mensagem de erro no campo que está incorreto ou faltando. Enquanto o campo não for preenchido, não deve ser possível prosseguir com o formulário.</p>     
 
 _**Dados necessários:**_    
 * Nenhum.    
@@ -259,12 +259,12 @@ _**Pré-condições:**_
 * Acessar a opção "Gerar Parecer Conclusivo".    
 
 _**Pós-condições:**_    
-* O sistema deve mostrar uma página com as questões. Após responder corretamente, é permitido clicar em "Próximo", onde aparece outro campo a ser preenchido: “Membros do conselho que estão presentes:”. Clicar em "Sim" quando aparecer "Confirmar e enviar Parecer Conclusivo?" para confirmar o envio.     
+* <p align=justify>O sistema deve mostrar uma página com as questões. Após responder corretamente, é permitido clicar em "Próximo", onde aparece outro campo a ser preenchido: “Membros do conselho que estão presentes:”. Clicar em "Sim" quando aparecer "Confirmar e enviar Parecer Conclusivo?" para confirmar o envio.</p>     
 
 _**Dados necessários:**_    
 * Questões.         
 
-## TC03 - Não enviar Parecer Conclusivo
+### TC03 - Não enviar Parecer Conclusivo
 _**Descrição:**_    
 * Esse caso de teste verifica a mensagem de aviso do sistema ao não confirmar o envio do Parecer Conclusivo.     
 
@@ -276,10 +276,78 @@ _**Pré-condições:**_
 * Informar membros do conselho presentes.     
 
 _**Pós-condições:**_    
-* Clicar em "Não" quando aparecer "Confirmar e enviar Parecer Conclusivo?". Espera-se que o sistema mostre uma mensagem ressaltando a importância do envio do Parecer Conclusivo. Além disso, espera-se que o sistema salve o que for preenchido e indique ao membro do conselho que a tarefa está pendente.     
+* <p align=justify>Clicar em "Não" quando aparecer "Confirmar e enviar Parecer Conclusivo?". Espera-se que o sistema mostre uma mensagem ressaltando a importância do envio do Parecer Conclusivo. Além disso, espera-se que o sistema salve o que for preenchido e indique ao membro do conselho que a tarefa está pendente.</p>     
 
 _**Dados necessários:**_    
 * Questões.    
+
+# UC05 Agendar Reunião    
+
+### TC01 - Falha na inclusão de Reunião    
+
+_**Descrição:**_     
+* <p align=justify>Esse caso de teste verifica a validação dos campos. Para isso, deve-se preencher os campos incorretamente (letras em campos de números) ou deixar alguns campos em branco.</p>     
+
+_**Pré-condição:**_     
+* O usuário deve estar conectado à internet.     
+* O membro do conselho deve estar logado.     
+* Acessar "Agendar nova reunião" em "Agendar Evento".     
+
+_**Pós-condições:**_      
+* <p align=justify>O sistema deve mostrar os campos Local, Data, Horário e Observações/Tema. Estes campos devem ser preenchidos incorretamente ou devem ser deixados em branco. Espera-se que o sistema informe ao usuário que há campos que precisam ser preenchidos/corrigidos.</p>     
+
+_**Dados necessários:**_     
+* Nenhum.     
+
+### TC02 - Agendar Reunião com sucesso     
+
+_**Descrição:**_     
+* Esse caso de teste verifica o agendamento de uma reunião com sucesso.     
+
+_**Pré-condições:**_     
+* O usuário deve ter acesso à internet.     
+* O membro do conselho deve estar logado.     
+* Acessar "Agendar nova reunião" em "Agendar Evento".    
+
+_**Pós-condições:**_      
+* <p align=justify>O sistema deve mostrar os campos Local, Data, Horário e Observações/Tema. Esses campos devem ser preenchidos corretamente de acordo com as especificações, e então salva o registro. O sistema salva os dados da nova reunião e redireciona para a página em que se encontra os registros das outras reuniões.</p>     
+
+_**Dados necessários:**_     
+* Dados da reunião a ser salva.     
+
+### TC03 - Editar reunião com sucesso
+
+_**Descrição:**_     
+* Esse caso de teste verifica a edição dos dados de uma reunião com sucesso.     
+
+_**Pré-condições:**_     
+* O usuário deve ter acesso à internet.     
+* O membro do conselho deve estar logado.     
+* Acessar a página que contém a lista de reuniões.     
+
+_**Pós-condições:**_      
+* <p align=justify> Deve-se acessar um formulário já existente e ir em Alterar formulário. Edita-se os campos desejados de acordo com as especificações e então salva o formulário. Espera-se que o sistema grave os novos dados do formulário e retorne à página que contém a lista de eventos. </p>     
+
+_**Dados necessários:**_     
+* Dados da reunião a ser editada.     
+
+
+### TC04 - Excluir Reunião     
+
+_**Descrição:**_     
+* Esse caso de teste verifica a edição dos dados de uma reunião com sucesso.     
+
+_**Pré-condições:**_     
+* O usuário deve ter acesso à internet.     
+* O membro do conselho deve estar logado.     
+* Acessar a página que contém a lista de eventos.     
+* Ter evento na lista de eventos.     
+
+_**Pós-condições:**_      
+* <p align=justify> Deve-se acessar um formulário já existente e ir em "Excluir". Espera-se que o sistema mostre uma mensagem de confirmação de exclusão. Clicar em "sim" e o sistema redireciona para a lista de eventos. A reunião excluída nesse caso de teste não deve estar presente nessa lista. </p>     
+
+_**Dados necessários:**_     
+* Nenhum.     
 
 
 
@@ -316,7 +384,7 @@ _**Pŕe-condições:**_
 
 _**Pós-condições:**_     
 
-* O sistema deve mostrar uma mensagem de sucesso ao enviar o arquivo. Além disso, o novo arquivo enviado deve estar disponível para visualização/edição/exclusão.
+* <p align=justify>O sistema deve mostrar uma mensagem de sucesso ao enviar o arquivo. Além disso, o novo arquivo enviado deve estar disponível para visualização/edição/exclusão.</p>     
 
 _**Dados necessários:**_     
 * Um arquivo no formato pdf.     
@@ -355,7 +423,7 @@ _**Pŕe-condições:**_
 
 _**Pós-condições:**_     
 
-* O sistema deve mostrar uma mensagem de confirmação de exclusão. A opção 'sim' deve ser selecionada, o sistema deve recarregar a página e o relatório excluído não deve estar presente na lista de relatórios.     
+* <p align=justify>O sistema deve mostrar uma mensagem de confirmação de exclusão. A opção 'sim' deve ser selecionada, o sistema deve recarregar a página e o relatório excluído não deve estar presente na lista de relatórios.</p>     
 
 _**Dados necessários:**_     
 * Nenhum.    
