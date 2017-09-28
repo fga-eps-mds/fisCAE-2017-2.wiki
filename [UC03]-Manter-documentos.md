@@ -107,15 +107,15 @@
 + <p align="justify">O sistema mostra uma mensagem de confirmação de exclusão;</p>
 + <p align="justify">O fluxo principal do caso de uso é encerrado.</p>
 
-###4.2. Fluxos Alternativos:
+### 4.2. Fluxos Alternativos:
 + <p align="justify"> Não se aplica</p>
 
-###4.3. Fluxo de Exceção:
-<p align="justify">[FE01]</p>        
+### 4.3. Fluxo de Exceção:
+ <p align="justify">[FE01]</p>        
 + <p align="justify">Caso ocorra alguma falha na conexão, o sistema retornará uma mensagem de erro;</p>
 + <p align="justify">O sistema recarrega a página.</p>
 
-+ <p align="justify">[FE02]</p>  
+ <p align="justify">[FE02]</p>  
 + <p align="justify">O usuário seleciona um arquivo no formato diferente do suportado
 + <p align="justify">O sistema envia uma mensagem de erro;
 + <p align="justify">O sistema recarrega a janela para seleção do arquivo.
