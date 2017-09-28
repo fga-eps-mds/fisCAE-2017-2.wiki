@@ -1,5 +1,3 @@
-<h1>UC01 - Realizar denúncia</h1> 
-
 | **Data** | **Versão** | **Descrição** | **Autor(es)** |
 | --- | --- | --- | --- |
 | 27/09/2017 | 1.0 | Liberação de baseline | José Aquiles e Miguel Santos |
