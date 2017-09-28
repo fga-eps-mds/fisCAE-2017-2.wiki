@@ -25,7 +25,7 @@
 * [Plano de Gerenciamento de Riscos](https://github.com/fga-gpp-mds/fisCAE-2017-2/wiki/Plano-de-Gerenciamento-de-Riscos)
   - [Estrutura Analítica de Riscos](https://github.com/fga-gpp-mds/fisCAE-2017-2/wiki/Estrutura-Anal%C3%ADtica-de-Riscos---EAR)
   - [Relatório de Acompanhamento de Riscos](https://github.com/fga-gpp-mds/fisCAE-2017-2/wiki/Relat%C3%B3rio-de-Acompanhamento-de-Riscos)
-* [Plano de Gerenciamento de Custos](#)
+* [Plano de Gerenciamento de Custos](https://github.com/fga-gpp-mds/fisCAE-2017-2/wiki/Plano-de-Gerenciamento-de-Custos)
 * [Plano de Gerenciamento de Aquisições](https://github.com/fga-gpp-mds/fisCAE-2017-2/wiki/Plano-de-Gerenciamento-de-Aquisições)
   - [Condução do Plano de Aquisições](https://github.com/fga-gpp-mds/fisCAE-2017-2/wiki/Condução-Plano-de-Aquisições)
 * [Plano de Gerenciamento de Qualidade](https://github.com/fga-gpp-mds/fisCAE-2017-2/wiki/Plano-de-Gerenciamento-de-Qualidade)
