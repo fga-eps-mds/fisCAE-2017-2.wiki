@@ -42,7 +42,7 @@ O usuário deve conseguir submeter os dados e ser redirecionado para a pagina de
 
 Nome de usuário, nome, e-mail, CPF, UF, município, bairro, senha.
 
-## TC02 - preencher formulário de registro incorretamente
+## TC02 - Preencher formulário de registro incorretamente
 
 <h5>1. Descrição</h5>
 
@@ -197,6 +197,24 @@ _**Pós-Condições:**_
 
 _**Dados Necessários:**_   
 * Nome da escola.
+
+
+# UC03 Acessar Cartilha
+
+### TC01 - Acesso à cartilha    
+
+_**Descrição:**_    
+* Esse caso de teste verifica o acesso à página da cartilha com sucesso.
+
+_**Pré-condições:**_    
+* O usuário deve ir na opção acessar cartilha.    
+
+_**Pós-condições:**_    
+* O sistema deve abrir uma página com a cartilha aberta em modo de visualização com a opção de baixar a mesma.    
+
+_**Dados necessários:**_    
+* Nenhum.    
+
 
 # UC10 Manter relatórios
 
