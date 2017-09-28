@@ -230,6 +230,57 @@ _**Pós-condições:**_
 _**Dados necessários:**_    
 * Nenhum.   
 
+# UC04 Gerar Parecer Conclusivo
+
+### TC01 - Falha ao preencher as questões 
+
+_**Descrição:**_    
+* Esse caso de teste verifica as validações dos campos das questões. Para isso, alguns campos não devem ser preenchidos.  
+
+_**Pré-condições:**_    
+* O usuário deve estar conectado à internet.     
+* O membro do conselho deve estar logado.    
+* Acessar a opção "Gerar Parecer Conclusivo".    
+
+_**Pós-condições:**_    
+* O sistema deve mostrar mensagem de erro no campo que está incorreto ou faltando. Enquanto o campo não for preenchido, não deve ser possível prosseguir com o formulário.     
+
+_**Dados necessários:**_    
+* Nenhum.    
+
+### TC02 - Submeter Parecer Conclusivo com sucesso.
+
+_**Descrição:**_    
+* Esse caso de teste verifica o envio de um Parecer Conclusivo com sucesso.   
+
+_**Pré-condições:**_    
+* O usuário deve estar conectado à internet.     
+* O membro do conselho deve estar logado.    
+* Acessar a opção "Gerar Parecer Conclusivo".    
+
+_**Pós-condições:**_    
+* O sistema deve mostrar uma página com as questões. Após responder corretamente, é permitido clicar em "Próximo", onde aparece outro campo a ser preenchido: “Membros do conselho que estão presentes:”. Clicar em "Sim" quando aparecer "Confirmar e enviar Parecer Conclusivo?" para confirmar o envio.     
+
+_**Dados necessários:**_    
+* Questões.         
+
+## TC03 - Não enviar Parecer Conclusivo
+_**Descrição:**_    
+* Esse caso de teste verifica a mensagem de aviso do sistema ao não confirmar o envio do Parecer Conclusivo.     
+
+_**Pré-condições:**_    
+* O usuário deve estar conectado à internet.     
+* O membro do conselho deve estar logado.    
+* Acessar a opção "Gerar Parecer Conclusivo".    
+* Responder as questões do Parecer e clicar em "Próximo".     
+* Informar membros do conselho presentes.     
+
+_**Pós-condições:**_    
+* Clicar em "Não" quando aparecer "Confirmar e enviar Parecer Conclusivo?". Espera-se que o sistema mostre uma mensagem ressaltando a importância do envio do Parecer Conclusivo. Além disso, espera-se que o sistema salve o que for preenchido e indique ao membro do conselho que a tarefa está pendente.     
+
+_**Dados necessários:**_    
+* Questões.    
+
 
 
 # UC10 Manter relatórios
