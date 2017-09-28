@@ -2,10 +2,10 @@
 
 **Data** | **Versão** | **Descrição** | **Autor(es)**
 ---------|------------|---------------|---------------
-23/07/2017 | 1.0      | Criação do Documento   | Henrique Lopes
-25/07/2017 | 1.1      | Riscos elaborados      | Henrique Lopes
-30/07/2017 | 1.2      | Correções de Orçamento | Henrique Lopes
-31/07/2017 | 1.3      | Correções pontuais     | Henrique Lopes
+23/08/2017 | 1.0      | Criação do Documento   | Henrique Lopes
+25/08/2017 | 1.1      | Riscos elaborados      | Henrique Lopes
+30/08/2017 | 1.2      | Correções de Orçamento | Henrique Lopes
+31/08/2017 | 1.3      | Correções pontuais     | Henrique Lopes
 
 # 1. Introdução
 
