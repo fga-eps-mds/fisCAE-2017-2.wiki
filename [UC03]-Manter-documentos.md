@@ -75,38 +75,6 @@
 + <p align="justify">O sistema mostra uma mensagem de confirmação de exclusão;</p>
 + <p align="justify">O fluxo principal do caso de uso é encerrado.</p>
 
-**_4.1.3 - Cartilha CAE_**                   
-<p align="justify">Essa funcionalidade se inicia quando o membro do conselho seleciona a opção “Cartilha CAE” em um dos menus apresentados.</p>          
-<p align="justify">O membro do conselho seleciona uma das opções disponíveis a ele, tais como: visualizar  Cartilha CAE, alterar Cartilha CAE ou remover Cartilha CAE.</p>         
-   
-### _i. Caso seja selecionado visualizar Cartilha CAE:_[FE01] 
-+ <p align="justify"> Uma nova página é carregada apresentando as Cartilhas CAE cadastrados no sistema;</p>    
-+ <p align="justify">O membro do conselho seleciona uma das Cartilhas CAE disponíveis;</p>      
-+ <p align="justify">Uma nova página é aberta com a Cartilha CAE selecionado no passo anterior no formato pdf;</p>                  
-+ <p align="justify">O fluxo principal do caso de uso é encerrado.</p>
-      
-### _ii. Caso seja selecionado alterar Cartilha CAE:_[FE01] 
-+ <p align="justify">Uma nova página é carregada apresentando as Cartilhas CAE no sistema;</p>
-+ <p align="justify">O membro do conselho seleciona uma das Cartilhas CAE disponíveis;</p>
-+ <p align="justify">Uma janela é aberta para seleção de uma nova Cartilha CAE em formato  pdf;[FE02]</p>
-+ <p align="justify">O membro do conselho seleciona o novo Regime Interno;</p>
-+ <p align="justify">A Cartilha CAE é enviado ao sistema;</p>
-+ <p align="justify">O sistema retorna uma mensagem de confirmação de envio;</p>
-+ <p align="justify">O fluxo principal do caso de uso é encerrado.</p>
-
-### _iii. Caso seja selecionado inserir Cartilha CAE:_[FE01]
-+ <p align="justify">Uma janela é aberta para seleção de uma nova Cartilha CAE em formato  pdf; [FE02]</p>
-+ <p align="justify">O membro do conselho seleciona uma nova Cartilha CAE;</p>
-+ <p align="justify">A Cartilha CAE é enviado ao sistema;</p>
-+ <p align="justify">O sistema retorna uma mensagem de confirmação de envio;</p>
-+ <p align="justify">O fluxo principal do caso de uso é encerrado.</p>
-
-### _iv. Caso seja selecionado excluir Cartilha CAE:_[FE01]
-+ <p align="justify">Uma nova página é carregada apresentando Cartilha CAE no sistema;</p>
-+ <p align="justify">O membro do conselho seleciona uma das Cartilha CAE disponíveis;</p>
-+ <p align="justify">O sistema mostra uma mensagem de confirmação de exclusão;</p>
-+ <p align="justify">O fluxo principal do caso de uso é encerrado.</p>
-
 ### 4.2. Fluxos Alternativos:
 + <p align="justify"> Não se aplica</p>
 
