@@ -45,4 +45,4 @@ Quadro inicial feito
 -------|-------------------------------------|
 1 | Testes Unitários | 
 2 | Frontend do Caso de Uso Checklist |
-3 | Sessão de um Usuário |
+3 | Melhor qualidade do código |
