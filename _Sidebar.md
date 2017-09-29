@@ -22,6 +22,7 @@
   - [Estrutura Analítica do Projeto](https://github.com/fga-gpp-mds/2017.2-Grupo12/wiki/Estrutura-Anal%C3%ADtica-do-Projeto---EAP)
 * [Plano de Gerenciamento de Escopo](https://github.com/fga-gpp-mds/fisCAE-2017-2/wiki/Plano-de-Gerenciamento-de-Escopo)
 * [Plano de Gerenciamento de Tempo](https://github.com/fga-gpp-mds/fisCAE-2017-2/wiki/Plano-de-Gerenciamento-de-Tempo)
+  - [Cronograma](https://github.com/fga-gpp-mds/fisCAE-2017-2/wiki/Cronograma)
 * [Plano de Gerenciamento de Riscos](https://github.com/fga-gpp-mds/fisCAE-2017-2/wiki/Plano-de-Gerenciamento-de-Riscos)
   - [Estrutura Analítica de Riscos](https://github.com/fga-gpp-mds/fisCAE-2017-2/wiki/Estrutura-Anal%C3%ADtica-de-Riscos---EAR)
   - [Relatório de Acompanhamento de Riscos](https://github.com/fga-gpp-mds/fisCAE-2017-2/wiki/Relat%C3%B3rio-de-Acompanhamento-de-Riscos)
