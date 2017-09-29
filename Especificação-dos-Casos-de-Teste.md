@@ -12,7 +12,7 @@
 
 2. [UC01 - Manter Usuário](https://github.com/fga-gpp-mds/fisCAE-2017-2/wiki/Especifica%C3%A7%C3%A3o-dos-Casos-de-Teste#uc01-manter-usu%C3%A1rio) 
 
-3. [UC02 - Manter checklist](https://github.com/fga-gpp-mds/fisCAE-2017-2/wiki/Especifica%C3%A7%C3%A3o-dos-Casos-de-Teste#tc02---preencher-formul%C3%A1rio-de-registro-incorretamente)     
+3. [UC02 - Manter checklist](https://github.com/fga-gpp-mds/fisCAE-2017-2/wiki/Especifica%C3%A7%C3%A3o-dos-Casos-de-Teste#uc02-manter-checklist)     
  3.1. [TC 01 - Sucesso ao pesquisar escola](https://github.com/fga-gpp-mds/fisCAE-2017-2/wiki/Relat%C3%B3rio-de-Execu%C3%A7%C3%A3o-dos-Casos-de-Teste#tc-01---sucesso-ao-pesquisar-escola)     
  3.2. [TC 02 - Falha ao pesquisar escola](https://github.com/fga-gpp-mds/fisCAE-2017-2/wiki/Relat%C3%B3rio-de-Execu%C3%A7%C3%A3o-dos-Casos-de-Teste#tc-02---falha-ao-pesquisar-escola)  
  3.3. [TC 03 - Sucesso ao responder uma questão do checklist](https://github.com/fga-gpp-mds/fisCAE-2017-2/wiki/Relat%C3%B3rio-de-Execu%C3%A7%C3%A3o-dos-Casos-de-Teste#tc-03---sucesso-ao-responder-uma-quest%C3%A3o-do-checklist)  
