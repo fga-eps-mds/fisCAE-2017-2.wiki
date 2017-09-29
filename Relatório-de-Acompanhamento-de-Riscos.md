@@ -105,6 +105,21 @@ Todos os integrantes do grupo estão responsáveis por acompanhar os riscos do p
 
 ### 4.2 Riscos Positivos
 
+| ID do risco | Estratégia | Resposta | Responsável |
+|-------------|------------|----------|-------------|
+| R28 | Explorar | Explorar a experiência do membro da equipe com o intuito de potencializar a usabilidade e design da aplicação | Henrique |
+| R28 | Aceitar | -- | -- |
+| R29 | Aceitar | -- | -- |
+| R30 | Melhorar | Identificar os principais impulsionadores da integração do time e fortalecê-los | GPP/MDS |
+| R31 | Melhorar | Identificar os principais impulsionadores da produtividade e fortalecê-los | GPP/MDS |
+| R32 | Melhorar | Identificar os principais impulsionadores que envolvam a integração da equipe e fortalecê-los | GPP/MDS |
+| R33 | Explorar | Explorar a afinidade que membros que já trabalharam juntos possuem | GPP/MDS |
+| R34 | Melhorar | Melhorar a maneira como motivar os membros da equipes | GPP/MDS |
+| R35 | Explorar | Explorar o conhecimento específico de cada membro | GPP |
+| R36 | Melhorar | Identificar os principais impulsionadores que estejam contribuindo para as entregas antecipadas e fortalecê-los | GPP |
+| R37 | Melhorar | Identificar os principais impulsionadores que ocasionem no maior seguimento possível dos planos elaborados | GPP |
+| R38 | Explorar | Explorar a capacidade de lidar com mudanças da equipe | GPP/MDS |
+
 ## 5. Gerência de Mudanças
 
 Riscos que aconteceram no período da R1
