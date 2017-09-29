@@ -8,7 +8,7 @@
 22/09/2017 | 1.3      | Usuário  | Henrique, Hugo, José, Miguel
 # Sumário
 
-1. [Introdução](https://github.com/fga-gpp-mds/fisCAE-2017-2/wiki/Especifica%C3%A7%C3%A3o-dos-Casos-de-Teste#1-introdu%C3%A7%C3%A3o) 
+1. [Introdução](https://github.com/fga-gpp-mds/fisCAE-2017-2/wiki/Especifica%C3%A7%C3%A3o-dos-Casos-de-Teste#1introdu%C3%A7%C3%A3o) 
 
 2. [UC01 - Manter Usuário](https://github.com/fga-gpp-mds/fisCAE-2017-2/wiki/Especifica%C3%A7%C3%A3o-dos-Casos-de-Teste#2-uc01-manter-usu%C3%A1rio) 
 
