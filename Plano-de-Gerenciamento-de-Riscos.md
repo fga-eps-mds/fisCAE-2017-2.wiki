@@ -147,15 +147,9 @@ Os riscos levantados pela equipe de gerência devem seguir o seguinte padrão ao
 
 Identificação:
 
-| ID do risco | Descrição | Categoria EAR |
-|-------------|-----------|---------------|
-|             |           |               |
-
-Análise:
-
-| ID do risco | Impacto | Probabilidade | Prioridade |
-|-------------|---------|---------------|------------|
-|             |         |               |            |
+| Categoria EAR | Subcategoria | Causa | Risco | Descrição | Cujo impacto é |
+|---------------|--------------|-------|-------|-----------|----------------|
+|               |              |       |       |           |                |
 
 Resposta:
 
