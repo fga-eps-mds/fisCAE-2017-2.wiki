@@ -10,7 +10,7 @@
 
 1. [Introdução](https://github.com/fga-gpp-mds/fisCAE-2017-2/wiki/Especifica%C3%A7%C3%A3o-dos-Casos-de-Teste#1introdu%C3%A7%C3%A3o) 
 
-2. [UC01 - Manter Usuário](https://github.com/fga-gpp-mds/fisCAE-2017-2/wiki/Especifica%C3%A7%C3%A3o-dos-Casos-de-Teste#2-uc01-manter-usu%C3%A1rio) 
+2. [UC01 - Manter Usuário](https://github.com/fga-gpp-mds/fisCAE-2017-2/wiki/Especifica%C3%A7%C3%A3o-dos-Casos-de-Teste#uc01-manter-usu%C3%A1rio) 
 
 3. [UC02 - Manter checklist](https://github.com/fga-gpp-mds/fisCAE-2017-2/wiki/Relat%C3%B3rio-de-Execu%C3%A7%C3%A3o-dos-Casos-de-Teste#3-uc02-manter-checklist)     
  3.1. [TC 01 - Sucesso ao pesquisar escola](https://github.com/fga-gpp-mds/fisCAE-2017-2/wiki/Relat%C3%B3rio-de-Execu%C3%A7%C3%A3o-dos-Casos-de-Teste#tc-01---sucesso-ao-pesquisar-escola)     
