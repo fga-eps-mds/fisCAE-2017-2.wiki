@@ -72,6 +72,37 @@ Todos os integrantes do grupo estão responsáveis por acompanhar os riscos do p
 
 ## 4. Respostas aos riscos
 ### 4.1 Riscos Negativos
+
+| ID do risco | Estratégia | Resposta | Responsável |
+|-------------|------------|----------|-------------|
+| R01 | Prevenir | Disponibilizar material de estudo selecionado para a equipe | Matheus |
+| R02 | Mitigar | Estabelecer comunicação com o cliente deixando-o ciente da situação da equipe na disciplina e mostrar as limitações impostas | Ramon |
+| R03 | Prevenir | Buscar a melhor elicitação de requisitos possível, buscando entender as necessidades do cliente de forma eficiente | GPP |
+| R04 | Mitigar | Após validar o protótipo com o cliente, informar sobre o real objetivo da utilização deste artefato e que se trata apenas de uma 'casca' do sistema | GPP |
+| R05 | Transferir | Utilizar templates previamente criados por terceiros que utilizem de boas práticas de usabilidade | Henrique |
+| R06 | Prevenir | Utilizar testes de software com o objetivo de garantir que a aplicação funcione adequadamente | GPP |
+| R07 | Prevenir | Buscar a garantia que o ambiente de desenvolvimento de toda a equipe esteja configurado | Marcelo |
+| R08 | Mitigar | Buscar material de estudo sobre testes unitários que auxiliem a equipe na elaboração destes | GPP |
+| R09 | Mitigar | Buscar material de estudo sobre testes automatizados que auxiliem a equipe na elaboração destes | GPP |
+| R10 | Aceitar | Caso haja alterações no calendário da disciplina a equipe de GPP deve alterar o planejamento com o intuito de garantir as entregas | GPP |
+| R11 | Aceitar | - | - |
+| R12 | Mitigar | Realizar uma elicitação de requisitos eficiente | GPP |
+| R13 | Aceitar | Caso ocorra, a equipe de gerência deve entrar em acordo com o cliente acerca do que é possível adicionar ao projeto dentro dos limites de tempo e custo estabelecidos | GPP |
+| R14 | Prevenir | Manter o maior nível de comunicação possível entre a equipe de gerência e a equipe de desenvolvimento de maneira que haja sempre um consenso acerca dos requisitos | GPP/MDS |
+| R15 | Aceitar | Resta ao time tentar ao máximo manter uma comunicação eficiente, utilizando ferramentas e encontros | GPP/MDS |
+| R16 | Aceitar | Caso se torne um problema a equipe deverá suprir o trabalho que não pode ser concluído pelo membro que está sem a ferramenta de trabalho | MDS |
+| R17 | Prevenir | Buscar alternativas para manter os membros da equipe de desenvolvimento cientes dos benefícios que as duas disciplinas propiciam ao tentar desenvolver um bom trabalho | GPP |
+| R18 | Prevenir | Utilizar de meios de comunicação, encontros e da manutenção de um ambiente que seja agradável a todos na equipe | GPP |
+| R19 | Mitigar | Utilizar-se de uma comunicação eficiente para que membros sobrecarregados tenham suas atividades supridas pelos outros membros da equipe | GPP/MDS |
+| R20 | Prevenir | Buscar alternativas para manter os membros da equipe de desenvolvimento cientes dos benefícios que as duas disciplinas propiciam ao tentar desenvolver um bom trabalho | GPP |
+| R21 | Prevenir | Manter uma relação amistosa entre todos os membros | GPP/MDS |
+| R22 | Mitigar | Visitar os planos elaborados sempre que possível buscando estar ciente do planejamento original | GPP/MDS |
+| R23 | Mitigar | Dividir as tarefas de maneira eficiente entra os membros da equipe | GPP |
+| R24 | Mitigar | Visitar os planos elaborados sempre que possível buscando estar ciente do planejamento original | GPP/MDS | GPP |
+| R25 | Prevenir | Agir em reposta aos riscos/mudanças de forma imediata | GPP/MDS |
+| R26 | Mitigar | Estabelecer as tarefas de acordo com o conhecimento técnico do time | GPP |
+| R27 | Mitigar | Estabelecer as tarefas de acordo com o conhecimento técnico do time | GPP |
+
 ### 4.2 Riscos Positivos
 
 ## 5. Gerência de Mudanças
