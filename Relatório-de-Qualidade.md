@@ -10,13 +10,19 @@ Este documento tem como objetivo registrar e acompanhar a qualidade do software 
 ## 2. Resultados
 ### 3ª Iteração
 
-As medições só foram realizadas na 3ª iteração devido a um dos riscos de grande impacto terem acontecido no projeto.
+As medições só foram realizadas na 3ª iteração devido a um dos riscos de grande impacto terem acontecido no projeto. 
 
 ### Code Climate:
 
 ![GPA](https://imgur.com/40D06O1.png)
 ![Qualidade](https://imgur.com/jShGaY0.png)
 ![Churn](https://imgur.com/JLr1dSO.png)
+
+#### Exemplos de notas acima do esperados:
 ![goodcode](https://imgur.com/Y8ShkfD.png)
+
+#### Exemplo de notas abaixo do esperado:
 ![badcode](https://imgur.com/hsChzMk.png)
+
+#### Exemplo de arquivos que serão refatorado:
 ![badsmells](https://imgur.com/rN9DYCV.png)
