@@ -1,5 +1,5 @@
 # Casos de Uso
-[UC01] - [Manter Usuario](https://github.com/fga-gpp-mds/fisCAE-2017-2/wiki/UC01---Manter-Usuario)
+[UC01] - [Manter Usuario](https://github.com/fga-gpp-mds/fisCAE-2017-2/wiki/UC01---Manter-Usu%C3%A1rio)
 
 [UC02] - [Manter Checklist](https://github.com/fga-gpp-mds/fisCAE-2017-2/wiki/UC02---Manter-Checklist)
 
