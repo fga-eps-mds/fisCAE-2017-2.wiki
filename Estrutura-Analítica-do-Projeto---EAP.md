@@ -7,7 +7,7 @@
 
 # 1. Versão 2.0
 
-![Estrutura Analítica do Projeto](https://imgur.com/a/vMCbf)
+![Estrutura Analítica do Projeto](https://i.imgur.com/hRYKIbx.png)
 
 # 2. Versão 1.0
 
