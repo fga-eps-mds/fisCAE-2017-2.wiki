@@ -1,0 +1,51 @@
+## Estórias de Usuário
+
+| Identificador | Estória | Pontuação | Check |
+| :---: | --- |  :---: | :---: |
+| <b><i>US01</i></b> | Eu como usuário desejo me cadastrar e  logar no sistema para que possa utilizar as funcionalidades do sistema. | 13 | :heavy_check_mark: |
+| <b><i>US02</i></b> | Eu como usuário desejo agendar uma visita na escola para que possamos avaliar as condições da escola.| 8 | :running_man: |
+| <b><i>US03</i></b> | Eu como usuário desejo agendar uma reunião para manter controle sobre as minhas atividades como conselheiro. | 13 | :heavy_check_mark: |
+| <b><i>US04</i></b> | Eu como conselheiro desejo realatar uma irregularidade para os membros do TCU para que O problema seja resolvido. | 5 | :running_man:  |
+| <b><i>US05</i></b> | Eu como conselheiro desejo armazenar documentos necessários para a organização para que Seja acessada quando solicitado. | 5 | :heavy_check_mark: |
+| <b><i>US06</i></b> | Eu como conselheiro desejo preencher e enviar o parecer conclusivo para que os dados fiquem acessíveis para o TCU. | 5 |   |
+| <b><i>US07</i></b> | Eu como usuário desejo pesquisar uma escola para obter nome completo da escola e associá-la às minhas visitas | 13 | :heavy_check_mark: |
+| <b><i>US08</i></b> | Eu como usuário desejo consultar os checklists para recuperar o checklist da escola. | 8 | |
+| <b><i>US09</i></b> |Eu como usuário desejo vincular uma checklist criada a uma escola para que possa elaborar o relatório entre checklist e sua devida escola | 5 | |
+| <b><i>US10</i></b> | Eu como usuário desejo deletar minha conta para que me desvincule do sistema. | 5 | |
+| <b><i>US11</i></b> | Eu como usuário desejo vincular uma imagem a uma checklist para comprovar e justificar a elaboração completa da checklist. | 13 |  |
+| <b><i>US12</i></b> | Eu como desenvolvedor desejo vincular a arquitetura do sistema FisCAE a nuvem cívica do TCU para que possa integrar os dados entre a nuvem e o FisCAE. | 21 |  |
+| <b><i>US13</i></b> | Eu como usuário desejo visualizar os dados da escola para que possa consultar dados referente a escolas associadas às visitas. | 5 |  |
+| <b><i>US14</i></b> | Eu como usuário desejo receber notificação por e-mail das reuniões e visitas para que possa ser lembrado de um evento. | 8 |  |
+| <b><i>US15</i></b> | Eu como usuário desejo editar meu perfil para que possa garantir que meus dados estejam corretos. | 8 |  |
+| <b><i>US16</i></b> | Eu como administrador desejo registrar um novo usuário para que apenas as pessoas autorizadas tenham acesso. | 13 |  |
+| <b><i>US17</i></b> | Eu como usuário desejo ter os dados dos conselheiros na nuvem cívica para que pudesse ter controle dos conselheiros cadastrados | 13 | - |
+
+## Estórias Técnicas
+
+| Identificador | Estória | Pontuação | Check |
+| :---: | --- |  :---: | :---: |
+| <b><i>TS01</i></b> | Eu como desenvolvedor desejo melhorar o frontend do checklist para melhorar a experiencia de usuário. | 8 | :heavy_check_mark:  |
+| <b><i>TS02</i></b> | Eu como usuário desejo ter acesso aos checklists para que possa preenchê-los e enviá-los. | 13 | :heavy_check_mark: |
+| <b><i>TS03</i></b> | Eu como desenvolvedor desejo refatorar registro para que haja o funcionamento correto do registro. | 1 | :heavy_check_mark: |
+| <b><i>TS04</i></b> | Eu como desenvolvedor desejo Realizar os testes da funcionalidade do checklist para que não haja erros durante o uso da aplicação. | 8 | :heavy_check_mark: |
+| <b><i>TS05</i></b> | Eu como desenvolvedor desejo refatorar o acesso à cartilha para que Haja o funcionamento correto da funcionalidade. | 5 | :heavy_check_mark: |
+| <b><i>TS06</i></b> | Eu como desenvolvedor desejo organizar os arquivos urls.py para que fique mais fácil implementar novas funcionalidades | 1 | :heavy_check_mark: |
+| <b><i>TS07</i></b> | Eu como desenvolvedor desejo criar uma exceção da requisição na nuvem cívica quando estiver fora do ar para que o usuário não seja prejudicado caso houver erro na nuvem cívica | 5 |   |
+| <b><i>TS08</i></b> | Eu como desenvolvedor desejo converter os dados dos alunos e do corpo docente para popular o banco de dados. | 21 |    |
+| <b><i>TS09</i></b> | Eu como desenvolvedor desejo organizar a base do front end para que Todas as aplicações tenham acesso. | 8 | :heavy_check_mark:   |
+| <b><i>TS10</i></b> | Eu como desenvolvedor desejo corrigir bug que impede o funcionamento do css para que A edição de agendamentos possa ser feita de forma correta. | 8 | :heavy_check_mark:  |
+| <b><i>TS11</i></b>| Eu como desenvolvedor desejo impedir a chegada de dados vazios no sistema para que haja funcionamento correto do sistema.| 8 |    |       
+| <b><i>TS12</i></b>| Ru como desenvolvedor desejo implantar corretamente o coverall ou implatar outra ferramenta para analizar a cobertura de testes para que o sistema possa ter uma boa porcentagem de cobertura de testes. | 3 |  |          
+| <b><i>TS13</i></b> | Eu como desenvolvedor desejo Configurar todas as URLs do projeto em português para que Todas as funcionalidades do sistema visíveis ao usuário estejam em português. | 2 |  |            
+| <b><i>TS14</i></b> | Eu como desenvolvedor desejo organizar, editar e acrescentar questões do checklist para que sejam apresentadas de forma clara e que todas as questões derivadas da Cartilha dos Conselheiros estejam no sistema. | 5 | - |
+
+
+## Pontuação Final
+
+| Tipo de Estória | Pontuação Geral |
+| :---: | :---: |
+| Usuário | 159 |
+||+|
+| Técnica | 105 |
+||=|
+| <b><i>Release 2</i></b> | 264 |
