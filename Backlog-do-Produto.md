@@ -18,7 +18,7 @@
 | <b><i>US14</i></b> | Eu como usuário desejo receber notificação por e-mail das reuniões e visitas para que possa ser lembrado de um evento. | 8 |  |
 | <b><i>US15</i></b> | Eu como usuário desejo editar meu perfil para que possa garantir que meus dados estejam corretos. | 8 |  |
 | <b><i>US16</i></b> | Eu como administrador desejo registrar um novo usuário para que apenas as pessoas autorizadas tenham acesso. | 13 |  |
-| <b><i>US17</i></b> | Eu como usuário desejo ter os dados dos conselheiros na nuvem cívica para que pudesse ter controle dos conselheiros cadastrados | 13 | - |
+| <b><i>US17</i></b> | Eu como usuário desejo ter os dados dos conselheiros na nuvem cívica para que pudesse ter controle dos conselheiros cadastrados | 13 | :running_man: |
 
 ## Estórias Técnicas
 
@@ -34,8 +34,8 @@
 | <b><i>TS08</i></b> | Eu como desenvolvedor desejo converter os dados dos alunos e do corpo docente para popular o banco de dados. | 21 |    |
 | <b><i>TS09</i></b> | Eu como desenvolvedor desejo organizar a base do front end para que Todas as aplicações tenham acesso. | 8 | :heavy_check_mark:   |
 | <b><i>TS10</i></b> | Eu como desenvolvedor desejo corrigir bug que impede o funcionamento do css para que A edição de agendamentos possa ser feita de forma correta. | 8 | :heavy_check_mark:  |
-| <b><i>TS11</i></b>| Eu como desenvolvedor desejo impedir a chegada de dados vazios no sistema para que haja funcionamento correto do sistema.| 8 |    |       
-| <b><i>TS12</i></b>| Ru como desenvolvedor desejo implantar corretamente o coverall ou implatar outra ferramenta para analizar a cobertura de testes para que o sistema possa ter uma boa porcentagem de cobertura de testes. | 3 |  |          
+| <b><i>TS11</i></b>| Eu como desenvolvedor desejo impedir a chegada de dados vazios no sistema para que haja funcionamento correto do sistema.| 8 | :running_man:  |       
+| <b><i>TS12</i></b>| Eu como desenvolvedor desejo implantar corretamente o coverall ou implatar outra ferramenta para analizar a cobertura de testes para que o sistema possa ter uma boa porcentagem de cobertura de testes. | 3 |  |          
 | <b><i>TS13</i></b> | Eu como desenvolvedor desejo Configurar todas as URLs do projeto em português para que Todas as funcionalidades do sistema visíveis ao usuário estejam em português. | 2 |  |            
 | <b><i>TS14</i></b> | Eu como desenvolvedor desejo organizar, editar e acrescentar questões do checklist para que sejam apresentadas de forma clara e que todas as questões derivadas da Cartilha dos Conselheiros estejam no sistema. | 5 | - |
 
