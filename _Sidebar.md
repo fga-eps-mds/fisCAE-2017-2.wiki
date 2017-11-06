@@ -3,7 +3,7 @@
 # Release 2
 
 * [Planejamento da Release](-)
-  - [Backlog do Produto](-)
+  - [Backlog do Produto](https://github.com/fga-gpp-mds/fisCAE-2017-2/wiki/Backlog-do-Produto)
 
 # Release 1
 
