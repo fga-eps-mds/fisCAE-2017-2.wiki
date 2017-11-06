@@ -21,7 +21,7 @@
   - [Resultados](-)
 * **Sprint 4**
   - [Planejamento](https://github.com/fga-gpp-mds/fisCAE-2017-2/wiki/Planejamento-S4)
-  - [Resultados](-)
+  - [Resultados](https://github.com/fga-gpp-mds/fisCAE-2017-2/wiki/Resultado-S4)
 * **Sprint 5**
   - [Planejamento](-)
   - [Resultados](-)
