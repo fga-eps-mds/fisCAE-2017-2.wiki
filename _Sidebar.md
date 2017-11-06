@@ -5,6 +5,27 @@
 * [Planejamento da Release](-)
   - [Backlog do Produto](https://github.com/fga-gpp-mds/fisCAE-2017-2/wiki/Backlog-do-Produto)
 
+##### **Sprints**
+
+* **Sprint 0**
+  - [Planejamento](https://github.com/fga-gpp-mds/fisCAE-2017-2/wiki/Sprint-0#1-planejamento-da-sprint)
+  - [Resultados](-)
+* **Sprint 1**
+  - [Planejamento](-)
+  - [Resultados](-)
+* **Sprint 2**
+  - [Planejamento](-)
+  - [Resultados](-)
+* **Sprint 3**
+  - [Planejamento](-)
+  - [Resultados](-)
+* **Sprint 4**
+  - [Planejamento](-)
+  - [Resultados](-)
+* **Sprint 5**
+  - [Planejamento](-)
+  - [Resultados](-)
+
 # Release 1
 
 * [Protótipo](https://github.com/fga-gpp-mds/2017.2-Grupo12/wiki/Prot%C3%B3tipo)
