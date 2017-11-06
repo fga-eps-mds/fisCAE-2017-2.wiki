@@ -1,0 +1,25 @@
+# Resultados da Sprint 4:
+
+## 1. Indicadores de Qualidade e Processos: 
+
+### 1.1 Fechamento da Sprint: 
+
+![Fechamento S4](https://i.imgur.com/jlLI4Dj.jpg)
+
+<b> Pontos Planejados </b> : 47
+<p><b> Pontos Entregues</b> : 23</p>
+
+### 1.2 Burndown:
+
+### 1.3 Velocity: 
+
+### 1.4 Retrospectiva: 
+
+![Retrospectiva S4](https://i.imgur.com/rssJaGw.jpg)
+
+### 1.5 Quadro de Conhecimento: 
+
+## 2.Indicadores de Qualidade de Código: 
+
+
+## 3. EVM:
