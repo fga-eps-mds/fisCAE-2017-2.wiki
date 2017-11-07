@@ -4,10 +4,10 @@
 
 ### 1.1 Fechamento da Sprint: 
 
-![Fechamento S4](https://i.imgur.com/jlLI4Dj.jpg)
+![Fechamento S4](https://i.imgur.com/UgDPRLb.jpg)
 
 <b> Pontos Planejados </b> : 47
-<p><b> Pontos Entregues</b> : 23</p>
+<p><b> Pontos Entregues</b> : 31</p>
 
 ### 1.2 Burndown:
 
