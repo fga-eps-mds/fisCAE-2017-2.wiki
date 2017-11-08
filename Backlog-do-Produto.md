@@ -7,7 +7,7 @@
 | <b><i>US03</i></b> | Eu como usuário desejo agendar uma reunião para manter controle sobre as minhas atividades como conselheiro. | 13 | :heavy_check_mark: |
 | <b><i>US04</i></b> | Eu como conselheiro desejo realatar uma irregularidade para os membros do TCU para que O problema seja resolvido. | 5 | :running_man:  |
 | <b><i>US05</i></b> | Eu como conselheiro desejo armazenar documentos necessários para a organização para que Seja acessada quando solicitado. | 5 | :heavy_check_mark: |
-| <b><i>US06</i></b> | Eu como conselheiro desejo preencher e enviar o parecer conclusivo para que os dados fiquem acessíveis para o TCU. | 5 |   |
+| <b><i>US06</i></b> | Eu como usuário desejo ter os dados dos conselheiros na nuvem cívica para que pudesse ter controle dos conselheiros cadastrados | 13 | :running_man: |
 | <b><i>US07</i></b> | Eu como usuário desejo pesquisar uma escola para obter nome completo da escola e associá-la às minhas visitas | 13 | :heavy_check_mark: |
 | <b><i>US08</i></b> | Eu como usuário desejo consultar os checklists para recuperar o checklist da escola. | 8 | |
 | <b><i>US09</i></b> |Eu como usuário desejo vincular uma checklist criada a uma escola para que possa elaborar o relatório entre checklist e sua devida escola | 5 | |
@@ -18,7 +18,6 @@
 | <b><i>US14</i></b> | Eu como usuário desejo receber notificação por e-mail das reuniões e visitas para que possa ser lembrado de um evento. | 8 |  |
 | <b><i>US15</i></b> | Eu como usuário desejo editar meu perfil para que possa garantir que meus dados estejam corretos. | 8 |  |
 | <b><i>US16</i></b> | Eu como administrador desejo registrar um novo usuário para que apenas as pessoas autorizadas tenham acesso. | 13 |  |
-| <b><i>US17</i></b> | Eu como usuário desejo ter os dados dos conselheiros na nuvem cívica para que pudesse ter controle dos conselheiros cadastrados | 13 | :running_man: |
 
 ## Estórias Técnicas
 
