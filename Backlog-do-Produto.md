@@ -43,8 +43,8 @@
 
 | Tipo de Estória | Pontuação Geral |
 | :---: | :---: |
-| Usuário | 159 |
+| Usuário | 156 |
 ||+|
-| Técnica | 105 |
+| Técnica | 96 |
 ||=|
-| <b><i>Release 2</i></b> | 264 |
+| <b><i>Release 2</i></b> | 252 |
