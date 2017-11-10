@@ -9,7 +9,7 @@
 | Pontos planejados | 44 | 
 
 ## 1.2 Objetivo da Sprint
-<i> <h2> “Continuar com novas estórias”.</i></h2>
+<i> <h2> “implementar funcionalidades mais importantes para o funcionamento do sistema, visando solucionar os problemas maiores agora devido a escassez de tempo.”.</i></h2>
 
 
 ## 2. Papéis
