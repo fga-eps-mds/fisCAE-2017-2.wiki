@@ -21,7 +21,7 @@
 ## 4. Backlog da Sprint 
 
 ### 4.1 - Dívidas da Sprint anterior
-Na execução da sprint 4, nem todas as estórias definidas foram feitas e portanto se tornaram dívidas técnicas que se prorrogaram para esta sprint.
+Na execução da sprint 4, nem todas as estórias definidas foram feitas e portanto se tornaram dívidas técnicas.
 
 | ID | estória | Pontos | Responsáveis |
 | :---: | --- |  :---: | :---: |
