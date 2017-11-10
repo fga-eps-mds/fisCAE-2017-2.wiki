@@ -3,7 +3,7 @@
 
 | Número da sprint | 5|
 |  :---: | --- |
-| Data de início  | 03/11/2017 |
+| Data de início  | 04/11/2017 |
 | Data de término | 11/11/2017 |
 | Duração | 7 dias |
 | Pontos planejados | 44 | 
