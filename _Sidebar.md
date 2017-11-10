@@ -14,17 +14,17 @@
   - [Planejamento](-)
   - [Resultados](-)
 * **Sprint 2**
-  - [Planejamento](-)
-  - [Resultados](-)
+  - [Planejamento](https://github.com/fga-gpp-mds/fisCAE-2017-2/wiki/Planejamento-S2)
+  - [Resultados](https://github.com/fga-gpp-mds/fisCAE-2017-2/wiki/Resultado-S2)
 * **Sprint 3**
-  - [Planejamento](-)
-  - [Resultados](-)
+  - [Planejamento](https://github.com/fga-gpp-mds/fisCAE-2017-2/wiki/Planejamento-S3)
+  - [Resultados](https://github.com/fga-gpp-mds/fisCAE-2017-2/wiki/Resultado-S3)
 * **Sprint 4**
   - [Planejamento](https://github.com/fga-gpp-mds/fisCAE-2017-2/wiki/Planejamento-S4)
   - [Resultados](https://github.com/fga-gpp-mds/fisCAE-2017-2/wiki/Resultado-S4)
 * **Sprint 5**
-  - [Planejamento](-)
-  - [Resultados](-)
+  - [Planejamento](https://github.com/fga-gpp-mds/fisCAE-2017-2/wiki/Planejamento-S5)
+  - [Resultados](https://github.com/fga-gpp-mds/fisCAE-2017-2/wiki/Resultado-S5)
 
 # Release 1
 
