@@ -33,8 +33,7 @@ Nesta tabela estão listadas as estórias que foram planejadas para a sprint 5. 
 
 | ID | estória | Pontos | Responsáveis |
 | :---: | --- |  :---: | :---: |
-| <b><i>US09</i></b> | Eu como usuário desejo vincular uma checklist criada a uma escola para que possa elaborar o relatório entre checklist e sua devida escola
- | 5 | Mateus A. e Eduardo |
+| <b><i>US09</i></b> | Eu como usuário desejo vincular uma checklist criada a uma escola para que possa elaborar o relatório entre checklist e sua devida escola | 5 | Mateus A. e Eduardo |
 | <b><i>TS14 </i></b> | Eu como desenvolvedor desejo Organizar, editar e acrescentar questões do checklist para que Sejam apresentadas de forma clara e que todas as questões derivadas da Cartilha dos Conselheiros estejam no sistema | 5 | Hugo e Mônica |
 | <b><i>US12 </i></b> | Eu como desenvolvedor desejo vincular a arquitetura do sistema FisCAE a nuvem cívica do TCU para que possa integrar os dados entre a nuvem e o FisCAE | 21 | Amanda e Ramon |
 | <b><i>US10 </i></b> | Eu como usuário desejo deletar minha conta para que me desvincule do sistema | 5 | Gringo e Bruno |
