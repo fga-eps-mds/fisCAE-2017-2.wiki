@@ -6,7 +6,7 @@
 | Data de início  | 28/10/2017 |
 | Data de término | 03/11/2017 |
 | Duração | 7 dias |
-| Pontos planejados | 18 | 
+| Pontos planejados | 47 | 
 
 ## 1.2 Objetivo da Sprint:
 <i> <h2>“ Sanar com todas as dívidas técnicas existentes no projeto até agora”.</i></h2>
