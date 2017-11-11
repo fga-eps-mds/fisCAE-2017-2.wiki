@@ -9,8 +9,8 @@
 | <b><i>US05</i></b> | Eu como conselheiro desejo armazenar documentos necessários para a organização para que Seja acessada quando solicitado. | 5 | :heavy_check_mark: |
 | <b><i>US06</i></b> | Eu como usuário desejo ter os dados dos conselheiros na nuvem cívica para que pudesse ter controle dos conselheiros cadastrados | 13 | :running_man: |
 | <b><i>US07</i></b> | Eu como usuário desejo pesquisar uma escola para obter nome completo da escola e associá-la às minhas visitas | 13 | :heavy_check_mark: |
-| <b><i>US08</i></b> | Eu como usuário desejo consultar os checklists para recuperar o checklist da escola. | 8 | :running_man: |
-| <b><i>US09</i></b> |Eu como usuário desejo vincular uma checklist criada a uma escola para que possa elaborar o relatório entre checklist e sua devida escola | 5 | :running_man: |
+| <b><i>US08</i></b> | Eu como usuário desejo consultar os checklists para recuperar o checklist da escola. | 8 | :heavy_check_mark: |
+| <b><i>US09</i></b> |Eu como usuário desejo vincular uma checklist criada a uma escola para que possa elaborar o relatório entre checklist e sua devida escola | 5 | :heavy_check_mark: |
 | <b><i>US10</i></b> | Eu como usuário desejo deletar minha conta para que me desvincule do sistema. | 5 | :running_man: |
 | <b><i>US11</i></b> | Eu como usuário desejo vincular uma imagem a uma checklist para comprovar e justificar a elaboração completa da checklist. | 13 |  |
 | <b><i>US12</i></b> | Eu como desenvolvedor desejo vincular a arquitetura do sistema FisCAE a nuvem cívica do TCU para que possa integrar os dados entre a nuvem e o FisCAE. | 21 | :running_man: |
