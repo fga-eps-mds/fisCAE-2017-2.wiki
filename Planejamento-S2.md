@@ -1,22 +1,22 @@
-# 1. Planejamento da Sprint 3
+# 1. Planejamento da Sprint 2
 ## 1.1 Resumo da Sprint
 
-| Número da sprint | 3|
+| Número da sprint | 2|
 |  :---: | --- |
-| Data de início  | 21/10/2017 |
-| Data de término | 28/10/2017 |
-| Duração | 7 dias |
-| Pontos planejados | 46 | 
+| Data de início  | 16/10/2017 |
+| Data de término | 21/10/2017 |
+| Duração | 5 dias |
+| Pontos planejados | 13 | 
 
 ## 1.2 Objetivo da Sprint
-<i> <h2> “implementar funcionalidades mais importantes para o funcionamento do sistema, visando solucionar os problemas maiores agora devido a escassez de tempo.”.</i></h2>
+<i> <h2> “ Sanar com dívidas técnicas existentes no projeto”..</i></h2>
 
 
 ## 2. Papéis
-![Papeis](https://i.imgur.com/rJeK03z.png)
+![Papeis](https://i.imgur.com/EoHDu1V.jpg)
 
 ## 3. Pareamento
-![Pareamento](https://i.imgur.com/TvYCST1.png)
+![Pareamento](https://i.imgur.com/0NAU5ZR.png)
 
 ## 4. Backlog da Sprint 
 
