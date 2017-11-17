@@ -9,7 +9,7 @@
 | Pontos planejados | 45  | 
 
 ## 1.2 Objetivo da Sprint
-<i> <h2> “implementar funcionalidades de maior relevância para os usuários, visando solucionar os problemas maiores agora devido a escassez de tempo.”.</i></h2>
+<i> <h2> “implementar funcionalidades de maior relevância para os usuários, priorizando os problemas maiores devido a escassez de tempo.”</i></h2>
 
 
 ## 2. Papéis
