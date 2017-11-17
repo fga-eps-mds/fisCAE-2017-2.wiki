@@ -13,7 +13,7 @@
 
 
 ## 2. Papéis
-![Papéis](https://i.imgur.com/1ROYB4C.jpg)
+![Papéis](https://i.imgur.com/wP4sSya.jpg)
 ## 3. Pareamento
 ![Pareamento](https://i.imgur.com/m2GvryL.jpg)
 
