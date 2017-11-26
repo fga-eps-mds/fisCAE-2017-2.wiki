@@ -6,8 +6,8 @@
 ![Fechamento](https://i.imgur.com/WSSwegM.jpg)
 
 
-<b> Pontos Planejados </b> : 45
-<p><b> Pontos Entregues</b> : 16</p>
+<b> Pontos Planejados </b> : 37
+<p><b> Pontos Entregues</b> : 8</p>
 
 ### 1.2 Retrospectiva: 
 ![Retrospectiva](https://i.imgur.com/4udKgtp.jpg)
