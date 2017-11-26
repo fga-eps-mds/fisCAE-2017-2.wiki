@@ -27,7 +27,7 @@
   - [Resultados](https://github.com/fga-gpp-mds/fisCAE-2017-2/wiki/Resultado-S5)
 * **Sprint 6**
   - [Planejamento](https://github.com/fga-gpp-mds/fisCAE-2017-2/wiki/Planejamento-S6)
-  - [Resultados](Resultados)
+  - [Resultados](https://github.com/fga-gpp-mds/fisCAE-2017-2/wiki/Resultados-S6)
 * **Sprint 7**
   - [Planejamento](https://github.com/fga-gpp-mds/fisCAE-2017-2/wiki/Planejamento-S6)
   - [Resultados](https://github.com/fga-gpp-mds/fisCAE-2017-2/wiki/Resultados-S7)
