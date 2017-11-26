@@ -5,8 +5,8 @@
 ### 1.1 Fechamento da Sprint: 
 ![Fechamento](https://i.imgur.com/oG4GTah.png)
 
-<b> Pontos Planejados </b> : 37
-<p><b> Pontos Entregues</b> : 8</p>
+<b> Pontos Planejados </b> : 45
+<p><b> Pontos Entregues</b> : 16</p>
 
 ### 1.2 Retrospectiva: 
 ![Retrospectiva](https://i.imgur.com/LZUQIYl.png)
