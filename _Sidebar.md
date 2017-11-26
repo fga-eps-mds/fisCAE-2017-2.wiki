@@ -30,7 +30,7 @@
   - [Resultados](Resultados)
 * **Sprint 7**
   - [Planejamento](https://github.com/fga-gpp-mds/fisCAE-2017-2/wiki/Planejamento-S6)
-  - [Resultados](Resultados)
+  - [Resultados](https://github.com/fga-gpp-mds/fisCAE-2017-2/wiki/Resultados-S7)
 * **Sprint 8**
   - [Planejamento](https://github.com/fga-gpp-mds/fisCAE-2017-2/wiki/Planejamento-S6)
   - [Resultados](Resultados)
