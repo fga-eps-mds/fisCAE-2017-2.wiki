@@ -24,7 +24,7 @@ Na execução da sprint 5, nem todas as estórias definidas foram feitas e porta
 
 | ID | estória | Pontos | Responsáveis |
 | :---: | --- |  :---: | :---: |
-| <b><i></i></b> ||  |  |
+| <b><i>TS14 </i></b> | Eu como desenvolvedor desejo Organizar, editar e acrescentar questões do checklist para que Sejam apresentadas de forma clara e que todas as questões derivadas da Cartilha dos Conselheiros estejam no sistema | 5 | Hugo e Mônica |
 
 ### 4.2 - Novas histórias
 Nesta tabela estão listadas as estórias que foram planejadas para a sprint 6. Foram puxadas e pontuadas as estórias do Backlog de histórias, no qual foram selecionadas estórias de novas funcionalidades.
