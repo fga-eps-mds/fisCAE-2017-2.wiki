@@ -1,3 +1,7 @@
+[![Code Health](https://landscape.io/github/fga-gpp-mds/fisCAE-2017-2/development/landscape.svg?style=flat)](https://landscape.io/github/fga-gpp-mds/fisCAE-2017-2/development)
+[![Coverage Status](https://coveralls.io/repos/github/fga-gpp-mds/fisCAE-2017-2/badge.svg?branch=GCS)](https://coveralls.io/github/fga-gpp-mds/fisCAE-2017-2?branch=GCS)
+[![Issue Count](https://codeclimate.com/github/fga-gpp-mds/fisCAE-2017-2/badges/issue_count.svg)](https://codeclimate.com/github/fga-gpp-mds/fisCAE-2017-2)
+[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
 <b><p align="center"> 
 ![](https://i.imgur.com/SuB9FDT.jpg)
 </p></br>
