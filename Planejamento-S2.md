@@ -6,7 +6,7 @@
 | Data de início  | 16/10/2017 |
 | Data de término | 21/10/2017 |
 | Duração | 5 dias |
-| Pontos planejados | 13 | 
+| Pontos planejados | 55 | 
 
 ## 1.2 Objetivo da Sprint
 <i> <h2> “ Sanar com dívidas técnicas existentes no projeto”..</i></h2>
@@ -29,7 +29,7 @@ Na execução da sprint 1, nem todas as estórias definidas foram feitas e porta
 | <b><i>TS04 - Testar Checklist</i></b> | Eu como desenvolvedor desejo testar o registro com todas as validações para que possa garantir maior qualidade sobre o sistema do FisCAE | 8 | Amanda e Marcelo |
 | <b><i>TS08 - Testar registro </i></b> | eu como desenvolvedor desejo impedir a chegada de dados vazios no sistema para que haja funcionamento correto do sistema | 21 | Aquiles e Ramon |
 
-### 4.1 - Novas histórias
+### 4.1 - Novas estórias
 
 | ID | estória | Pontos | Responsáveis |
 | :---: | --- |  :---: | :---: |
