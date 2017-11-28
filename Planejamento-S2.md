@@ -25,12 +25,11 @@ Na execução da sprint 1, nem todas as estórias definidas foram feitas e porta
 
 | ID | estória | Pontos | Responsáveis |
 | :---: | --- |  :---: | :---: |
-| <b><i>US03</i></b> | Eu como Usuário desejo Agendar uma reunião entre os conselheiros do CAE para Fazer o planejamento de atividades | 13 | Eduardo e Luís Bruno |
-| <b><i>TS04</i></b> | Eu como desenvolvedor desejo testar o registro com todas as validações para que possa garantir maior qualidade sobre o sistema do FisCAE | 8 | Amanda e Marcelo |
-| <b><i>TS08</i></b> | eu como desenvolvedor desejo impedir a chegada de dados vazios no sistema para que haja funcionamento correto do sistema | 21 | Aquiles e Ramon |
+| <b><i>[US03](https://github.com/fga-gpp-mds/fiscae-2017-2/issues/30)</i></b> | Eu como Usuário desejo Agendar uma reunião entre os conselheiros do CAE para Fazer o planejamento de atividades | 13 | Eduardo e Luís Bruno |
+| <b><i>[TS08](https://github.com/fga-gpp-mds/fiscae-2017-2/issues/46)</i></b> | eu como desenvolvedor desejo impedir a chegada de dados vazios no sistema para que haja funcionamento correto do sistema | 21 | Aquiles e Ramon |
 
 ### 4.1 - Novas estórias
 
 | ID | estória | Pontos | Responsáveis |
 | :---: | --- |  :---: | :---: |
-| <b><i>US07</i></b> | Eu como Usuário desejo pesquisar uma escola para obter nome completo da escola e associá-la às minhas visitas | 13 | Amanda e Mateus |
+| <b><i>[US07](https://github.com/fga-gpp-mds/fiscae-2017-2/issues/40)</i></b> | Eu como Usuário desejo pesquisar uma escola para obter nome completo da escola e associá-la às minhas visitas | 13 | Amanda e Mateus |
