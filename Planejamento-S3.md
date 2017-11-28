@@ -24,17 +24,17 @@
 
 | ID | estória | Pontos | Responsáveis |
 | :---: | --- |  :---: | :---: |
-| <b><i>TS10</i></b> | Eu como desenvolvedor desejo Corrigir bug que impede o funcionamento do css para que A edição de agendamentos possa ser feita de forma correta | 8 | Amanda e Mônica | 
+| <b><i>[TS10](https://github.com/fga-gpp-mds/fiscae-2017-2/issues/56)</i></b> | Eu como desenvolvedor desejo Corrigir bug que impede o funcionamento do css para que A edição de agendamentos possa ser feita de forma correta | 8 | Amanda e Mônica | 
 
 
 ### 4.1 - Novas histórias
 
 | ID | estória | Pontos | Responsáveis |
 | :---: | --- |  :---: | :---: |
-| <b><i>US02</i></b> | Eu como Usuário desejo Agendar uma visita na escola para que possamos avaliar as condições da escola | 8 | Matheus Henrique e Luís Bruno |
-| <b><i>US05</i></b> | Eu como Conselheiro desejo Armazenar documentos necessários para a organização para que seja acessada quando solicitado | 5 | Eduardo e Aquiles | 
-| <b><i>US04</i></b> | Eu como Conselheiro desejo realatar uma irregularidade para os membros do TCU para que O problema seja resolvido | 8 | Marcelo e Mateus | 
-| <b><i>TS06</i></b> | Eu como Desenvolvedor desejo organizar os arquivos urls.py para que fique mais fácil implementar novas funcionalidades | 1 | Amanda e Mônica |
-| <b><i>TS09</i></b> | Eu como Desenvolvedor desejo Organizar a base do front end para que Todas as aplicações tenham acesso | 5 | Amanda e Mônica |
+| <b><i>[US02](https://github.com/fga-gpp-mds/fiscae-2017-2/issues/29)</i></b> | Eu como Usuário desejo Agendar uma visita na escola para que possamos avaliar as condições da escola | 8 | Matheus Henrique e Luís Bruno |
+| <b><i>[US04](https://github.com/fga-gpp-mds/fiscae-2017-2/issues/31)</i></b> | Eu como Conselheiro desejo realatar uma irregularidade para os membros do TCU para que O problema seja resolvido | 8 | Marcelo e Mateus | 
+| <b><i>[US05](https://github.com/fga-gpp-mds/fiscae-2017-2/issues/32)</i></b> | Eu como Conselheiro desejo Armazenar documentos necessários para a organização para que seja acessada quando solicitado | 5 | Eduardo e Aquiles | 
+| <b><i>[TS06](https://github.com/fga-gpp-mds/fiscae-2017-2/issues/39)</i></b> | Eu como Desenvolvedor desejo organizar os arquivos urls.py para que fique mais fácil implementar novas funcionalidades | 1 | Amanda e Mônica |
+| <b><i>[TS09](https://github.com/fga-gpp-mds/fiscae-2017-2/issues/55)</i></b> | Eu como Desenvolvedor desejo Organizar a base do front end para que Todas as aplicações tenham acesso | 5 | Amanda e Mônica |
 
 
