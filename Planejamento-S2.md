@@ -29,9 +29,6 @@ Na execução da sprint 1, nem todas as estórias definidas foram feitas e porta
 | <b><i>TS04 - Testar Checklist</i></b> | Eu como desenvolvedor desejo testar o registro com todas as validações para que possa garantir maior qualidade sobre o sistema do FisCAE | 8 | Amanda e Marcelo |
 | <b><i>TS08 - Testar registro </i></b> | eu como desenvolvedor desejo impedir a chegada de dados vazios no sistema para que haja funcionamento correto do sistema | 21 | Aquiles e Ramon |
 
-| ID | estória | Pontos | Responsáveis |
-| :---: | --- |  :---: | :---: |
- 
 ### 4.1 - Novas histórias
 
 | ID | estória | Pontos | Responsáveis |
