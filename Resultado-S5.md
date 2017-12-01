@@ -21,10 +21,7 @@
 
 ![Retrospectiva S5](https://i.imgur.com/6syRnuA.png)
 
-## 2.Indicadores de Qualidade de Código 
-
-
-## 3. EVM
+## 2. EVM
 
 ![EVM S5](https://i.imgur.com/4GhtfJL.png)
 
