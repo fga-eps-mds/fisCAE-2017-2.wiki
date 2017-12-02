@@ -1,0 +1,12 @@
+# Resultados da Sprint 8:
+
+## 1. Indicadores de Qualidade e Processos: 
+
+### 1.1 Fechamento da Sprint: 
+![Fechamento](https://i.imgur.com/FIhaimF.png?1)
+
+<b> Pontos Planejados </b> : 47
+<p><b> Pontos Entregues</b> : 29 </p>
+
+### 1.2 Retrospectiva: 
+![Retrospectiva](https://i.imgur.com/KLNQ9vw.png?1)
