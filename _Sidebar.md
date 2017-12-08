@@ -2,7 +2,7 @@
 
 # Release 2
 
-* [Planejamento da Release](-)
+* [Planejamento da Release](https://github.com/fga-gpp-mds/fisCAE-2017-2/wiki/Planejamento-da-Realease)
   - [Backlog do Produto](https://github.com/fga-gpp-mds/fisCAE-2017-2/wiki/Backlog-do-Produto)
 
 ##### **Sprints**
