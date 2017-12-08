@@ -17,7 +17,7 @@ Detalhes e histórias completas podem ser encontrados em Backlog Do Produto.
 
 ## 4. Papéis
 
-###### Descrição dos papéis
+#### Descrição dos papéis
 
 ***Scrum Master:*** Faz com que o scrum seja seguido no projeto, serve como escudo para o time, remove quaisquer problemas e impedimentos afetando a equipe.
 
