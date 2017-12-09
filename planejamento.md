@@ -41,7 +41,7 @@ Nesta tabela estão listadas as estórias que foram planejadas para a sprint 8. 
 | :---: | --- |  :---: | :---: |
 | <b><i>TS23</i></b> | eu como desenvolvedor desejo refatorar o código referentes às funcionalidades de realizar denúncias e visitas para que a aplicação possa funcionar | 13 | eduardo e Matheus costa |
 | <b><i>TS24</i></b> | eu como desenvolvedor desejo refatorar a funcionalidade de editar perfil de usuário(presidente, conselheiro e administrador) para que possar ser feita a edição do perfil | 13 | Aquiles e Amanda |
-| <b><i>TS25</i></b> |eu como desenvolvedor desejo renderizar os formularios de login e registro a partir do forms.py para que seja possivel usar mais recursos do django | 13 | Monica e bruno |
+| <b><i>TS25</i></b> |eu como desenvolvedor desejo renderizar os formularios de login e registro a partir do forms.py para que seja possivel usar mais recursos do django | 8 | Monica e bruno |
 
 
 ### 4.2 - Sanar Dívidas
