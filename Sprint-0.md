@@ -1,27 +1,23 @@
-# 1. Planejamento da Sprint
-## 1.1 Papéis
-![Quadro Papeis](https://imgur.com/Hyg7oA5.png)
+# 1. Planejamento da Sprint 0
+## 1.1 Resumo da Sprint
 
-## 1.2 Backlog da Sprint
-## 1.3 Histórias de Usuários(US)/Histórias Técnicas(TS)
+| Número da sprint | 0|
+|  :---: | --- |
+| Data de início  | 30/09/2017 |
+| Data de término | 07/10/2017 |
+| Duração | 7 dias |
 
-
-# 2. Resultados
-## 2.1 EVM
-## 2.2 Burndown
-## 2.3 Velocity
-
-# 3. Quadros
-## 3.1 Conhecimentos
+## 1.2 Objetivo da Sprint
+<i> <h2> “Adaptar-se a metodologia ágil.”.</i></h2>
 
 
-## 3.2 Pareamento
-![Pareamento s0](https://imgur.com/26mgfex.png)
-## 3.3 Frequência
+## 2. Papéis
+![Papeis](https://i.imgur.com/BExeyg7.png)
 
-## 3.4 Retrospectiva
+## 3. Pareamento
+![Pareamento](https://i.imgur.com/TvYCST1.png)
 
-# 4. Qualidade - Métricas
+## 4. Backlog da Sprint 
 
-
+### 4.1 - Histórias
 
