@@ -8,10 +8,10 @@
 ##### **Sprints**
 
 * **Sprint 0**
-  - [Planejamento](https://github.com/fga-gpp-mds/fisCAE-2017-2/wiki/Sprint-0#1-planejamento-da-sprint)
+  - [Planejamento](https://github.com/fga-gpp-mds/fisCAE-2017-2/wiki/Planejamento-S0)
   - [Resultados](-)
 * **Sprint 1**
-  - [Planejamento](-)
+  - [Planejamento](https://github.com/fga-gpp-mds/fisCAE-2017-2/wiki/Planejamento-S1)
   - [Resultados](-)
 * **Sprint 2**
   - [Planejamento](https://github.com/fga-gpp-mds/fisCAE-2017-2/wiki/Planejamento-S2)
