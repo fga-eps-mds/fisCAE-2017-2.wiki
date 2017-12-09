@@ -15,7 +15,7 @@
 ![Papeis](https://i.imgur.com/BExeyg7.png)
 
 ## 3. Pareamento
-![Pareamento](https://i.imgur.com/TvYCST1.png)
+![Pareamento](https://i.imgur.com/lgHR3AT.png)
 
 ## 4. Backlog da Sprint 
 
