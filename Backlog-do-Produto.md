@@ -55,7 +55,7 @@
 
 | Tipo de Estória | Pontuação Geral |
 | :---: | :---: |
-| Usuário | 156 |
+| Usuário | 185 |
 ||+|
 | Técnica | 96 |
 ||=|
