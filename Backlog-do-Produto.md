@@ -18,6 +18,10 @@
 | <b><i>US14</i></b> | Eu como usuário desejo receber notificação por e-mail das reuniões e visitas para que possa ser lembrado de um evento. | 8 |  |
 | <b><i>US15</i></b> | Eu como usuário desejo editar meu perfil para que possa garantir que meus dados estejam corretos. | 8 | :heavy_check_mark: |
 | <b><i>US16</i></b> | Eu como administrador desejo registrar um novo usuário para que apenas as pessoas autorizadas tenham acesso. | 13 |  |
+| <b><i>US18</i></b> | Eu como usuário desejo ter acesso rápido em relação a minhas principais funcionalidades do sistema em formas inteligentes diferentes de sidebar para que possa desempenhar minha fiscalização de forma melhor | 5 |  |
+| <b><i>US21</i></b> | Eu como conselheiro desejo recuperar minha senha que esqueci para que eu possa ter acesso ao sistema novamente | 8 |  |
+| <b><i>US23</i></b> | Eu como usuário desejo acessar a lista de solicitações de usuários para que o presidente do CAE possa analisar e aprovar solicitações de cadastro de outros conselheiros no sistema | 13 |  |
+| <b><i>US24</i></b> | Eu como usuário desejo acessar as legislações relacionadas ao PNAE para que possa me manter informado sobre o programa | 3 |  |
 
 ## Estórias Técnicas
 
