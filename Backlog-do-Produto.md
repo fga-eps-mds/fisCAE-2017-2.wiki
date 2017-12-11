@@ -41,7 +41,15 @@
 | <b><i>TS12</i></b>| Eu como desenvolvedor desejo implantar corretamente o coverall ou implatar outra ferramenta para analizar a cobertura de testes para que o sistema possa ter uma boa porcentagem de cobertura de testes. | 3 |  |          
 | <b><i>TS13</i></b> | Eu como desenvolvedor desejo Configurar todas as URLs do projeto em português para que Todas as funcionalidades do sistema visíveis ao usuário estejam em português. | 2 |  |            
 | <b><i>TS14</i></b> | Eu como desenvolvedor desejo organizar, editar e acrescentar questões do checklist para que sejam apresentadas de forma clara e que todas as questões derivadas da Cartilha dos Conselheiros estejam no sistema. | 5 | :running_man: |
-
+| <b><i>TS15</i></b> | Eu como desenvolvedor desejo corrigir o funcionamento da checklist para que o fluxo de preenchimento do checklist ocorra sem complicações. | 8 | |
+| <b><i>TS17</i></b> | Eu como desenvolvedor desejo inserir um campo "A qual CAE o usuário pertence" ao registro para que possa identificar quais usuários pertencem a cada CAE e assim direcionar os conteúdos dos mesmos. | 8 | |
+| <b><i>TS18</i></b> | Eu como desenvolvedor desejo validar e formatar as entradas do registro para garantir bom funcionamento na nuvem cívica. | 8 | |
+| <b><i>TS19</i></b> | Eu como desenvolvedor desejo Configurar postagens na nuvem cívica para que possa enviar dados do sistema para a nuvem | 8 | |
+| <b><i>TS21</i></b> | Eu como desenvolvedor desejo desgeneralizar as excessões para que mensagens de erros que não diz respeito ao objetivo da excessão venha a acontecer | 8 | |
+| <b><i>TS22</i></b> | Eu como desenvolvedor desejo aumentar a cobertura de testes para que tenha melhor qualidade de código | 13 | |
+| <b><i>TS23</i></b> | Eu como desenvolvedor desejo refatorar o código referentes às funcionalidades de realizar denúncias e visitas para que a aplicação possa funcionar | 13 | |
+| <b><i>TS24</i></b> | Eu como desenvolvedor desejo refatorar a funcionalidade de editar perfil de usuário para que possar ser feita a edição do perfil | 13 | |
+| <b><i>TS25</i></b> | Eu como desenvolvedor desejo renderizar os formularios de login e registro a partir do forms.py para que seja possivel usar mais recursos do django | 8 | |
 
 ## Pontuação Final
 
