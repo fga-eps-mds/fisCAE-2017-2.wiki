@@ -12,5 +12,9 @@
 
 ![Burndown S8](https://i.imgur.com/PKeQN9Z.png)
 
+### 1.3 Velocity
+
+![Velocity S8](https://i.imgur.com/KMUvg4t.png)
+
 ### 1.3 Retrospectiva: 
 ![Retrospectiva](https://i.imgur.com/KLNQ9vw.png?1)
