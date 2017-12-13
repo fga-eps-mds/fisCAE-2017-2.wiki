@@ -9,11 +9,14 @@
 
 ### 1.1 Fechamento da Sprint: 
 
-
 <b> Pontos Planejados </b> : 34
 <p><b> Pontos Entregues</b> : 13 </p>
 
-### 1.2 Retrospectiva: 
+### 1.2 Burndown
+
+![Burndown S9](https://i.imgur.com/UtZ6uoJ.png)
+
+### 1.3 Retrospectiva: 
 
 | ID | Pontos | Responsáveis | situação |
 | :---: | --- |  :---: | :---: |
