@@ -13,7 +13,7 @@
 
 ### 1.3 Velocity 
 
-![Velocity S5](https://i.imgur.com/MUYcs8U.png)
+![Velocity S5](https://i.imgur.com/7DIqsQW.png)
 
 ### 1.4 Retrospectiva 
 
