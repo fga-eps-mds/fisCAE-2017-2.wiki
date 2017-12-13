@@ -11,7 +11,7 @@
 
 ### 1.2 Burndown
 
-![Burndown S0](-)
+![Burndown S0](https://imgur.com/a/f5ucg)
 
 ### 1.3 Velocity 
 
