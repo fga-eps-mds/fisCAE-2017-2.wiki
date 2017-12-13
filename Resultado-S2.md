@@ -15,7 +15,7 @@
 
 ### 1.3 Velocity 
 
-![Velocity S2](-)
+![Velocity S2](https://i.imgur.com/CAKAAKc.png)
 
 ### 1.4 Retrospectiva 
 
