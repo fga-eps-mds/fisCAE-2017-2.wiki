@@ -15,7 +15,7 @@
 
 ### 1.3 Velocity 
 
-![Velocity S1](-)
+![Velocity S1](https://i.imgur.com/XuAyEbQ.png)
 
 ### 1.4 Retrospectiva 
 
