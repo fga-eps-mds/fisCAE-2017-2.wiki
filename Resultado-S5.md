@@ -4,8 +4,6 @@
 
 ### 1.1 Fechamento da Sprint 
 
-![Fechamento S5](https://i.imgur.com/d0OacWh.png)
-
 <b> Pontos Planejados </b> : 44
 <p><b> Pontos Entregues</b> : 13</p>
 
