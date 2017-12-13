@@ -9,5 +9,9 @@
 <b> Pontos Planejados </b> : 37
 <p><b> Pontos Entregues</b> : 21</p>
 
-### 1.2 Retrospectiva: 
+### 1.2 Burndown
+
+![Burndown S7](https://i.imgur.com/W1YQjVJ.png)
+
+### 1.3 Retrospectiva: 
 ![Retrospectiva](https://i.imgur.com/g7ycMAm.png)
