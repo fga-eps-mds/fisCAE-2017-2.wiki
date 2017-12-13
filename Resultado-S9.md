@@ -21,7 +21,7 @@
 | ID | Pontos | Responsáveis | situação |
 | :---: | --- |  :---: | :---: |
 | <b><i>TS23</i></b> | 13 | eduardo e Matheus costa | concluido |
-| <b><i>TS24</i></b> | 13 | Aquiles e Amanda | não concluido | 
+| <b><i>TS24</i></b> | 13 | Aquiles e Amanda | concluido | 
 | <b><i>TS25</i></b> | 8 | Monica e bruno | não concluido |
 | <b><i>TS22</i></b> | 13 |  Mateus Sousa e Hugo | não concluido |
 | <b><i>Organizar o repositorio</i></b> |  | Marcelo e Ramon | não concluido |
