@@ -19,7 +19,7 @@
 
 ### 1.4 Retrospectiva: 
 
-![Retrospectiva S4](-)
+![Retrospectiva S4](https://camo.githubusercontent.com/181fc9b304637709ca21b28bfdef582048b6ec60/68747470733a2f2f692e696d6775722e636f6d2f7273734a6147772e6a7067)
 
 ### 1.5 Quadro de Conhecimento: 
 
