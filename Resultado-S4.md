@@ -11,6 +11,8 @@
 
 ### 1.2 Burndown:
 
+![Burndown S4](https://i.imgur.com/xzCCVAN.png)
+
 ### 1.3 Velocity: 
 
 ### 1.4 Retrospectiva: 
