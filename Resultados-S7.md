@@ -13,5 +13,9 @@
 
 ![Burndown S7](https://i.imgur.com/W1YQjVJ.png)
 
+### 1.2 Velocity
+
+![Velocity S7](https://i.imgur.com/XqJLhgS.png)
+
 ### 1.3 Retrospectiva: 
 ![Retrospectiva](https://i.imgur.com/g7ycMAm.png)
