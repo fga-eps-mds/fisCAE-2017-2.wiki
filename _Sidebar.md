@@ -2,8 +2,12 @@
 
 # Release 2
 
+* [Planejamento da Transição](https://github.com/fga-gpp-mds/fisCAE-2017-2/wiki/Planejamento-da-Transi%C3%A7%C3%A3o-de-Metodologia)
+
 * [Planejamento da Release](https://github.com/fga-gpp-mds/fisCAE-2017-2/wiki/Planejamento-da-Realease)
   - [Backlog do Produto](https://github.com/fga-gpp-mds/fisCAE-2017-2/wiki/Backlog-do-Produto)
+
+* [Posmortem Release 2](-)
 
 ##### **Sprints**
 
@@ -75,8 +79,6 @@
 * [Plano de Gerenciamento de Comunicação](https://github.com/fga-gpp-mds/fisCAE-2017-2/wiki/Plano-de-Gerenciamento-de-Comunica%C3%A7%C3%A3o)
 * [Plano de Gerenciamento das Partes Interessadas](https://github.com/fga-gpp-mds/fisCAE-2017-2/wiki/Plano-de-Gerenciamento-das-Partes-Interessadas)
 
-# Release 2
-* [Planejamento da Transição](https://github.com/fga-gpp-mds/fisCAE-2017-2/wiki/Planejamento-da-Transi%C3%A7%C3%A3o-de-Metodologia)
 ***
 #### [Membros da Equipe](https://github.com/fga-gpp-mds/2017.2-Grupo12/wiki/Membros-do-grupo)
 
