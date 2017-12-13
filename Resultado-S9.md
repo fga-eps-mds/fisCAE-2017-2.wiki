@@ -16,7 +16,11 @@
 
 ![Burndown S9](https://i.imgur.com/UtZ6uoJ.png)
 
-### 1.3 Retrospectiva: 
+### 1.3 Velocity
+
+![Velocity S9](https://i.imgur.com/IEHGsgd.png)
+
+### 1.4 Retrospectiva: 
 
 | ID | Pontos | Responsáveis | situação |
 | :---: | --- |  :---: | :---: |
