@@ -13,7 +13,7 @@
 
 ![Burndown S7](https://i.imgur.com/W1YQjVJ.png)
 
-### 1.2 Velocity
+### 1.3 Velocity
 
 ![Velocity S7](https://i.imgur.com/XqJLhgS.png)
 
