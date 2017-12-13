@@ -6,8 +6,8 @@
 
 ![Fechamento S5](https://i.imgur.com/d0OacWh.png)
 
-<b> Pontos Planejados </b> : 28
-<p><b> Pontos Entregues</b> : 23</p>
+<b> Pontos Planejados </b> : 44
+<p><b> Pontos Entregues</b> : 13</p>
 
 ### 1.2 Burndown
 
