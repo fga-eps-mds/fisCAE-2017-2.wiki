@@ -13,7 +13,7 @@
 
 * **Sprint 0**
   - [Planejamento](https://github.com/fga-gpp-mds/fisCAE-2017-2/wiki/Planejamento-S0)
-  - [Resultados](-)
+  - [Resultados](https://github.com/fga-gpp-mds/fisCAE-2017-2/wiki/Resultado-S0)
 * **Sprint 1**
   - [Planejamento](https://github.com/fga-gpp-mds/fisCAE-2017-2/wiki/Planejamento-S1)
   - [Resultados](-)
