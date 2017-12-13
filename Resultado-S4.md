@@ -15,11 +15,11 @@
 
 ### 1.3 Velocity: 
 
-![Velocity S4](https://i.imgur.com/xzCCVAN.png)
+![Velocity S4](https://i.imgur.com/wDrEuZ4.png)
 
 ### 1.4 Retrospectiva: 
 
-![Retrospectiva S4](https://i.imgur.com/wDrEuZ4.png)
+![Retrospectiva S4](-)
 
 ### 1.5 Quadro de Conhecimento: 
 
