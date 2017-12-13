@@ -12,5 +12,10 @@
 
 ![Burndown S0](https://i.imgur.com/8YwYrbR.png)
 
-### 1.3 Retrospectiva: 
+
+### 1.3 Velocity
+
+![Velocity S6](https://i.imgur.com/WPNuDDI.png)
+
+### 1.4 Retrospectiva: 
 ![Retrospectiva](https://i.imgur.com/LZUQIYl.png)
