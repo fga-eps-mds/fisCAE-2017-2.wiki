@@ -19,7 +19,7 @@
 
 ### 1.4 Retrospectiva 
 
-![Retrospectiva S3](-)
+![Retrospectiva S3](https://i.imgur.com/JKMTuNw.png)
 
 ## 2. EVM
 
