@@ -9,11 +9,14 @@ A release será divida entre 10 sprints, tendo todas elas duração de uma seman
 
 ## 2. Histórias De Usuários e Histórias Técnicas
 
-Foram definidas 20 histórias de usuário e 23 histórias técnicas, totalizando 43 histórias no total.
+Foram definidas 20 histórias de usuário e 18 histórias técnicas, totalizando 38 histórias no total.
 
 Detalhes e histórias completas podem ser encontrados em Backlog Do Produto.
 
+
+
 ## 3. RoadMap Inicial / Roadmap Final
+![roadmap inicial](https://imgur.com/EfkTWwx.png)
 
 ## 4. Papéis
 
