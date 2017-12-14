@@ -6,8 +6,8 @@
 
 ![Fechamento S0](-)
 
-<b> Pontos Planejados </b> : 
-<p><b> Pontos Entregues</b> : </p>
+<b> Pontos Planejados </b> : 31
+<p><b> Pontos Entregues</b> : 31</p>
 
 ### 1.2 Burndown
 
@@ -20,9 +20,3 @@
 ### 1.4 Retrospectiva 
 
 ![Retrospectiva S0](https://i.imgur.com/Nc69iuE.png)
-
-## 2. EVM
-
-![EVM S0](-)
-
-[[Ampliar imagem]](-)
