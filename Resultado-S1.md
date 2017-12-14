@@ -21,8 +21,3 @@
 
 ![Retrospectiva S1](https://i.imgur.com/APRl7hQ.png)
 
-## 2. EVM
-
-![EVM S1](-)
-
-[[Ampliar imagem]](-)
