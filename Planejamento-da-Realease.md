@@ -9,15 +9,20 @@ A release será divida entre 10 sprints, tendo todas elas duração de uma seman
 
 ## 2. Histórias De Usuários e Histórias Técnicas
 
-Foram definidas 20 histórias de usuário e 18 histórias técnicas, totalizando 38 histórias no total.
+Foram definidas 18 histórias de usuário e 29 histórias técnicas, totalizando 38 histórias no total.
 
 Detalhes e histórias completas podem ser encontrados em Backlog Do Produto.
 
 
 
 ## 3. RoadMap Inicial / Roadmap Final
-![roadmap inicial](https://imgur.com/EfkTWwx.png)
-[Imagem ampliada](https://i.imgur.com/EfkTWwx.png)
+![roadmap inicial](https://imgur.com/osjq1TH.png)
+[Imagem ampliada](https://i.imgur.com/osjq1TH.png)
+
+![roadmap final](https://imgur.com/TEOBiQL.png)
+[Imagem ampliada](https://imgur.com/TEOBiQL.png)
+
+**Observação:** Algumas mudanças foram aplicadas, devido há dificuldades em mexer com a nuvem cívica. Devido algumas pendencias técnicas, e algumas deficiências da equipe, o Roadmap inicial teve que ser adaptado, tendo assim dois Roadmaps, um inicial e um final
 
 ## 4. Papéis
 
