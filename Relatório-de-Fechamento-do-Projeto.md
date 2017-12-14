@@ -35,3 +35,20 @@ O Custo real ao final da Release foi de R$ 15,223.50, um valor um pouco acima do
 ![EVM1](https://i.imgur.com/RhUXU3B.png?1)
 ![EVM2](https://i.imgur.com/xJnkB9R.png)
 
+## 2.4 Velocity
+
+![Velocity](https://i.imgur.com/Bp2BiqQ.png)
+
+## 3.Quadro
+
+## 3.1 Conhecimento
+### 3.1.1 Conhecimento inicial
+![QuadroInicial](https://i.imgur.com/e8mm9MB.png)
+![Legenda](https://i.imgur.com/4gaUsOI.png)
+
+### 3.1.2 Conhecimento final
+![QuadroFinal](https://i.imgur.com/fNswASn.png)
+![Legenda](https://i.imgur.com/4gaUsOI.png)
+
+### 3.1.3 Descrição
+Houve uma melhora nos conhecimentos, principalmente em Python, Django e na metodologia ágil, que até então era novo para alguns. Um aumento mediano em HTML, CSS, Git e no contexto do problema/solução e um aumento considerável em Banco de dados e Testes.
