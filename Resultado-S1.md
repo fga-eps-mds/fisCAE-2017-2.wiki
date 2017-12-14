@@ -6,8 +6,8 @@
 
 ![Fechamento S1](-)
 
-<b> Pontos Planejados </b> : 
-<p><b> Pontos Entregues</b> : </p>
+<b> Pontos Planejados </b> : 42
+<p><b> Pontos Entregues</b> : 8 </p>
 
 ### 1.2 Burndown
 
