@@ -52,3 +52,8 @@ O Custo real ao final da Release foi de R$ 15,223.50, um valor um pouco acima do
 
 ### 3.1.3 Descrição
 Houve uma melhora nos conhecimentos, principalmente em Python, Django e na metodologia ágil, que até então era novo para alguns. Um aumento mediano em HTML, CSS, Git e no contexto do problema/solução e um aumento considerável em Banco de dados e Testes.
+
+## 3.2 Pareamento
+![QuadroPareamento](https://i.imgur.com/sBkdWSh.png)
+
+O rodízio de pareamento possui o objetivo de equilibrar e distribuir o conhecimento para a equipe. Para isso, cada integrante pareou com todos (ou quase todos) os outros integrantes da equipe na _realease_, em _sprints_ diferentes. 
