@@ -6,8 +6,8 @@
 
 ![Fechamento S3](-)
 
-<b> Pontos Planejados </b> : 
-<p><b> Pontos Entregues</b> : </p>
+<b> Pontos Planejados </b> : 35
+<p><b> Pontos Entregues</b> : 17 </p>
 
 ### 1.2 Burndown
 
