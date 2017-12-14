@@ -15,8 +15,6 @@
 
 ## 4. Backlog da Sprint 
 
-### 4.1 - Histórias
-
 ### 4.1 - Novas histórias
 Nesta tabela estão listadas as estórias que foram planejadas para a sprint 5. Foram puxadas e pontuadas as estórias do Backlog de histórias, no qual foram selecionadas estórias de novas funcionalidades.
 
