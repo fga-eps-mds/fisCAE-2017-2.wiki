@@ -11,6 +11,8 @@
 
 * [Posmortem - Release 2](https://github.com/fga-gpp-mds/fisCAE-2017-2/wiki/Posmortem-Release-2)
 
+* [EVM](https://docs.google.com/spreadsheets/d/1WDO3dlpEaQyJTBo9iPbyhD4cVn_v-X-36U2AquYf43M/edit?usp=sharing)
+
 ##### **Sprints**
 
 * **Sprint 0**
