@@ -3,7 +3,6 @@
 ## 1. Indicadores de Qualidade e Processos: 
 
 ### 1.1 Fechamento da Sprint: 
-![Fechamento](https://i.imgur.com/FIhaimF.png?1)
 
 <b> Pontos Planejados </b> : 47
 <p><b> Pontos Entregues</b> : 29 </p>
@@ -17,4 +16,7 @@
 ![Velocity S8](https://i.imgur.com/KMUvg4t.png)
 
 ### 1.3 Retrospectiva: 
+
+![Fechamento](https://i.imgur.com/FIhaimF.png?1)
+
 ![Retrospectiva](https://i.imgur.com/KLNQ9vw.png?1)
