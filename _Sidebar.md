@@ -39,7 +39,7 @@
   - [Planejamento](https://github.com/fga-gpp-mds/fisCAE-2017-2/wiki/Planejamento-S8)
   - [Resultados](https://github.com/fga-gpp-mds/fisCAE-2017-2/wiki/Resultados-S8)
 * **Sprint 9**
-  - [Planejamento](https://github.com/fga-gpp-mds/fisCAE-2017-2/wiki/planejamento)
+  - [Planejamento](https://github.com/fga-gpp-mds/fisCAE-2017-2/wiki/Planejamento-S9)
   - [Resultados](https://github.com/fga-gpp-mds/fisCAE-2017-2/wiki/Resultado-S9)
 
 # Release 1
