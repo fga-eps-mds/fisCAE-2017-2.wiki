@@ -1,6 +1,8 @@
 # Resultados da Sprint 8:
 
-## 1. Indicadores de Qualidade e Processos: 
+## 1. Indicadores de Qualidade e Processos:
+
+![Retrospectiva](https://i.imgur.com/KLNQ9vw.png?1) 
 
 ### 1.1 Fechamento da Sprint: 
 
@@ -18,5 +20,3 @@
 ### 1.3 Retrospectiva: 
 
 ![Fechamento](https://i.imgur.com/FIhaimF.png?1)
-
-![Retrospectiva](https://i.imgur.com/KLNQ9vw.png?1)
