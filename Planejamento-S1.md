@@ -6,6 +6,7 @@
 | Data de início  | 08/10/2017 |
 | Data de término | 15/10/2017 |
 | Duração | 7 dias |
+| Pontos planejados | 42 | 
 
 ## 2. Papéis
 ![Papeis](https://i.imgur.com/BExeyg7.png)
