@@ -1,4 +1,4 @@
-# 1. Planejamento da Sprint 0
+# 1. Planejamento da Sprint 1
 ## 1.1 Resumo da Sprint
 
 | Número da sprint | 1|
