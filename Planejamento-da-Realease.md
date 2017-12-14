@@ -9,7 +9,7 @@ A release será divida entre 10 sprints, tendo todas elas duração de uma seman
 
 ## 2. Histórias De Usuários e Histórias Técnicas
 
-Foram definidas 18 histórias de usuário e 29 histórias técnicas, totalizando 38 histórias no total.
+Foram definidas 18 histórias de usuário e 20 histórias técnicas, totalizando 38 histórias no total.
 
 Detalhes e histórias completas podem ser encontrados em Backlog Do Produto.
 
