@@ -27,3 +27,10 @@ Sendo assim tivemos 75 dias de projeto na Release 2, abaixo segue a data de exec
 |8|25/11/2017|01/12/2017|7 dias|47|
 |9|2/12/2017|8/12/2017|7 dias|34|
 
+## 2.3 Custo
+
+O Custo real ao final da Release foi de R$ 15,223.50, um valor um pouco acima do planejado no caso R$ R$ 15,223.50, para mais informações decorrentes do custo no projeto, acesse a [Planilha de Custo - EVM](https://docs.google.com/spreadsheets/d/1kpvUevjaWCmweTwVKNtqcgg-Y2rJQDE2yzvnJWTsck0/edit#gid=547617318), que detalha a evolução do custo do projeto ao decorrer da Release 02, abaixo segue a EVM da Release 02.
+
+![EVM](https://i.imgur.com/RhUXU3B.png)
+![EVM2](https://i.imgur.com/xJnkB9R.png)
+
