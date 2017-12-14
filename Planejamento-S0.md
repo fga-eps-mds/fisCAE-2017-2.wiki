@@ -19,5 +19,11 @@
 
 ## 4. Backlog da Sprint 
 
-### 4.1 - Histórias
+### 4.1 - Novas histórias
+Nesta tabela estão listadas as estórias que foram planejadas para a sprint 5. Foram puxadas e pontuadas as estórias do Backlog de histórias, no qual foram selecionadas estórias de novas funcionalidades.
 
+| ID | estória | Pontos | Responsáveis |
+| :---: | --- |  :---: | :---: |
+| <b><i>TS02</i></b> | Eu como usuário desejo ter acesso aos checklists para que possa preenchê-los e enviá-los. | 13 | Amanda, Eduardo e Mônica |
+| <b><i>TS03</i></b> | Eu como desenvolvedor desejo refatorar registro para que haja o funcionamento correto do registro. | 13 | Aquiles |
+| <b><i>TS05</i></b>  Eu como desenvolvedor desejo refatorar o acesso à cartilha para que Haja o funcionamento correto da funcionalidade. | 5 | Mateus e Mateus |
