@@ -33,3 +33,4 @@ Na execução da sprint 1, nem todas as estórias definidas foram feitas e porta
 | ID | estória | Pontos | Responsáveis |
 | :---: | --- |  :---: | :---: |
 | <b><i>[US07](https://github.com/fga-gpp-mds/fiscae-2017-2/issues/40)</i></b> | Eu como Usuário desejo pesquisar uma escola para obter nome completo da escola e associá-la às minhas visitas | 13 | Amanda e Mateus |
+| <b><i>TS01</i></b> | Eu como desenvolvedor desejo melhorar o frontend do checklist para melhorar a experiencia de usuário. | 8 | Marcelo e Mônica  |
