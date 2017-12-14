@@ -2,11 +2,6 @@
 
 ## 1. Indicadores de Qualidade e Processos: 
 
-| bom | ruim | a melhorar |
-| :---: | --- |  :---: |
-| adoção de um dispertador para as dailys | disparidade de proatividade(alguns menbros trabalham  muito e outros trabalham muito pouco) | |
-| | cobertura de teste caindo muito | |
-
 ### 1.1 Fechamento da Sprint: 
 
 <b> Pontos Planejados </b> : 34
@@ -21,6 +16,8 @@
 ![Velocity S9](https://i.imgur.com/IEHGsgd.png)
 
 ### 1.4 Retrospectiva: 
+
+![Retrospectiva S9](https://i.imgur.com/2s3fA9N.png)
 
 | ID | Pontos | Responsáveis | situação |
 | :---: | --- |  :---: | :---: |
