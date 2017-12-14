@@ -19,13 +19,11 @@ Nome | Email | Git
 |José Aquiles Guedes Rezende|jjoseaquiless@gmail.com |[aquiles23](https://github.com/aquiles23)           
 |Luís Bruno Fidelis |l_brunofidelis@yahoo.com.br |[lbrunofidelis](https://github.com/lbrunofidelis)          
 |Mateus Augusto Sousa e Silva|mateusaugusto-2009@hotmail.com |[Mateusas3s](https://github.com/Mateusas3s)        
-|Miguel Siqueira Santos|miguelisdemir@gmail.com |[miguelisdemir](https://github.com/miguelisdemir)      
 |Mônica Karoline Silva Galvão|mksgalvao@gmail.com |[mksgalvao](https://github.com/mksgalvao)      
 
 ## Equipe de Gerência
 Nome | Email | Git
 ----------|-------|-------------       
-|Henrique Lopes Dutra| hlopes1331@gmail.com |[henriquedutra](https://github.com/henriquedutra)
 |Hugo da Silva de Freitas Catarino|hugocatarino1@gmail.com |[hugocatarino](https://github.com/hugocatarino)     
 |Marcelo Martins de Oliveira|martins.oliveira.mo@gmail.com |[oliveiraMarcelo](https://github.com/oliveiraMarcelo)
 |Matheus Henrique Sousa Costa|matheus.bionicle@gmail.com |[matheusherique](https://github.com/matheusherique)     
