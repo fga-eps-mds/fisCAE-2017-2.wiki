@@ -6,7 +6,7 @@
 | Data de início  | 21/10/2017 |
 | Data de término | 28/10/2017 |
 | Duração | 7 dias |
-| Pontos planejados | 46 | 
+| Pontos planejados | 35 | 
 
 ## 1.2 Objetivo da Sprint
 <i> <h2> “implementar funcionalidades mais importantes para o funcionamento do sistema, visando solucionar os problemas maiores agora devido a escassez de tempo.”.</i></h2>
